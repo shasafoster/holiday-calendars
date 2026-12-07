@@ -1,0 +1,526 @@
+date,weekday,holiday_name
+2026-01-01,Thursday,New Year's Day
+2026-02-17,Tuesday,Chinese New Year
+2026-02-18,Wednesday,Chinese New Year
+2026-04-03,Friday,Good Friday
+2026-05-01,Friday,Labour Day
+2026-05-27,Wednesday,Hari Raya Haji
+2026-06-01,Monday,Vesak Day (observed)
+2026-08-10,Monday,National Day (observed)
+2026-11-09,Monday,Deepavali (observed)
+2026-12-25,Friday,Christmas Day
+2027-01-01,Friday,New Year's Day
+2027-02-08,Monday,Chinese New Year (observed)
+2027-03-10,Wednesday,Hari Raya Puasa
+2027-03-26,Friday,Good Friday
+2027-05-17,Monday,Hari Raya Haji
+2027-05-20,Thursday,Vesak Day
+2027-08-09,Monday,National Day
+2027-10-28,Thursday,Deepavali
+2028-01-26,Wednesday,Chinese New Year (estimated)
+2028-01-27,Thursday,Chinese New Year (estimated)
+2028-02-28,Monday,"Hari Raya Puasa (observed, estimated)"
+2028-04-14,Friday,Good Friday
+2028-05-01,Monday,Labour Day
+2028-05-05,Friday,Hari Raya Haji (estimated)
+2028-05-09,Tuesday,Vesak Day (estimated)
+2028-08-09,Wednesday,National Day
+2028-11-15,Wednesday,Deepavali
+2028-12-25,Monday,Christmas Day
+2029-01-01,Monday,New Year's Day
+2029-02-13,Tuesday,Chinese New Year (estimated)
+2029-02-14,Wednesday,Chinese New Year (estimated)
+2029-02-15,Thursday,Hari Raya Puasa (estimated)
+2029-03-30,Friday,Good Friday
+2029-04-25,Wednesday,Hari Raya Haji (estimated)
+2029-05-01,Tuesday,Labour Day
+2029-05-28,Monday,"Vesak Day (observed, estimated)"
+2029-08-09,Thursday,National Day
+2029-11-05,Monday,Deepavali
+2029-12-25,Tuesday,Christmas Day
+2030-01-01,Tuesday,New Year's Day
+2030-02-04,Monday,Chinese New Year (estimated); Hari Raya Puasa (estimated)
+2030-02-05,Tuesday,"Chinese New Year (observed, estimated)"
+2030-04-15,Monday,"Hari Raya Haji (observed, estimated)"
+2030-04-19,Friday,Good Friday
+2030-05-01,Wednesday,Labour Day
+2030-05-16,Thursday,Vesak Day (estimated)
+2030-08-09,Friday,National Day
+2030-12-25,Wednesday,Christmas Day
+2031-01-01,Wednesday,New Year's Day
+2031-01-23,Thursday,Chinese New Year (estimated)
+2031-01-24,Friday,Chinese New Year (estimated)
+2031-04-03,Thursday,Hari Raya Haji (estimated)
+2031-04-11,Friday,Good Friday
+2031-05-01,Thursday,Labour Day
+2031-06-04,Wednesday,Vesak Day (estimated)
+2031-11-14,Friday,Deepavali
+2031-12-25,Thursday,Christmas Day
+2032-01-01,Thursday,New Year's Day
+2032-01-14,Wednesday,Hari Raya Puasa (estimated)
+2032-02-11,Wednesday,Chinese New Year (estimated)
+2032-02-12,Thursday,Chinese New Year (estimated)
+2032-03-22,Monday,Hari Raya Haji (estimated)
+2032-03-26,Friday,Good Friday
+2032-05-24,Monday,"Vesak Day (observed, estimated)"
+2032-08-09,Monday,National Day
+2032-11-02,Tuesday,Deepavali
+2033-01-03,Monday,Hari Raya Puasa (estimated)
+2033-01-31,Monday,Chinese New Year (estimated)
+2033-02-01,Tuesday,Chinese New Year (estimated)
+2033-04-15,Friday,Good Friday
+2033-05-02,Monday,Labour Day (observed)
+2033-05-13,Friday,Vesak Day (estimated)
+2033-08-09,Tuesday,National Day
+2033-12-23,Friday,Hari Raya Puasa (estimated)
+2033-12-26,Monday,Christmas Day (observed)
+2034-01-02,Monday,New Year's Day (observed)
+2034-02-20,Monday,Chinese New Year (estimated)
+2034-02-21,Tuesday,"Chinese New Year (observed, estimated)"
+2034-03-01,Wednesday,Hari Raya Haji (estimated)
+2034-04-07,Friday,Good Friday
+2034-05-01,Monday,Labour Day
+2034-06-01,Thursday,Vesak Day (estimated)
+2034-08-09,Wednesday,National Day
+2034-11-10,Friday,Deepavali
+2034-12-12,Tuesday,Hari Raya Puasa (estimated)
+2034-12-25,Monday,Christmas Day
+2035-01-01,Monday,New Year's Day
+2035-02-08,Thursday,Chinese New Year (estimated)
+2035-02-09,Friday,Chinese New Year (estimated)
+2035-02-19,Monday,Hari Raya Haji (estimated)
+2035-03-23,Friday,Good Friday
+2035-05-01,Tuesday,Labour Day
+2035-05-22,Tuesday,Vesak Day (estimated)
+2035-08-09,Thursday,National Day
+2035-10-30,Tuesday,Deepavali
+2035-12-25,Tuesday,Christmas Day
+2036-01-01,Tuesday,New Year's Day
+2036-01-28,Monday,Chinese New Year (estimated)
+2036-01-29,Tuesday,Chinese New Year (estimated)
+2036-02-08,Friday,Hari Raya Haji (estimated)
+2036-04-11,Friday,Good Friday
+2036-05-01,Thursday,Labour Day
+2036-11-17,Monday,Deepavali
+2036-11-19,Wednesday,Hari Raya Puasa (estimated)
+2036-12-25,Thursday,Christmas Day
+2037-01-01,Thursday,New Year's Day
+2037-01-27,Tuesday,Hari Raya Haji (estimated)
+2037-02-16,Monday,Chinese New Year (estimated)
+2037-02-17,Tuesday,"Chinese New Year (observed, estimated)"
+2037-04-03,Friday,Good Friday
+2037-05-01,Friday,Labour Day
+2037-05-29,Friday,Vesak Day (estimated)
+2037-08-10,Monday,National Day (observed)
+2037-11-06,Friday,Deepavali
+2037-11-09,Monday,Hari Raya Puasa (estimated)
+2037-12-25,Friday,Christmas Day
+2038-01-01,Friday,New Year's Day
+2038-02-04,Thursday,Chinese New Year (estimated)
+2038-02-05,Friday,Chinese New Year (estimated)
+2038-04-23,Friday,Good Friday
+2038-05-18,Tuesday,Vesak Day (estimated)
+2038-08-09,Monday,National Day
+2038-10-27,Wednesday,Deepavali
+2039-01-06,Thursday,Hari Raya Haji (estimated)
+2039-01-24,Monday,Chinese New Year (estimated)
+2039-01-25,Tuesday,Chinese New Year (estimated)
+2039-04-08,Friday,Good Friday
+2039-05-02,Monday,Labour Day (observed)
+2039-08-09,Tuesday,National Day
+2039-10-19,Wednesday,Hari Raya Puasa (estimated)
+2039-11-15,Tuesday,Deepavali
+2039-12-26,Monday,Hari Raya Haji (estimated)
+2039-12-27,Tuesday,Christmas Day (observed)
+2040-01-02,Monday,New Year's Day (observed)
+2040-02-13,Monday,Chinese New Year (estimated)
+2040-02-14,Tuesday,"Chinese New Year (observed, estimated)"
+2040-03-30,Friday,Good Friday
+2040-05-01,Tuesday,Labour Day
+2040-05-25,Friday,Vesak Day (estimated)
+2040-08-09,Thursday,National Day
+2040-10-08,Monday,Hari Raya Puasa (estimated)
+2040-11-05,Monday,Deepavali (observed)
+2040-12-25,Tuesday,Christmas Day
+2041-01-01,Tuesday,New Year's Day
+2041-02-01,Friday,Chinese New Year (estimated)
+2041-04-19,Friday,Good Friday
+2041-05-01,Wednesday,Labour Day
+2041-05-14,Tuesday,Vesak Day (estimated)
+2041-08-09,Friday,National Day
+2041-09-27,Friday,Hari Raya Puasa (estimated)
+2041-10-24,Thursday,Deepavali
+2041-12-04,Wednesday,Hari Raya Haji (estimated)
+2041-12-25,Wednesday,Christmas Day
+2042-01-01,Wednesday,New Year's Day
+2042-01-22,Wednesday,Chinese New Year (estimated)
+2042-01-23,Thursday,Chinese New Year (estimated)
+2042-04-04,Friday,Good Friday
+2042-05-01,Thursday,Labour Day
+2042-06-02,Monday,Vesak Day (estimated)
+2042-09-16,Tuesday,Hari Raya Puasa (estimated)
+2042-11-12,Wednesday,Deepavali
+2042-11-24,Monday,"Hari Raya Haji (observed, estimated)"
+2042-12-25,Thursday,Christmas Day
+2043-01-01,Thursday,New Year's Day
+2043-02-10,Tuesday,Chinese New Year (estimated)
+2043-02-11,Wednesday,Chinese New Year (estimated)
+2043-03-27,Friday,Good Friday
+2043-05-01,Friday,Labour Day
+2043-08-10,Monday,National Day (observed)
+2043-11-02,Monday,Deepavali (observed)
+2043-11-12,Thursday,Hari Raya Haji (estimated)
+2043-12-25,Friday,Christmas Day
+2044-01-01,Friday,New Year's Day
+2044-02-01,Monday,"Chinese New Year (observed, estimated)"
+2044-04-15,Friday,Good Friday
+2044-05-02,Monday,Labour Day (observed)
+2044-05-12,Thursday,Vesak Day (estimated)
+2044-08-09,Tuesday,National Day
+2044-08-25,Thursday,Hari Raya Puasa (estimated)
+2044-11-01,Tuesday,Hari Raya Haji (estimated)
+2044-11-18,Friday,Deepavali
+2044-12-26,Monday,Christmas Day (observed)
+2045-01-02,Monday,New Year's Day (observed)
+2045-02-17,Friday,Chinese New Year (estimated)
+2045-04-07,Friday,Good Friday
+2045-05-01,Monday,Labour Day
+2045-05-31,Wednesday,Vesak Day (estimated)
+2045-08-09,Wednesday,National Day
+2045-08-14,Monday,Hari Raya Puasa (estimated)
+2045-11-08,Wednesday,Deepavali
+2045-12-25,Monday,Christmas Day
+2046-01-01,Monday,New Year's Day
+2046-02-06,Tuesday,Chinese New Year (estimated)
+2046-02-07,Wednesday,Chinese New Year (estimated)
+2046-03-23,Friday,Good Friday
+2046-05-01,Tuesday,Labour Day
+2046-05-21,Monday,"Vesak Day (observed, estimated)"
+2046-08-09,Thursday,National Day
+2046-10-11,Thursday,Hari Raya Haji (estimated)
+2046-10-29,Monday,Deepavali (observed)
+2046-12-25,Tuesday,Christmas Day
+2047-01-01,Tuesday,New Year's Day
+2047-01-28,Monday,"Chinese New Year (observed, estimated)"
+2047-04-12,Friday,Good Friday
+2047-05-01,Wednesday,Labour Day
+2047-05-09,Thursday,Vesak Day (estimated)
+2047-07-24,Wednesday,Hari Raya Puasa (estimated)
+2047-08-09,Friday,National Day
+2047-09-30,Monday,Hari Raya Haji (estimated)
+2047-12-25,Wednesday,Christmas Day
+2048-01-01,Wednesday,New Year's Day
+2048-02-14,Friday,Chinese New Year (estimated)
+2048-04-03,Friday,Good Friday
+2048-05-01,Friday,Labour Day
+2048-05-27,Wednesday,Vesak Day (estimated)
+2048-07-13,Monday,Hari Raya Puasa (estimated)
+2048-08-10,Monday,National Day (observed)
+2048-11-05,Thursday,Deepavali
+2048-12-25,Friday,Christmas Day
+2049-01-01,Friday,New Year's Day
+2049-02-02,Tuesday,Chinese New Year (estimated)
+2049-02-03,Wednesday,Chinese New Year (estimated)
+2049-04-16,Friday,Good Friday
+2049-05-17,Monday,"Vesak Day (observed, estimated)"
+2049-07-02,Friday,Hari Raya Puasa (estimated)
+2049-08-09,Monday,National Day
+2049-09-08,Wednesday,Hari Raya Haji (estimated)
+2049-10-26,Tuesday,Deepavali
+2050-01-24,Monday,Chinese New Year (estimated)
+2050-01-25,Tuesday,"Chinese New Year (observed, estimated)"
+2050-04-08,Friday,Good Friday
+2050-05-02,Monday,Labour Day (observed)
+2050-06-21,Tuesday,Hari Raya Puasa (estimated)
+2050-08-09,Tuesday,National Day
+2050-08-29,Monday,"Hari Raya Haji (observed, estimated)"
+2050-11-14,Monday,Deepavali (observed)
+2050-12-26,Monday,Christmas Day (observed)
+2051-01-02,Monday,New Year's Day (observed)
+2051-02-13,Monday,"Chinese New Year (observed, estimated)"
+2051-03-31,Friday,Good Friday
+2051-05-01,Monday,Labour Day
+2051-05-24,Wednesday,Vesak Day (estimated)
+2051-08-09,Wednesday,National Day
+2051-08-17,Thursday,Hari Raya Haji (estimated)
+2051-11-02,Thursday,Deepavali
+2051-12-25,Monday,Christmas Day
+2052-01-01,Monday,New Year's Day
+2052-02-01,Thursday,Chinese New Year (estimated)
+2052-02-02,Friday,Chinese New Year (estimated)
+2052-04-19,Friday,Good Friday
+2052-05-01,Wednesday,Labour Day
+2052-05-13,Monday,Vesak Day (estimated)
+2052-05-30,Thursday,Hari Raya Puasa (estimated)
+2052-08-06,Tuesday,Hari Raya Haji (estimated)
+2052-08-09,Friday,National Day
+2052-11-20,Wednesday,Deepavali
+2052-12-25,Wednesday,Christmas Day
+2053-01-01,Wednesday,New Year's Day
+2053-02-19,Wednesday,Chinese New Year (estimated)
+2053-02-20,Thursday,Chinese New Year (estimated)
+2053-04-04,Friday,Good Friday
+2053-05-01,Thursday,Labour Day
+2053-05-20,Tuesday,Hari Raya Puasa (estimated)
+2053-06-02,Monday,"Vesak Day (observed, estimated)"
+2053-11-10,Monday,Deepavali (observed)
+2053-12-25,Thursday,Christmas Day
+2054-01-01,Thursday,New Year's Day
+2054-02-09,Monday,Chinese New Year (estimated)
+2054-02-10,Tuesday,"Chinese New Year (observed, estimated)"
+2054-03-27,Friday,Good Friday
+2054-05-01,Friday,Labour Day
+2054-05-22,Friday,Vesak Day (estimated)
+2054-07-16,Thursday,Hari Raya Haji (estimated)
+2054-08-10,Monday,National Day (observed)
+2054-10-30,Friday,Deepavali
+2054-12-25,Friday,Christmas Day
+2055-01-01,Friday,New Year's Day
+2055-01-28,Thursday,Chinese New Year (estimated)
+2055-01-29,Friday,Chinese New Year (estimated)
+2055-04-16,Friday,Good Friday
+2055-04-28,Wednesday,Hari Raya Puasa (estimated)
+2055-05-11,Tuesday,Vesak Day (estimated)
+2055-07-06,Tuesday,Hari Raya Haji (estimated)
+2055-08-09,Monday,National Day
+2055-11-18,Thursday,Deepavali
+2056-02-15,Tuesday,Chinese New Year (estimated)
+2056-02-16,Wednesday,Chinese New Year (estimated)
+2056-03-31,Friday,Good Friday
+2056-04-17,Monday,"Hari Raya Puasa (observed, estimated)"
+2056-05-01,Monday,Labour Day
+2056-05-29,Monday,Vesak Day (estimated)
+2056-08-09,Wednesday,National Day
+2056-11-06,Monday,Deepavali
+2056-12-25,Monday,Christmas Day
+2057-01-01,Monday,New Year's Day
+2057-02-05,Monday,Chinese New Year (estimated)
+2057-02-06,Tuesday,"Chinese New Year (observed, estimated)"
+2057-04-05,Thursday,Hari Raya Puasa (estimated)
+2057-04-20,Friday,Good Friday
+2057-05-01,Tuesday,Labour Day
+2057-05-18,Friday,Vesak Day (estimated)
+2057-06-13,Wednesday,Hari Raya Haji (estimated)
+2057-08-09,Thursday,National Day
+2057-12-25,Tuesday,Christmas Day
+2058-01-01,Tuesday,New Year's Day
+2058-01-24,Thursday,Chinese New Year (estimated)
+2058-01-25,Friday,Chinese New Year (estimated)
+2058-03-26,Tuesday,Hari Raya Puasa (estimated)
+2058-04-12,Friday,Good Friday
+2058-05-01,Wednesday,Labour Day
+2058-05-07,Tuesday,Vesak Day (estimated)
+2058-06-03,Monday,"Hari Raya Haji (observed, estimated)"
+2058-08-09,Friday,National Day
+2058-11-15,Friday,Deepavali
+2058-12-25,Wednesday,Christmas Day
+2059-01-01,Wednesday,New Year's Day
+2059-02-12,Wednesday,Chinese New Year (estimated)
+2059-02-13,Thursday,Chinese New Year (estimated)
+2059-03-28,Friday,Good Friday
+2059-05-01,Thursday,Labour Day
+2059-05-22,Thursday,Hari Raya Haji (estimated)
+2059-05-26,Monday,Vesak Day (estimated)
+2059-11-04,Tuesday,Deepavali
+2059-12-25,Thursday,Christmas Day
+2060-01-01,Thursday,New Year's Day
+2060-02-02,Monday,Chinese New Year (estimated)
+2060-02-03,Tuesday,Chinese New Year (estimated)
+2060-03-04,Thursday,Hari Raya Puasa (estimated)
+2060-04-16,Friday,Good Friday
+2060-05-11,Tuesday,Hari Raya Haji (estimated)
+2060-05-14,Friday,Vesak Day (estimated)
+2060-08-09,Monday,National Day
+2061-01-21,Friday,Chinese New Year (estimated)
+2061-02-22,Tuesday,Hari Raya Puasa (estimated)
+2061-04-08,Friday,Good Friday
+2061-05-02,Monday,"Hari Raya Haji (observed, estimated); Labour Day (observed)"
+2061-06-02,Thursday,Vesak Day (estimated)
+2061-08-09,Tuesday,National Day
+2061-11-11,Friday,Deepavali
+2061-12-26,Monday,Christmas Day (observed)
+2062-01-02,Monday,New Year's Day (observed)
+2062-02-09,Thursday,Chinese New Year (estimated)
+2062-02-10,Friday,Chinese New Year (estimated)
+2062-03-24,Friday,Good Friday
+2062-04-20,Thursday,Hari Raya Haji (estimated)
+2062-05-01,Monday,Labour Day
+2062-05-23,Tuesday,Vesak Day (estimated)
+2062-08-09,Wednesday,National Day
+2062-10-31,Tuesday,Deepavali
+2062-12-25,Monday,Christmas Day
+2063-01-01,Monday,New Year's Day
+2063-01-29,Monday,Chinese New Year (estimated)
+2063-01-30,Tuesday,Chinese New Year (estimated)
+2063-01-31,Wednesday,Hari Raya Puasa (estimated)
+2063-04-10,Tuesday,Hari Raya Haji (estimated)
+2063-04-13,Friday,Good Friday
+2063-05-01,Tuesday,Labour Day
+2063-08-09,Thursday,National Day
+2063-11-19,Monday,Deepavali
+2063-12-25,Tuesday,Christmas Day
+2064-01-01,Tuesday,New Year's Day
+2064-01-21,Monday,"Hari Raya Puasa (observed, estimated)"
+2064-02-18,Monday,Chinese New Year (estimated)
+2064-02-19,Tuesday,"Chinese New Year (observed, estimated)"
+2064-04-04,Friday,Good Friday
+2064-05-01,Thursday,Labour Day
+2064-05-30,Friday,Vesak Day (estimated)
+2064-12-25,Thursday,Christmas Day
+2065-01-01,Thursday,New Year's Day
+2065-01-08,Thursday,Hari Raya Puasa (estimated)
+2065-02-05,Thursday,Chinese New Year (estimated)
+2065-02-06,Friday,Chinese New Year (estimated)
+2065-03-18,Wednesday,Hari Raya Haji (estimated)
+2065-03-27,Friday,Good Friday
+2065-05-01,Friday,Labour Day
+2065-05-19,Tuesday,Vesak Day (estimated)
+2065-08-10,Monday,National Day (observed)
+2065-10-28,Wednesday,Deepavali
+2065-12-25,Friday,Christmas Day
+2065-12-29,Tuesday,Hari Raya Puasa (estimated)
+2066-01-01,Friday,New Year's Day
+2066-01-26,Tuesday,Chinese New Year (estimated)
+2066-01-27,Wednesday,Chinese New Year (estimated)
+2066-03-08,Monday,"Hari Raya Haji (observed, estimated)"
+2066-04-09,Friday,Good Friday
+2066-08-09,Monday,National Day
+2066-11-16,Tuesday,Deepavali
+2066-12-20,Monday,"Hari Raya Puasa (observed, estimated)"
+2067-02-14,Monday,Chinese New Year (estimated)
+2067-02-15,Tuesday,Chinese New Year (estimated)
+2067-02-24,Thursday,Hari Raya Haji (estimated)
+2067-04-01,Friday,Good Friday
+2067-05-02,Monday,Labour Day (observed)
+2067-05-27,Friday,Vesak Day (estimated)
+2067-08-09,Tuesday,National Day
+2067-11-07,Monday,Deepavali (observed)
+2067-12-08,Thursday,Hari Raya Puasa (estimated)
+2067-12-26,Monday,Christmas Day (observed)
+2068-01-02,Monday,New Year's Day (observed)
+2068-02-03,Friday,Chinese New Year (estimated)
+2068-02-14,Tuesday,Hari Raya Haji (estimated)
+2068-04-20,Friday,Good Friday
+2068-05-01,Tuesday,Labour Day
+2068-05-16,Wednesday,Vesak Day (estimated)
+2068-08-09,Thursday,National Day
+2068-10-25,Thursday,Deepavali
+2068-11-26,Monday,Hari Raya Puasa (estimated)
+2068-12-25,Tuesday,Christmas Day
+2069-01-01,Tuesday,New Year's Day
+2069-01-23,Wednesday,Chinese New Year (estimated)
+2069-01-24,Thursday,Chinese New Year (estimated)
+2069-02-04,Monday,"Hari Raya Haji (observed, estimated)"
+2069-04-12,Friday,Good Friday
+2069-05-01,Wednesday,Labour Day
+2069-05-06,Monday,"Vesak Day (observed, estimated)"
+2069-08-09,Friday,National Day
+2069-11-13,Wednesday,Deepavali
+2069-12-25,Wednesday,Christmas Day
+2070-01-01,Wednesday,New Year's Day
+2070-01-23,Thursday,Hari Raya Haji (estimated)
+2070-02-11,Tuesday,Chinese New Year (estimated)
+2070-02-12,Wednesday,Chinese New Year (estimated)
+2070-03-28,Friday,Good Friday
+2070-05-01,Thursday,Labour Day
+2070-11-03,Monday,Deepavali (observed)
+2070-11-05,Wednesday,Hari Raya Puasa (estimated)
+2070-12-25,Thursday,Christmas Day
+2071-01-01,Thursday,New Year's Day
+2071-01-12,Monday,Hari Raya Haji (estimated)
+2071-02-02,Monday,"Chinese New Year (observed, estimated)"
+2071-04-17,Friday,Good Friday
+2071-05-01,Friday,Labour Day
+2071-05-14,Thursday,Vesak Day (estimated)
+2071-08-10,Monday,National Day (observed)
+2071-10-26,Monday,"Hari Raya Puasa (observed, estimated)"
+2071-12-25,Friday,Christmas Day
+2072-01-01,Friday,Hari Raya Haji (estimated); New Year's Day
+2072-02-19,Friday,Chinese New Year (estimated)
+2072-04-08,Friday,Good Friday
+2072-05-02,Monday,Labour Day (observed)
+2072-06-01,Wednesday,Vesak Day (estimated)
+2072-08-09,Tuesday,National Day
+2072-10-13,Thursday,Hari Raya Puasa (estimated)
+2072-11-09,Wednesday,Deepavali
+2072-12-20,Tuesday,Hari Raya Haji (estimated)
+2072-12-26,Monday,Christmas Day (observed)
+2073-01-02,Monday,New Year's Day (observed)
+2073-02-07,Tuesday,Chinese New Year (estimated)
+2073-02-08,Wednesday,Chinese New Year (estimated)
+2073-03-24,Friday,Good Friday
+2073-05-01,Monday,Labour Day
+2073-05-22,Monday,"Vesak Day (observed, estimated)"
+2073-08-09,Wednesday,National Day
+2073-10-03,Tuesday,Hari Raya Puasa (estimated)
+2073-10-30,Monday,Deepavali
+2073-12-11,Monday,"Hari Raya Haji (observed, estimated)"
+2073-12-25,Monday,Christmas Day
+2074-01-01,Monday,New Year's Day
+2074-01-29,Monday,"Chinese New Year (observed, estimated)"
+2074-04-13,Friday,Good Friday
+2074-05-01,Tuesday,Labour Day
+2074-05-10,Thursday,Vesak Day (estimated)
+2074-08-09,Thursday,National Day
+2074-11-19,Monday,Deepavali (observed)
+2074-11-29,Thursday,Hari Raya Haji (estimated)
+2074-12-25,Tuesday,Christmas Day
+2075-01-01,Tuesday,New Year's Day
+2075-02-15,Friday,Chinese New Year (estimated)
+2075-04-05,Friday,Good Friday
+2075-05-01,Wednesday,Labour Day
+2075-05-29,Wednesday,Vesak Day (estimated)
+2075-08-09,Friday,National Day
+2075-09-12,Thursday,Hari Raya Puasa (estimated)
+2075-11-07,Thursday,Deepavali
+2075-11-19,Tuesday,Hari Raya Haji (estimated)
+2075-12-25,Wednesday,Christmas Day
+2076-01-01,Wednesday,New Year's Day
+2076-02-05,Wednesday,Chinese New Year (estimated)
+2076-02-06,Thursday,Chinese New Year (estimated)
+2076-04-17,Friday,Good Friday
+2076-05-01,Friday,Labour Day
+2076-05-18,Monday,"Vesak Day (observed, estimated)"
+2076-08-10,Monday,National Day (observed)
+2076-08-31,Monday,Hari Raya Puasa (estimated)
+2076-10-27,Tuesday,Deepavali
+2076-12-25,Friday,Christmas Day
+2077-01-01,Friday,New Year's Day
+2077-01-25,Monday,Chinese New Year (estimated)
+2077-01-26,Tuesday,"Chinese New Year (observed, estimated)"
+2077-04-09,Friday,Good Friday
+2077-05-07,Friday,Vesak Day (estimated)
+2077-08-09,Monday,National Day
+2077-08-20,Friday,Hari Raya Puasa (estimated)
+2077-10-28,Thursday,Hari Raya Haji (estimated)
+2077-11-15,Monday,Deepavali
+2078-02-14,Monday,"Chinese New Year (observed, estimated)"
+2078-04-01,Friday,Good Friday
+2078-05-02,Monday,Labour Day (observed)
+2078-05-26,Thursday,Vesak Day (estimated)
+2078-08-09,Tuesday,Hari Raya Puasa (estimated); National Day
+2078-10-17,Monday,Hari Raya Haji (estimated)
+2078-11-04,Friday,Deepavali
+2078-12-26,Monday,Christmas Day (observed)
+2079-01-02,Monday,New Year's Day (observed)
+2079-02-02,Thursday,Chinese New Year (estimated)
+2079-02-03,Friday,Chinese New Year (estimated)
+2079-04-21,Friday,Good Friday
+2079-05-01,Monday,Labour Day
+2079-05-15,Monday,Vesak Day (estimated)
+2079-07-31,Monday,"Hari Raya Puasa (observed, estimated)"
+2079-08-09,Wednesday,National Day
+2079-10-06,Friday,Hari Raya Haji (estimated)
+2079-10-24,Tuesday,Deepavali
+2079-12-25,Monday,Christmas Day
+2080-01-01,Monday,New Year's Day
+2080-01-22,Monday,Chinese New Year (estimated)
+2080-01-23,Tuesday,Chinese New Year (estimated)
+2080-04-05,Friday,Good Friday
+2080-05-01,Wednesday,Labour Day
+2080-06-03,Monday,"Vesak Day (observed, estimated)"
+2080-07-18,Thursday,Hari Raya Puasa (estimated)
+2080-08-09,Friday,National Day
+2080-09-24,Tuesday,Hari Raya Haji (estimated)
+2080-11-11,Monday,Deepavali (observed)
+2080-12-25,Wednesday,Christmas Day

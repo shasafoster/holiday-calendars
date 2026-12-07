@@ -1,0 +1,269 @@
+{
+  "holidays_package_version": "0.109",
+  "first_year": 2026,
+  "last_year": 2080,
+  "calendar_count": 17,
+  "calendars": [
+    {
+      "code": "AUSY",
+      "name": "Sydney",
+      "country": "AU",
+      "currency": "AUD",
+      "role": "BANK",
+      "authority": "NSW Government (Public Holidays Act 2010; Retail Trading Act 2008 Aug Bank Holiday) & RBA",
+      "verification_source": "https://www.nsw.gov.au/about-nsw/public-holidays | https://www.rba.gov.au/schedules-events/bank-holidays/",
+      "verified_through": 2027,
+      "projected_through": 2080,
+      "holiday_count": 536,
+      "caveats": [
+        "Includes NSW August Bank Holiday (first Monday in August) and NSW Labour Day.",
+        "Weekend-Anzac-Day substitute Monday is legislated for 2026 and 2027 only (NSW review after 2027)."
+      ]
+    },
+    {
+      "code": "AUME",
+      "name": "Melbourne",
+      "country": "AU",
+      "currency": "AUD",
+      "role": "BANK",
+      "authority": "Business Victoria (Public Holidays Act 1993 ss 6(ia), 9), AFL Fixture & RBA",
+      "verification_source": "https://www.vic.gov.au/ical-calendar-downloads | https://www.rba.gov.au/schedules-events/bank-holidays/",
+      "verified_through": 2028,
+      "projected_through": 2080,
+      "holiday_count": 536,
+      "caveats": [
+        "Friday before the AFL Grand Final is included through 2027 only (announced dates); 2028+ dates are added once fixed by the AFL."
+      ]
+    },
+    {
+      "code": "AUBR",
+      "name": "Brisbane",
+      "country": "AU",
+      "currency": "AUD",
+      "role": "BANK",
+      "authority": "Queensland Government (Holidays Act 1983), Brisbane City Council Ekka People's Day & RBA",
+      "verification_source": "https://www.qld.gov.au/recreation/travel/holidays/public | https://www.rba.gov.au/schedules-events/bank-holidays/",
+      "verified_through": 2027,
+      "projected_through": 2080,
+      "holiday_count": 541,
+      "caveats": [
+        "Includes Brisbane-only Royal Queensland Show (Ekka People's Day); excludes Christmas Eve part-day (from 6pm).",
+        "Post-2027 Ekka dates follow the RNA Show Wednesday formula (first Friday >= Aug 5, +5 days) and are verified annually."
+      ]
+    },
+    {
+      "code": "AUAD",
+      "name": "Adelaide",
+      "country": "AU",
+      "currency": "AUD",
+      "role": "BANK",
+      "authority": "SafeWork SA (Holidays Act 1910 through 2023; Public Holidays Act 2023 from 2024) & RBA",
+      "verification_source": "https://www.safework.sa.gov.au/resources/public-holidays | https://www.rba.gov.au/schedules-events/bank-holidays/",
+      "verified_through": 2027,
+      "projected_through": 2080,
+      "holiday_count": 534,
+      "caveats": [
+        "Under SA's Public Holidays Act 2023 (from 1 Jan 2024), weekend Anzac Day (including Sun 25 Apr 2027) has no Monday substitute.",
+        "Excludes Christmas Eve and New Year's Eve part-day holidays (from 7pm)."
+      ]
+    },
+    {
+      "code": "GBLO",
+      "name": "London",
+      "country": "GB",
+      "currency": "GBP",
+      "role": "BANK",
+      "authority": "UK Government / GOV.UK (Banking and Financial Dealings Act 1971, England & Wales)",
+      "verification_source": "https://www.gov.uk/bank-holidays.json",
+      "verified_through": 2028,
+      "projected_through": 2080,
+      "holiday_count": 440,
+      "caveats": [
+        "One-off Royal Proclamations appear only once proclaimed."
+      ]
+    },
+    {
+      "code": "FRPA",
+      "name": "Paris",
+      "country": "FR",
+      "currency": "EUR",
+      "role": "BANK",
+      "authority": "French Government (Code du travail Art. L3133-1) union ECB TARGET (CFONB/FBF calendrier de place)",
+      "verification_source": "https://calendrier.api.gouv.fr/jours-feries/metropole.json",
+      "verified_through": 2027,
+      "projected_through": 2080,
+      "holiday_count": 570,
+      "caveats": [
+        "Includes TARGET-only closing days (Good Friday, 26 December) per CFONB/FBF Paris calendrier de place."
+      ]
+    },
+    {
+      "code": "IEDU",
+      "name": "Dublin",
+      "country": "IE",
+      "currency": "EUR",
+      "role": "BANK",
+      "authority": "Irish Government (Organisation of Working Time Act 1997) & BPFI / Irish clearing banks",
+      "verification_source": "https://date.nager.at/api/v3/PublicHolidays/{year}/IE + BPFI annual notices",
+      "verified_through": 2026,
+      "projected_through": 2080,
+      "holiday_count": 660,
+      "caveats": [
+        "Includes BPFI commercial bank overlays (Good Friday, weekend Jan 1/Mar 17 Monday roll, 3-weekday Christmas)."
+      ]
+    },
+    {
+      "code": "LULU",
+      "name": "Luxembourg",
+      "country": "LU",
+      "currency": "EUR",
+      "role": "BANK",
+      "authority": "Luxembourg Government (Code du travail Art. L.232-2) & banking collective agreement (BCL / ABBL)",
+      "verification_source": "https://data.public.lu/api/1/datasets/?q=jours-feries",
+      "verified_through": 2027,
+      "projected_through": 2080,
+      "holiday_count": 533,
+      "caveats": [
+        "Includes Good Friday (banking collective agreement); 24 Dec (afternoon only) and 31 Dec (open per BCL) remain business days."
+      ]
+    },
+    {
+      "code": "HKHK",
+      "name": "Hong Kong",
+      "country": "HK",
+      "currency": "HKD",
+      "role": "BANK",
+      "authority": "HKSAR Government Gazette (General Holidays Ordinance, Cap. 149) & Hong Kong Observatory (HKO)",
+      "verification_source": "https://www.1823.gov.hk/common/ical/en.json",
+      "verified_through": 2027,
+      "projected_through": 2080,
+      "holiday_count": 776,
+      "caveats": [
+        "Ad-hoc severe weather closures (Typhoon Signal 8 / Black Rainstorm) cannot be predicted in advance."
+      ]
+    },
+    {
+      "code": "SGSI",
+      "name": "Singapore",
+      "country": "SG",
+      "currency": "SGD",
+      "role": "BANK",
+      "authority": "Ministry of Manpower Singapore (Holidays Act 1998) & data.gov.sg collection 691",
+      "verification_source": "https://api-production.data.gov.sg/v2/public/api/collections/691/metadata",
+      "verified_through": 2027,
+      "projected_through": 2080,
+      "holiday_count": 525,
+      "caveats": [
+        "Lunar, Islamic (Hari Raya Puasa/Haji), and Hindu (Deepavali/Vesak) dates beyond MOM-gazetted years (2027) are astronomical estimates.",
+        "Polling Days and one-off holidays appear only once gazetted."
+      ]
+    },
+    {
+      "code": "JPTO",
+      "name": "Tokyo",
+      "country": "JP",
+      "currency": "JPY",
+      "role": "BANK",
+      "authority": "Cabinet Office of Japan (Act on National Holidays) & Bank of Japan / Banking Act Art. 15",
+      "verification_source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv",
+      "verified_through": 2027,
+      "projected_through": 2080,
+      "holiday_count": 905,
+      "caveats": [
+        "Includes Dec 31 and Jan 2-3 bank holidays (Banking Act Art. 15; weekend Jan 2-3 do not roll to Jan 4).",
+        "Post-2027 Vernal/Autumnal Equinox dates are astronomical projections until NAOJ gazettes each year."
+      ]
+    },
+    {
+      "code": "USNY",
+      "name": "New York",
+      "country": "US",
+      "currency": "USD",
+      "role": "BANK",
+      "authority": "Federal Reserve Board K.8 Schedule (Federal Reserve Banks / Fedwire / EFFR / ISDA USNY)",
+      "verification_source": "https://www.federalreserve.gov/aboutthefed/k8.htm",
+      "verified_through": 2030,
+      "projected_through": 2080,
+      "holiday_count": 565,
+      "caveats": [
+        "Saturday holidays are NOT moved to Friday (Reserve Banks remain open). Distinct from SIFMA/SOFR market calendar (USGS)."
+      ]
+    },
+    {
+      "code": "NZAU",
+      "name": "Auckland",
+      "country": "NZ",
+      "currency": "NZD",
+      "role": "BANK",
+      "authority": "MBIE / Employment NZ (Holidays Act 2003; Matariki Act 2022) & Auckland Anniversary Day",
+      "verification_source": "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates",
+      "verified_through": 2027,
+      "projected_through": 2080,
+      "holiday_count": 631,
+      "caveats": [
+        "Matariki dates are legislated through 2052 only (none projected after 2052)."
+      ]
+    },
+    {
+      "code": "NZWE",
+      "name": "Wellington",
+      "country": "NZ",
+      "currency": "NZD",
+      "role": "BANK",
+      "authority": "MBIE / Employment NZ (Holidays Act 2003; Matariki Act 2022) & Wellington Anniversary Day",
+      "verification_source": "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates",
+      "verified_through": 2027,
+      "projected_through": 2080,
+      "holiday_count": 631,
+      "caveats": [
+        "Matariki dates are legislated through 2052 only (none projected after 2052)."
+      ]
+    },
+    {
+      "code": "NZBD",
+      "name": "New Zealand (National)",
+      "country": "NZ",
+      "currency": "NZD",
+      "role": "BANK",
+      "authority": "MBIE / Employment NZ national public holidays (ISDA default for NZD since 6 Oct 2025; NZFMA BKBM)",
+      "verification_source": "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates",
+      "verified_through": 2027,
+      "projected_through": 2080,
+      "holiday_count": 576,
+      "caveats": [
+        "Excludes Auckland and Wellington provincial anniversary days (ISDA NZD default from 6 Oct 2025).",
+        "Matariki dates are legislated through 2052 only (none projected after 2052)."
+      ]
+    },
+    {
+      "code": "EUTA",
+      "name": "TARGET2",
+      "country": null,
+      "currency": "EUR",
+      "role": "PAYMENT",
+      "authority": "European Central Bank (TARGET / T2 settlement closing days)",
+      "verification_source": "https://www.ecb.europa.eu/paym/target/t2/html/index.en.html",
+      "verified_through": 2027,
+      "projected_through": 2080,
+      "holiday_count": 266,
+      "caveats": [
+        "Fixed 6-day annual rule (1 Jan, Good Friday, Easter Monday, 1 May, 25 Dec, 26 Dec) plus 2001-12-31."
+      ]
+    },
+    {
+      "code": "USGS",
+      "name": "US Government Securities (SIFMA)",
+      "country": "US",
+      "currency": "USD",
+      "role": "MARKET",
+      "authority": "SIFMA (US fixed-income market recommended full-day closures; ISDA USGS)",
+      "verification_source": "https://www.sifma.org/resources/general/holiday-schedule/",
+      "verified_through": 2027,
+      "projected_through": 2080,
+      "holiday_count": 643,
+      "caveats": [
+        "Full-day closures only; excludes 12:00pm/2:00pm early closes (such as Good Friday NFP days). Includes Good Friday (non-NFP years) and Friday-observed Saturday holidays."
+      ]
+    }
+  ]
+}

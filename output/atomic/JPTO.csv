@@ -1,0 +1,906 @@
+date,weekday,holiday_name
+2026-01-01,Thursday,Bank Holiday; New Year's Day
+2026-01-02,Friday,Bank Holiday
+2026-01-12,Monday,Coming of Age Day
+2026-02-11,Wednesday,Foundation Day
+2026-02-23,Monday,Emperor's Birthday
+2026-03-20,Friday,Vernal Equinox Day
+2026-04-29,Wednesday,Showa Day
+2026-05-04,Monday,Greenery Day
+2026-05-05,Tuesday,Children's Day
+2026-05-06,Wednesday,Substitute Holiday
+2026-07-20,Monday,Marine Day
+2026-08-11,Tuesday,Mountain Day
+2026-09-21,Monday,Respect for the Aged Day
+2026-09-22,Tuesday,National Holiday
+2026-09-23,Wednesday,Autumnal Equinox Day
+2026-10-12,Monday,Sports Day
+2026-11-03,Tuesday,Culture Day
+2026-11-23,Monday,Labor Thanksgiving Day
+2026-12-31,Thursday,Bank Holiday
+2027-01-01,Friday,Bank Holiday; New Year's Day
+2027-01-11,Monday,Coming of Age Day
+2027-02-11,Thursday,Foundation Day
+2027-02-23,Tuesday,Emperor's Birthday
+2027-03-22,Monday,Substitute Holiday
+2027-04-29,Thursday,Showa Day
+2027-05-03,Monday,Constitution Day
+2027-05-04,Tuesday,Greenery Day
+2027-05-05,Wednesday,Children's Day
+2027-07-19,Monday,Marine Day
+2027-08-11,Wednesday,Mountain Day
+2027-09-20,Monday,Respect for the Aged Day
+2027-09-23,Thursday,Autumnal Equinox Day
+2027-10-11,Monday,Sports Day
+2027-11-03,Wednesday,Culture Day
+2027-11-23,Tuesday,Labor Thanksgiving Day
+2027-12-31,Friday,Bank Holiday
+2028-01-03,Monday,Bank Holiday
+2028-01-10,Monday,Coming of Age Day
+2028-02-11,Friday,Foundation Day
+2028-02-23,Wednesday,Emperor's Birthday
+2028-03-20,Monday,Vernal Equinox Day
+2028-05-03,Wednesday,Constitution Day
+2028-05-04,Thursday,Greenery Day
+2028-05-05,Friday,Children's Day
+2028-07-17,Monday,Marine Day
+2028-08-11,Friday,Mountain Day
+2028-09-18,Monday,Respect for the Aged Day
+2028-09-22,Friday,Autumnal Equinox Day
+2028-10-09,Monday,Sports Day
+2028-11-03,Friday,Culture Day
+2028-11-23,Thursday,Labor Thanksgiving Day
+2029-01-01,Monday,Bank Holiday; New Year's Day
+2029-01-02,Tuesday,Bank Holiday
+2029-01-03,Wednesday,Bank Holiday
+2029-01-08,Monday,Coming of Age Day
+2029-02-12,Monday,Substitute Holiday
+2029-02-23,Friday,Emperor's Birthday
+2029-03-20,Tuesday,Vernal Equinox Day
+2029-04-30,Monday,Substitute Holiday
+2029-05-03,Thursday,Constitution Day
+2029-05-04,Friday,Greenery Day
+2029-07-16,Monday,Marine Day
+2029-09-17,Monday,Respect for the Aged Day
+2029-09-24,Monday,Substitute Holiday
+2029-10-08,Monday,Sports Day
+2029-11-23,Friday,Labor Thanksgiving Day
+2029-12-31,Monday,Bank Holiday
+2030-01-01,Tuesday,Bank Holiday; New Year's Day
+2030-01-02,Wednesday,Bank Holiday
+2030-01-03,Thursday,Bank Holiday
+2030-01-14,Monday,Coming of Age Day
+2030-02-11,Monday,Foundation Day
+2030-03-20,Wednesday,Vernal Equinox Day
+2030-04-29,Monday,Showa Day
+2030-05-03,Friday,Constitution Day
+2030-05-06,Monday,Substitute Holiday
+2030-07-15,Monday,Marine Day
+2030-08-12,Monday,Substitute Holiday
+2030-09-16,Monday,Respect for the Aged Day
+2030-09-23,Monday,Autumnal Equinox Day
+2030-10-14,Monday,Sports Day
+2030-11-04,Monday,Substitute Holiday
+2030-12-31,Tuesday,Bank Holiday
+2031-01-01,Wednesday,Bank Holiday; New Year's Day
+2031-01-02,Thursday,Bank Holiday
+2031-01-03,Friday,Bank Holiday
+2031-01-13,Monday,Coming of Age Day
+2031-02-11,Tuesday,Foundation Day
+2031-02-24,Monday,Substitute Holiday
+2031-03-21,Friday,Vernal Equinox Day
+2031-04-29,Tuesday,Showa Day
+2031-05-05,Monday,Children's Day
+2031-05-06,Tuesday,Substitute Holiday
+2031-07-21,Monday,Marine Day
+2031-08-11,Monday,Mountain Day
+2031-09-15,Monday,Respect for the Aged Day
+2031-09-23,Tuesday,Autumnal Equinox Day
+2031-10-13,Monday,Sports Day
+2031-11-03,Monday,Culture Day
+2031-11-24,Monday,Substitute Holiday
+2031-12-31,Wednesday,Bank Holiday
+2032-01-01,Thursday,Bank Holiday; New Year's Day
+2032-01-02,Friday,Bank Holiday
+2032-01-12,Monday,Coming of Age Day
+2032-02-11,Wednesday,Foundation Day
+2032-02-23,Monday,Emperor's Birthday
+2032-04-29,Thursday,Showa Day
+2032-05-03,Monday,Constitution Day
+2032-05-04,Tuesday,Greenery Day
+2032-05-05,Wednesday,Children's Day
+2032-07-19,Monday,Marine Day
+2032-08-11,Wednesday,Mountain Day
+2032-09-20,Monday,Respect for the Aged Day
+2032-09-21,Tuesday,National Holiday
+2032-09-22,Wednesday,Autumnal Equinox Day
+2032-10-11,Monday,Sports Day
+2032-11-03,Wednesday,Culture Day
+2032-11-23,Tuesday,Labor Thanksgiving Day
+2032-12-31,Friday,Bank Holiday
+2033-01-03,Monday,Bank Holiday
+2033-01-10,Monday,Coming of Age Day
+2033-02-11,Friday,Foundation Day
+2033-02-23,Wednesday,Emperor's Birthday
+2033-03-21,Monday,Substitute Holiday
+2033-04-29,Friday,Showa Day
+2033-05-03,Tuesday,Constitution Day
+2033-05-04,Wednesday,Greenery Day
+2033-05-05,Thursday,Children's Day
+2033-07-18,Monday,Marine Day
+2033-08-11,Thursday,Mountain Day
+2033-09-19,Monday,Respect for the Aged Day
+2033-09-23,Friday,Autumnal Equinox Day
+2033-10-10,Monday,Sports Day
+2033-11-03,Thursday,Culture Day
+2033-11-23,Wednesday,Labor Thanksgiving Day
+2034-01-02,Monday,Bank Holiday; Substitute Holiday
+2034-01-03,Tuesday,Bank Holiday
+2034-01-09,Monday,Coming of Age Day
+2034-02-23,Thursday,Emperor's Birthday
+2034-03-20,Monday,Vernal Equinox Day
+2034-05-03,Wednesday,Constitution Day
+2034-05-04,Thursday,Greenery Day
+2034-05-05,Friday,Children's Day
+2034-07-17,Monday,Marine Day
+2034-08-11,Friday,Mountain Day
+2034-09-18,Monday,Respect for the Aged Day
+2034-10-09,Monday,Sports Day
+2034-11-03,Friday,Culture Day
+2034-11-23,Thursday,Labor Thanksgiving Day
+2035-01-01,Monday,Bank Holiday; New Year's Day
+2035-01-02,Tuesday,Bank Holiday
+2035-01-03,Wednesday,Bank Holiday
+2035-01-08,Monday,Coming of Age Day
+2035-02-12,Monday,Substitute Holiday
+2035-02-23,Friday,Emperor's Birthday
+2035-03-21,Wednesday,Vernal Equinox Day
+2035-04-30,Monday,Substitute Holiday
+2035-05-03,Thursday,Constitution Day
+2035-05-04,Friday,Greenery Day
+2035-07-16,Monday,Marine Day
+2035-09-17,Monday,Respect for the Aged Day
+2035-09-24,Monday,Substitute Holiday
+2035-10-08,Monday,Sports Day
+2035-11-23,Friday,Labor Thanksgiving Day
+2035-12-31,Monday,Bank Holiday
+2036-01-01,Tuesday,Bank Holiday; New Year's Day
+2036-01-02,Wednesday,Bank Holiday
+2036-01-03,Thursday,Bank Holiday
+2036-01-14,Monday,Coming of Age Day
+2036-02-11,Monday,Foundation Day
+2036-03-20,Thursday,Vernal Equinox Day
+2036-04-29,Tuesday,Showa Day
+2036-05-05,Monday,Children's Day
+2036-05-06,Tuesday,Substitute Holiday
+2036-07-21,Monday,Marine Day
+2036-08-11,Monday,Mountain Day
+2036-09-15,Monday,Respect for the Aged Day
+2036-09-22,Monday,Autumnal Equinox Day
+2036-10-13,Monday,Sports Day
+2036-11-03,Monday,Culture Day
+2036-11-24,Monday,Substitute Holiday
+2036-12-31,Wednesday,Bank Holiday
+2037-01-01,Thursday,Bank Holiday; New Year's Day
+2037-01-02,Friday,Bank Holiday
+2037-01-12,Monday,Coming of Age Day
+2037-02-11,Wednesday,Foundation Day
+2037-02-23,Monday,Emperor's Birthday
+2037-03-20,Friday,Vernal Equinox Day
+2037-04-29,Wednesday,Showa Day
+2037-05-04,Monday,Greenery Day
+2037-05-05,Tuesday,Children's Day
+2037-05-06,Wednesday,Substitute Holiday
+2037-07-20,Monday,Marine Day
+2037-08-11,Tuesday,Mountain Day
+2037-09-21,Monday,Respect for the Aged Day
+2037-09-22,Tuesday,National Holiday
+2037-09-23,Wednesday,Autumnal Equinox Day
+2037-10-12,Monday,Sports Day
+2037-11-03,Tuesday,Culture Day
+2037-11-23,Monday,Labor Thanksgiving Day
+2037-12-31,Thursday,Bank Holiday
+2038-01-01,Friday,Bank Holiday; New Year's Day
+2038-01-11,Monday,Coming of Age Day
+2038-02-11,Thursday,Foundation Day
+2038-02-23,Tuesday,Emperor's Birthday
+2038-04-29,Thursday,Showa Day
+2038-05-03,Monday,Constitution Day
+2038-05-04,Tuesday,Greenery Day
+2038-05-05,Wednesday,Children's Day
+2038-07-19,Monday,Marine Day
+2038-08-11,Wednesday,Mountain Day
+2038-09-20,Monday,Respect for the Aged Day
+2038-09-23,Thursday,Autumnal Equinox Day
+2038-10-11,Monday,Sports Day
+2038-11-03,Wednesday,Culture Day
+2038-11-23,Tuesday,Labor Thanksgiving Day
+2038-12-31,Friday,Bank Holiday
+2039-01-03,Monday,Bank Holiday
+2039-01-10,Monday,Coming of Age Day
+2039-02-11,Friday,Foundation Day
+2039-02-23,Wednesday,Emperor's Birthday
+2039-03-21,Monday,Vernal Equinox Day
+2039-04-29,Friday,Showa Day
+2039-05-03,Tuesday,Constitution Day
+2039-05-04,Wednesday,Greenery Day
+2039-05-05,Thursday,Children's Day
+2039-07-18,Monday,Marine Day
+2039-08-11,Thursday,Mountain Day
+2039-09-19,Monday,Respect for the Aged Day
+2039-09-23,Friday,Autumnal Equinox Day
+2039-10-10,Monday,Sports Day
+2039-11-03,Thursday,Culture Day
+2039-11-23,Wednesday,Labor Thanksgiving Day
+2040-01-02,Monday,Bank Holiday; Substitute Holiday
+2040-01-03,Tuesday,Bank Holiday
+2040-01-09,Monday,Coming of Age Day
+2040-02-23,Thursday,Emperor's Birthday
+2040-03-20,Tuesday,Vernal Equinox Day
+2040-04-30,Monday,Substitute Holiday
+2040-05-03,Thursday,Constitution Day
+2040-05-04,Friday,Greenery Day
+2040-07-16,Monday,Marine Day
+2040-09-17,Monday,Respect for the Aged Day
+2040-10-08,Monday,Sports Day
+2040-11-23,Friday,Labor Thanksgiving Day
+2040-12-31,Monday,Bank Holiday
+2041-01-01,Tuesday,Bank Holiday; New Year's Day
+2041-01-02,Wednesday,Bank Holiday
+2041-01-03,Thursday,Bank Holiday
+2041-01-14,Monday,Coming of Age Day
+2041-02-11,Monday,Foundation Day
+2041-03-20,Wednesday,Vernal Equinox Day
+2041-04-29,Monday,Showa Day
+2041-05-03,Friday,Constitution Day
+2041-05-06,Monday,Substitute Holiday
+2041-07-15,Monday,Marine Day
+2041-08-12,Monday,Substitute Holiday
+2041-09-16,Monday,Respect for the Aged Day
+2041-09-23,Monday,Autumnal Equinox Day
+2041-10-14,Monday,Sports Day
+2041-11-04,Monday,Substitute Holiday
+2041-12-31,Tuesday,Bank Holiday
+2042-01-01,Wednesday,Bank Holiday; New Year's Day
+2042-01-02,Thursday,Bank Holiday
+2042-01-03,Friday,Bank Holiday
+2042-01-13,Monday,Coming of Age Day
+2042-02-11,Tuesday,Foundation Day
+2042-02-24,Monday,Substitute Holiday
+2042-03-20,Thursday,Vernal Equinox Day
+2042-04-29,Tuesday,Showa Day
+2042-05-05,Monday,Children's Day
+2042-05-06,Tuesday,Substitute Holiday
+2042-07-21,Monday,Marine Day
+2042-08-11,Monday,Mountain Day
+2042-09-15,Monday,Respect for the Aged Day
+2042-09-23,Tuesday,Autumnal Equinox Day
+2042-10-13,Monday,Sports Day
+2042-11-03,Monday,Culture Day
+2042-11-24,Monday,Substitute Holiday
+2042-12-31,Wednesday,Bank Holiday
+2043-01-01,Thursday,Bank Holiday; New Year's Day
+2043-01-02,Friday,Bank Holiday
+2043-01-12,Monday,Coming of Age Day
+2043-02-11,Wednesday,Foundation Day
+2043-02-23,Monday,Emperor's Birthday
+2043-04-29,Wednesday,Showa Day
+2043-05-04,Monday,Greenery Day
+2043-05-05,Tuesday,Children's Day
+2043-05-06,Wednesday,Substitute Holiday
+2043-07-20,Monday,Marine Day
+2043-08-11,Tuesday,Mountain Day
+2043-09-21,Monday,Respect for the Aged Day
+2043-09-22,Tuesday,National Holiday
+2043-09-23,Wednesday,Autumnal Equinox Day
+2043-10-12,Monday,Sports Day
+2043-11-03,Tuesday,Culture Day
+2043-11-23,Monday,Labor Thanksgiving Day
+2043-12-31,Thursday,Bank Holiday
+2044-01-01,Friday,Bank Holiday; New Year's Day
+2044-01-11,Monday,Coming of Age Day
+2044-02-11,Thursday,Foundation Day
+2044-02-23,Tuesday,Emperor's Birthday
+2044-03-21,Monday,Substitute Holiday
+2044-04-29,Friday,Showa Day
+2044-05-03,Tuesday,Constitution Day
+2044-05-04,Wednesday,Greenery Day
+2044-05-05,Thursday,Children's Day
+2044-07-18,Monday,Marine Day
+2044-08-11,Thursday,Mountain Day
+2044-09-19,Monday,Respect for the Aged Day
+2044-09-22,Thursday,Autumnal Equinox Day
+2044-10-10,Monday,Sports Day
+2044-11-03,Thursday,Culture Day
+2044-11-23,Wednesday,Labor Thanksgiving Day
+2045-01-02,Monday,Bank Holiday; Substitute Holiday
+2045-01-03,Tuesday,Bank Holiday
+2045-01-09,Monday,Coming of Age Day
+2045-02-23,Thursday,Emperor's Birthday
+2045-03-20,Monday,Vernal Equinox Day
+2045-05-03,Wednesday,Constitution Day
+2045-05-04,Thursday,Greenery Day
+2045-05-05,Friday,Children's Day
+2045-07-17,Monday,Marine Day
+2045-08-11,Friday,Mountain Day
+2045-09-18,Monday,Respect for the Aged Day
+2045-09-22,Friday,Autumnal Equinox Day
+2045-10-09,Monday,Sports Day
+2045-11-03,Friday,Culture Day
+2045-11-23,Thursday,Labor Thanksgiving Day
+2046-01-01,Monday,Bank Holiday; New Year's Day
+2046-01-02,Tuesday,Bank Holiday
+2046-01-03,Wednesday,Bank Holiday
+2046-01-08,Monday,Coming of Age Day
+2046-02-12,Monday,Substitute Holiday
+2046-02-23,Friday,Emperor's Birthday
+2046-03-20,Tuesday,Vernal Equinox Day
+2046-04-30,Monday,Substitute Holiday
+2046-05-03,Thursday,Constitution Day
+2046-05-04,Friday,Greenery Day
+2046-07-16,Monday,Marine Day
+2046-09-17,Monday,Respect for the Aged Day
+2046-09-24,Monday,Substitute Holiday
+2046-10-08,Monday,Sports Day
+2046-11-23,Friday,Labor Thanksgiving Day
+2046-12-31,Monday,Bank Holiday
+2047-01-01,Tuesday,Bank Holiday; New Year's Day
+2047-01-02,Wednesday,Bank Holiday
+2047-01-03,Thursday,Bank Holiday
+2047-01-14,Monday,Coming of Age Day
+2047-02-11,Monday,Foundation Day
+2047-03-21,Thursday,Vernal Equinox Day
+2047-04-29,Monday,Showa Day
+2047-05-03,Friday,Constitution Day
+2047-05-06,Monday,Substitute Holiday
+2047-07-15,Monday,Marine Day
+2047-08-12,Monday,Substitute Holiday
+2047-09-16,Monday,Respect for the Aged Day
+2047-09-23,Monday,Autumnal Equinox Day
+2047-10-14,Monday,Sports Day
+2047-11-04,Monday,Substitute Holiday
+2047-12-31,Tuesday,Bank Holiday
+2048-01-01,Wednesday,Bank Holiday; New Year's Day
+2048-01-02,Thursday,Bank Holiday
+2048-01-03,Friday,Bank Holiday
+2048-01-13,Monday,Coming of Age Day
+2048-02-11,Tuesday,Foundation Day
+2048-02-24,Monday,Substitute Holiday
+2048-03-20,Friday,Vernal Equinox Day
+2048-04-29,Wednesday,Showa Day
+2048-05-04,Monday,Greenery Day
+2048-05-05,Tuesday,Children's Day
+2048-05-06,Wednesday,Substitute Holiday
+2048-07-20,Monday,Marine Day
+2048-08-11,Tuesday,Mountain Day
+2048-09-21,Monday,Respect for the Aged Day
+2048-09-22,Tuesday,Autumnal Equinox Day
+2048-10-12,Monday,Sports Day
+2048-11-03,Tuesday,Culture Day
+2048-11-23,Monday,Labor Thanksgiving Day
+2048-12-31,Thursday,Bank Holiday
+2049-01-01,Friday,Bank Holiday; New Year's Day
+2049-01-11,Monday,Coming of Age Day
+2049-02-11,Thursday,Foundation Day
+2049-02-23,Tuesday,Emperor's Birthday
+2049-04-29,Thursday,Showa Day
+2049-05-03,Monday,Constitution Day
+2049-05-04,Tuesday,Greenery Day
+2049-05-05,Wednesday,Children's Day
+2049-07-19,Monday,Marine Day
+2049-08-11,Wednesday,Mountain Day
+2049-09-20,Monday,Respect for the Aged Day
+2049-09-21,Tuesday,National Holiday
+2049-09-22,Wednesday,Autumnal Equinox Day
+2049-10-11,Monday,Sports Day
+2049-11-03,Wednesday,Culture Day
+2049-11-23,Tuesday,Labor Thanksgiving Day
+2049-12-31,Friday,Bank Holiday
+2050-01-03,Monday,Bank Holiday
+2050-01-10,Monday,Coming of Age Day
+2050-02-11,Friday,Foundation Day
+2050-02-23,Wednesday,Emperor's Birthday
+2050-03-21,Monday,Substitute Holiday
+2050-04-29,Friday,Showa Day
+2050-05-03,Tuesday,Constitution Day
+2050-05-04,Wednesday,Greenery Day
+2050-05-05,Thursday,Children's Day
+2050-07-18,Monday,Marine Day
+2050-08-11,Thursday,Mountain Day
+2050-09-19,Monday,Respect for the Aged Day
+2050-09-23,Friday,Autumnal Equinox Day
+2050-10-10,Monday,Sports Day
+2050-11-03,Thursday,Culture Day
+2050-11-23,Wednesday,Labor Thanksgiving Day
+2051-01-02,Monday,Bank Holiday; Substitute Holiday
+2051-01-03,Tuesday,Bank Holiday
+2051-01-09,Monday,Coming of Age Day
+2051-02-23,Thursday,Emperor's Birthday
+2051-03-21,Tuesday,Vernal Equinox Day
+2051-05-03,Wednesday,Constitution Day
+2051-05-04,Thursday,Greenery Day
+2051-05-05,Friday,Children's Day
+2051-07-17,Monday,Marine Day
+2051-08-11,Friday,Mountain Day
+2051-09-18,Monday,Respect for the Aged Day
+2051-10-09,Monday,Sports Day
+2051-11-03,Friday,Culture Day
+2051-11-23,Thursday,Labor Thanksgiving Day
+2052-01-01,Monday,Bank Holiday; New Year's Day
+2052-01-02,Tuesday,Bank Holiday
+2052-01-03,Wednesday,Bank Holiday
+2052-01-08,Monday,Coming of Age Day
+2052-02-12,Monday,Substitute Holiday
+2052-02-23,Friday,Emperor's Birthday
+2052-03-20,Wednesday,Vernal Equinox Day
+2052-04-29,Monday,Showa Day
+2052-05-03,Friday,Constitution Day
+2052-05-06,Monday,Substitute Holiday
+2052-07-15,Monday,Marine Day
+2052-08-12,Monday,Substitute Holiday
+2052-09-16,Monday,Respect for the Aged Day
+2052-09-23,Monday,Substitute Holiday
+2052-10-14,Monday,Sports Day
+2052-11-04,Monday,Substitute Holiday
+2052-12-31,Tuesday,Bank Holiday
+2053-01-01,Wednesday,Bank Holiday; New Year's Day
+2053-01-02,Thursday,Bank Holiday
+2053-01-03,Friday,Bank Holiday
+2053-01-13,Monday,Coming of Age Day
+2053-02-11,Tuesday,Foundation Day
+2053-02-24,Monday,Substitute Holiday
+2053-03-20,Thursday,Vernal Equinox Day
+2053-04-29,Tuesday,Showa Day
+2053-05-05,Monday,Children's Day
+2053-05-06,Tuesday,Substitute Holiday
+2053-07-21,Monday,Marine Day
+2053-08-11,Monday,Mountain Day
+2053-09-15,Monday,Respect for the Aged Day
+2053-09-22,Monday,Autumnal Equinox Day
+2053-10-13,Monday,Sports Day
+2053-11-03,Monday,Culture Day
+2053-11-24,Monday,Substitute Holiday
+2053-12-31,Wednesday,Bank Holiday
+2054-01-01,Thursday,Bank Holiday; New Year's Day
+2054-01-02,Friday,Bank Holiday
+2054-01-12,Monday,Coming of Age Day
+2054-02-11,Wednesday,Foundation Day
+2054-02-23,Monday,Emperor's Birthday
+2054-03-20,Friday,Vernal Equinox Day
+2054-04-29,Wednesday,Showa Day
+2054-05-04,Monday,Greenery Day
+2054-05-05,Tuesday,Children's Day
+2054-05-06,Wednesday,Substitute Holiday
+2054-07-20,Monday,Marine Day
+2054-08-11,Tuesday,Mountain Day
+2054-09-21,Monday,Respect for the Aged Day
+2054-09-22,Tuesday,National Holiday
+2054-09-23,Wednesday,Autumnal Equinox Day
+2054-10-12,Monday,Sports Day
+2054-11-03,Tuesday,Culture Day
+2054-11-23,Monday,Labor Thanksgiving Day
+2054-12-31,Thursday,Bank Holiday
+2055-01-01,Friday,Bank Holiday; New Year's Day
+2055-01-11,Monday,Coming of Age Day
+2055-02-11,Thursday,Foundation Day
+2055-02-23,Tuesday,Emperor's Birthday
+2055-03-22,Monday,Substitute Holiday
+2055-04-29,Thursday,Showa Day
+2055-05-03,Monday,Constitution Day
+2055-05-04,Tuesday,Greenery Day
+2055-05-05,Wednesday,Children's Day
+2055-07-19,Monday,Marine Day
+2055-08-11,Wednesday,Mountain Day
+2055-09-20,Monday,Respect for the Aged Day
+2055-09-23,Thursday,Autumnal Equinox Day
+2055-10-11,Monday,Sports Day
+2055-11-03,Wednesday,Culture Day
+2055-11-23,Tuesday,Labor Thanksgiving Day
+2055-12-31,Friday,Bank Holiday
+2056-01-03,Monday,Bank Holiday
+2056-01-10,Monday,Coming of Age Day
+2056-02-11,Friday,Foundation Day
+2056-02-23,Wednesday,Emperor's Birthday
+2056-03-20,Monday,Vernal Equinox Day
+2056-05-03,Wednesday,Constitution Day
+2056-05-04,Thursday,Greenery Day
+2056-05-05,Friday,Children's Day
+2056-07-17,Monday,Marine Day
+2056-08-11,Friday,Mountain Day
+2056-09-18,Monday,Respect for the Aged Day
+2056-09-22,Friday,Autumnal Equinox Day
+2056-10-09,Monday,Sports Day
+2056-11-03,Friday,Culture Day
+2056-11-23,Thursday,Labor Thanksgiving Day
+2057-01-01,Monday,Bank Holiday; New Year's Day
+2057-01-02,Tuesday,Bank Holiday
+2057-01-03,Wednesday,Bank Holiday
+2057-01-08,Monday,Coming of Age Day
+2057-02-12,Monday,Substitute Holiday
+2057-02-23,Friday,Emperor's Birthday
+2057-03-20,Tuesday,Vernal Equinox Day
+2057-04-30,Monday,Substitute Holiday
+2057-05-03,Thursday,Constitution Day
+2057-05-04,Friday,Greenery Day
+2057-07-16,Monday,Marine Day
+2057-09-17,Monday,Respect for the Aged Day
+2057-10-08,Monday,Sports Day
+2057-11-23,Friday,Labor Thanksgiving Day
+2057-12-31,Monday,Bank Holiday
+2058-01-01,Tuesday,Bank Holiday; New Year's Day
+2058-01-02,Wednesday,Bank Holiday
+2058-01-03,Thursday,Bank Holiday
+2058-01-14,Monday,Coming of Age Day
+2058-02-11,Monday,Foundation Day
+2058-03-20,Wednesday,Vernal Equinox Day
+2058-04-29,Monday,Showa Day
+2058-05-03,Friday,Constitution Day
+2058-05-06,Monday,Substitute Holiday
+2058-07-15,Monday,Marine Day
+2058-08-12,Monday,Substitute Holiday
+2058-09-16,Monday,Respect for the Aged Day
+2058-09-23,Monday,Autumnal Equinox Day
+2058-10-14,Monday,Sports Day
+2058-11-04,Monday,Substitute Holiday
+2058-12-31,Tuesday,Bank Holiday
+2059-01-01,Wednesday,Bank Holiday; New Year's Day
+2059-01-02,Thursday,Bank Holiday
+2059-01-03,Friday,Bank Holiday
+2059-01-13,Monday,Coming of Age Day
+2059-02-11,Tuesday,Foundation Day
+2059-02-24,Monday,Substitute Holiday
+2059-03-20,Thursday,Vernal Equinox Day
+2059-04-29,Tuesday,Showa Day
+2059-05-05,Monday,Children's Day
+2059-05-06,Tuesday,Substitute Holiday
+2059-07-21,Monday,Marine Day
+2059-08-11,Monday,Mountain Day
+2059-09-15,Monday,Respect for the Aged Day
+2059-09-23,Tuesday,Autumnal Equinox Day
+2059-10-13,Monday,Sports Day
+2059-11-03,Monday,Culture Day
+2059-11-24,Monday,Substitute Holiday
+2059-12-31,Wednesday,Bank Holiday
+2060-01-01,Thursday,Bank Holiday; New Year's Day
+2060-01-02,Friday,Bank Holiday
+2060-01-12,Monday,Coming of Age Day
+2060-02-11,Wednesday,Foundation Day
+2060-02-23,Monday,Emperor's Birthday
+2060-04-29,Thursday,Showa Day
+2060-05-03,Monday,Constitution Day
+2060-05-04,Tuesday,Greenery Day
+2060-05-05,Wednesday,Children's Day
+2060-07-19,Monday,Marine Day
+2060-08-11,Wednesday,Mountain Day
+2060-09-20,Monday,Respect for the Aged Day
+2060-09-21,Tuesday,National Holiday
+2060-09-22,Wednesday,Autumnal Equinox Day
+2060-10-11,Monday,Sports Day
+2060-11-03,Wednesday,Culture Day
+2060-11-23,Tuesday,Labor Thanksgiving Day
+2060-12-31,Friday,Bank Holiday
+2061-01-03,Monday,Bank Holiday
+2061-01-10,Monday,Coming of Age Day
+2061-02-11,Friday,Foundation Day
+2061-02-23,Wednesday,Emperor's Birthday
+2061-03-21,Monday,Substitute Holiday
+2061-04-29,Friday,Showa Day
+2061-05-03,Tuesday,Constitution Day
+2061-05-04,Wednesday,Greenery Day
+2061-05-05,Thursday,Children's Day
+2061-07-18,Monday,Marine Day
+2061-08-11,Thursday,Mountain Day
+2061-09-19,Monday,Respect for the Aged Day
+2061-09-22,Thursday,Autumnal Equinox Day
+2061-10-10,Monday,Sports Day
+2061-11-03,Thursday,Culture Day
+2061-11-23,Wednesday,Labor Thanksgiving Day
+2062-01-02,Monday,Bank Holiday; Substitute Holiday
+2062-01-03,Tuesday,Bank Holiday
+2062-01-09,Monday,Coming of Age Day
+2062-02-23,Thursday,Emperor's Birthday
+2062-03-20,Monday,Vernal Equinox Day
+2062-05-03,Wednesday,Constitution Day
+2062-05-04,Thursday,Greenery Day
+2062-05-05,Friday,Children's Day
+2062-07-17,Monday,Marine Day
+2062-08-11,Friday,Mountain Day
+2062-09-18,Monday,Respect for the Aged Day
+2062-10-09,Monday,Sports Day
+2062-11-03,Friday,Culture Day
+2062-11-23,Thursday,Labor Thanksgiving Day
+2063-01-01,Monday,Bank Holiday; New Year's Day
+2063-01-02,Tuesday,Bank Holiday
+2063-01-03,Wednesday,Bank Holiday
+2063-01-08,Monday,Coming of Age Day
+2063-02-12,Monday,Substitute Holiday
+2063-02-23,Friday,Emperor's Birthday
+2063-03-20,Tuesday,Vernal Equinox Day
+2063-04-30,Monday,Substitute Holiday
+2063-05-03,Thursday,Constitution Day
+2063-05-04,Friday,Greenery Day
+2063-07-16,Monday,Marine Day
+2063-09-17,Monday,Respect for the Aged Day
+2063-09-24,Monday,Substitute Holiday
+2063-10-08,Monday,Sports Day
+2063-11-23,Friday,Labor Thanksgiving Day
+2063-12-31,Monday,Bank Holiday
+2064-01-01,Tuesday,Bank Holiday; New Year's Day
+2064-01-02,Wednesday,Bank Holiday
+2064-01-03,Thursday,Bank Holiday
+2064-01-14,Monday,Coming of Age Day
+2064-02-11,Monday,Foundation Day
+2064-03-20,Thursday,Vernal Equinox Day
+2064-04-29,Tuesday,Showa Day
+2064-05-05,Monday,Children's Day
+2064-05-06,Tuesday,Substitute Holiday
+2064-07-21,Monday,Marine Day
+2064-08-11,Monday,Mountain Day
+2064-09-15,Monday,Respect for the Aged Day
+2064-09-22,Monday,Autumnal Equinox Day
+2064-10-13,Monday,Sports Day
+2064-11-03,Monday,Culture Day
+2064-11-24,Monday,Substitute Holiday
+2064-12-31,Wednesday,Bank Holiday
+2065-01-01,Thursday,Bank Holiday; New Year's Day
+2065-01-02,Friday,Bank Holiday
+2065-01-12,Monday,Coming of Age Day
+2065-02-11,Wednesday,Foundation Day
+2065-02-23,Monday,Emperor's Birthday
+2065-03-20,Friday,Vernal Equinox Day
+2065-04-29,Wednesday,Showa Day
+2065-05-04,Monday,Greenery Day
+2065-05-05,Tuesday,Children's Day
+2065-05-06,Wednesday,Substitute Holiday
+2065-07-20,Monday,Marine Day
+2065-08-11,Tuesday,Mountain Day
+2065-09-21,Monday,Respect for the Aged Day
+2065-09-22,Tuesday,Autumnal Equinox Day
+2065-10-12,Monday,Sports Day
+2065-11-03,Tuesday,Culture Day
+2065-11-23,Monday,Labor Thanksgiving Day
+2065-12-31,Thursday,Bank Holiday
+2066-01-01,Friday,Bank Holiday; New Year's Day
+2066-01-11,Monday,Coming of Age Day
+2066-02-11,Thursday,Foundation Day
+2066-02-23,Tuesday,Emperor's Birthday
+2066-04-29,Thursday,Showa Day
+2066-05-03,Monday,Constitution Day
+2066-05-04,Tuesday,Greenery Day
+2066-05-05,Wednesday,Children's Day
+2066-07-19,Monday,Marine Day
+2066-08-11,Wednesday,Mountain Day
+2066-09-20,Monday,Respect for the Aged Day
+2066-09-23,Thursday,Autumnal Equinox Day
+2066-10-11,Monday,Sports Day
+2066-11-03,Wednesday,Culture Day
+2066-11-23,Tuesday,Labor Thanksgiving Day
+2066-12-31,Friday,Bank Holiday
+2067-01-03,Monday,Bank Holiday
+2067-01-10,Monday,Coming of Age Day
+2067-02-11,Friday,Foundation Day
+2067-02-23,Wednesday,Emperor's Birthday
+2067-03-21,Monday,Substitute Holiday
+2067-04-29,Friday,Showa Day
+2067-05-03,Tuesday,Constitution Day
+2067-05-04,Wednesday,Greenery Day
+2067-05-05,Thursday,Children's Day
+2067-07-18,Monday,Marine Day
+2067-08-11,Thursday,Mountain Day
+2067-09-19,Monday,Respect for the Aged Day
+2067-09-23,Friday,Autumnal Equinox Day
+2067-10-10,Monday,Sports Day
+2067-11-03,Thursday,Culture Day
+2067-11-23,Wednesday,Labor Thanksgiving Day
+2068-01-02,Monday,Bank Holiday; Substitute Holiday
+2068-01-03,Tuesday,Bank Holiday
+2068-01-09,Monday,Coming of Age Day
+2068-02-23,Thursday,Emperor's Birthday
+2068-03-20,Tuesday,Vernal Equinox Day
+2068-04-30,Monday,Substitute Holiday
+2068-05-03,Thursday,Constitution Day
+2068-05-04,Friday,Greenery Day
+2068-07-16,Monday,Marine Day
+2068-09-17,Monday,Respect for the Aged Day
+2068-10-08,Monday,Sports Day
+2068-11-23,Friday,Labor Thanksgiving Day
+2068-12-31,Monday,Bank Holiday
+2069-01-01,Tuesday,Bank Holiday; New Year's Day
+2069-01-02,Wednesday,Bank Holiday
+2069-01-03,Thursday,Bank Holiday
+2069-01-14,Monday,Coming of Age Day
+2069-02-11,Monday,Foundation Day
+2069-03-20,Wednesday,Vernal Equinox Day
+2069-04-29,Monday,Showa Day
+2069-05-03,Friday,Constitution Day
+2069-05-06,Monday,Substitute Holiday
+2069-07-15,Monday,Marine Day
+2069-08-12,Monday,Substitute Holiday
+2069-09-16,Monday,Respect for the Aged Day
+2069-09-23,Monday,Substitute Holiday
+2069-10-14,Monday,Sports Day
+2069-11-04,Monday,Substitute Holiday
+2069-12-31,Tuesday,Bank Holiday
+2070-01-01,Wednesday,Bank Holiday; New Year's Day
+2070-01-02,Thursday,Bank Holiday
+2070-01-03,Friday,Bank Holiday
+2070-01-13,Monday,Coming of Age Day
+2070-02-11,Tuesday,Foundation Day
+2070-02-24,Monday,Substitute Holiday
+2070-03-20,Thursday,Vernal Equinox Day
+2070-04-29,Tuesday,Showa Day
+2070-05-05,Monday,Children's Day
+2070-05-06,Tuesday,Substitute Holiday
+2070-07-21,Monday,Marine Day
+2070-08-11,Monday,Mountain Day
+2070-09-15,Monday,Respect for the Aged Day
+2070-09-23,Tuesday,Autumnal Equinox Day
+2070-10-13,Monday,Sports Day
+2070-11-03,Monday,Culture Day
+2070-11-24,Monday,Substitute Holiday
+2070-12-31,Wednesday,Bank Holiday
+2071-01-01,Thursday,Bank Holiday; New Year's Day
+2071-01-02,Friday,Bank Holiday
+2071-01-12,Monday,Coming of Age Day
+2071-02-11,Wednesday,Foundation Day
+2071-02-23,Monday,Emperor's Birthday
+2071-03-20,Friday,Vernal Equinox Day
+2071-04-29,Wednesday,Showa Day
+2071-05-04,Monday,Greenery Day
+2071-05-05,Tuesday,Children's Day
+2071-05-06,Wednesday,Substitute Holiday
+2071-07-20,Monday,Marine Day
+2071-08-11,Tuesday,Mountain Day
+2071-09-21,Monday,Respect for the Aged Day
+2071-09-22,Tuesday,National Holiday
+2071-09-23,Wednesday,Autumnal Equinox Day
+2071-10-12,Monday,Sports Day
+2071-11-03,Tuesday,Culture Day
+2071-11-23,Monday,Labor Thanksgiving Day
+2071-12-31,Thursday,Bank Holiday
+2072-01-01,Friday,Bank Holiday; New Year's Day
+2072-01-11,Monday,Coming of Age Day
+2072-02-11,Thursday,Foundation Day
+2072-02-23,Tuesday,Emperor's Birthday
+2072-03-21,Monday,Substitute Holiday
+2072-04-29,Friday,Showa Day
+2072-05-03,Tuesday,Constitution Day
+2072-05-04,Wednesday,Greenery Day
+2072-05-05,Thursday,Children's Day
+2072-07-18,Monday,Marine Day
+2072-08-11,Thursday,Mountain Day
+2072-09-19,Monday,Respect for the Aged Day
+2072-09-22,Thursday,Autumnal Equinox Day
+2072-10-10,Monday,Sports Day
+2072-11-03,Thursday,Culture Day
+2072-11-23,Wednesday,Labor Thanksgiving Day
+2073-01-02,Monday,Bank Holiday; Substitute Holiday
+2073-01-03,Tuesday,Bank Holiday
+2073-01-09,Monday,Coming of Age Day
+2073-02-23,Thursday,Emperor's Birthday
+2073-03-20,Monday,Vernal Equinox Day
+2073-05-03,Wednesday,Constitution Day
+2073-05-04,Thursday,Greenery Day
+2073-05-05,Friday,Children's Day
+2073-07-17,Monday,Marine Day
+2073-08-11,Friday,Mountain Day
+2073-09-18,Monday,Respect for the Aged Day
+2073-09-22,Friday,Autumnal Equinox Day
+2073-10-09,Monday,Sports Day
+2073-11-03,Friday,Culture Day
+2073-11-23,Thursday,Labor Thanksgiving Day
+2074-01-01,Monday,Bank Holiday; New Year's Day
+2074-01-02,Tuesday,Bank Holiday
+2074-01-03,Wednesday,Bank Holiday
+2074-01-08,Monday,Coming of Age Day
+2074-02-12,Monday,Substitute Holiday
+2074-02-23,Friday,Emperor's Birthday
+2074-03-20,Tuesday,Vernal Equinox Day
+2074-04-30,Monday,Substitute Holiday
+2074-05-03,Thursday,Constitution Day
+2074-05-04,Friday,Greenery Day
+2074-07-16,Monday,Marine Day
+2074-09-17,Monday,Respect for the Aged Day
+2074-09-24,Monday,Substitute Holiday
+2074-10-08,Monday,Sports Day
+2074-11-23,Friday,Labor Thanksgiving Day
+2074-12-31,Monday,Bank Holiday
+2075-01-01,Tuesday,Bank Holiday; New Year's Day
+2075-01-02,Wednesday,Bank Holiday
+2075-01-03,Thursday,Bank Holiday
+2075-01-14,Monday,Coming of Age Day
+2075-02-11,Monday,Foundation Day
+2075-03-20,Wednesday,Vernal Equinox Day
+2075-04-29,Monday,Showa Day
+2075-05-03,Friday,Constitution Day
+2075-05-06,Monday,Substitute Holiday
+2075-07-15,Monday,Marine Day
+2075-08-12,Monday,Substitute Holiday
+2075-09-16,Monday,Respect for the Aged Day
+2075-09-23,Monday,Autumnal Equinox Day
+2075-10-14,Monday,Sports Day
+2075-11-04,Monday,Substitute Holiday
+2075-12-31,Tuesday,Bank Holiday
+2076-01-01,Wednesday,Bank Holiday; New Year's Day
+2076-01-02,Thursday,Bank Holiday
+2076-01-03,Friday,Bank Holiday
+2076-01-13,Monday,Coming of Age Day
+2076-02-11,Tuesday,Foundation Day
+2076-02-24,Monday,Substitute Holiday
+2076-03-20,Friday,Vernal Equinox Day
+2076-04-29,Wednesday,Showa Day
+2076-05-04,Monday,Greenery Day
+2076-05-05,Tuesday,Children's Day
+2076-05-06,Wednesday,Substitute Holiday
+2076-07-20,Monday,Marine Day
+2076-08-11,Tuesday,Mountain Day
+2076-09-21,Monday,Respect for the Aged Day
+2076-09-22,Tuesday,Autumnal Equinox Day
+2076-10-12,Monday,Sports Day
+2076-11-03,Tuesday,Culture Day
+2076-11-23,Monday,Labor Thanksgiving Day
+2076-12-31,Thursday,Bank Holiday
+2077-01-01,Friday,Bank Holiday; New Year's Day
+2077-01-11,Monday,Coming of Age Day
+2077-02-11,Thursday,Foundation Day
+2077-02-23,Tuesday,Emperor's Birthday
+2077-04-29,Thursday,Showa Day
+2077-05-03,Monday,Constitution Day
+2077-05-04,Tuesday,Greenery Day
+2077-05-05,Wednesday,Children's Day
+2077-07-19,Monday,Marine Day
+2077-08-11,Wednesday,Mountain Day
+2077-09-20,Monday,Respect for the Aged Day
+2077-09-21,Tuesday,National Holiday
+2077-09-22,Wednesday,Autumnal Equinox Day
+2077-10-11,Monday,Sports Day
+2077-11-03,Wednesday,Culture Day
+2077-11-23,Tuesday,Labor Thanksgiving Day
+2077-12-31,Friday,Bank Holiday
+2078-01-03,Monday,Bank Holiday
+2078-01-10,Monday,Coming of Age Day
+2078-02-11,Friday,Foundation Day
+2078-02-23,Wednesday,Emperor's Birthday
+2078-03-21,Monday,Substitute Holiday
+2078-04-29,Friday,Showa Day
+2078-05-03,Tuesday,Constitution Day
+2078-05-04,Wednesday,Greenery Day
+2078-05-05,Thursday,Children's Day
+2078-07-18,Monday,Marine Day
+2078-08-11,Thursday,Mountain Day
+2078-09-19,Monday,Respect for the Aged Day
+2078-09-22,Thursday,Autumnal Equinox Day
+2078-10-10,Monday,Sports Day
+2078-11-03,Thursday,Culture Day
+2078-11-23,Wednesday,Labor Thanksgiving Day
+2079-01-02,Monday,Bank Holiday; Substitute Holiday
+2079-01-03,Tuesday,Bank Holiday
+2079-01-09,Monday,Coming of Age Day
+2079-02-23,Thursday,Emperor's Birthday
+2079-03-20,Monday,Vernal Equinox Day
+2079-05-03,Wednesday,Constitution Day
+2079-05-04,Thursday,Greenery Day
+2079-05-05,Friday,Children's Day
+2079-07-17,Monday,Marine Day
+2079-08-11,Friday,Mountain Day
+2079-09-18,Monday,Respect for the Aged Day
+2079-10-09,Monday,Sports Day
+2079-11-03,Friday,Culture Day
+2079-11-23,Thursday,Labor Thanksgiving Day
+2080-01-01,Monday,Bank Holiday; New Year's Day
+2080-01-02,Tuesday,Bank Holiday
+2080-01-03,Wednesday,Bank Holiday
+2080-01-08,Monday,Coming of Age Day
+2080-02-12,Monday,Substitute Holiday
+2080-02-23,Friday,Emperor's Birthday
+2080-03-20,Wednesday,Vernal Equinox Day
+2080-04-29,Monday,Showa Day
+2080-05-03,Friday,Constitution Day
+2080-05-06,Monday,Substitute Holiday
+2080-07-15,Monday,Marine Day
+2080-08-12,Monday,Substitute Holiday
+2080-09-16,Monday,Respect for the Aged Day
+2080-09-23,Monday,Substitute Holiday
+2080-10-14,Monday,Sports Day
+2080-11-04,Monday,Substitute Holiday
+2080-12-31,Tuesday,Bank Holiday

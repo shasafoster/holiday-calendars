@@ -1,0 +1,632 @@
+date,weekday,holiday_name
+2026-01-01,Thursday,New Year's Day
+2026-01-02,Friday,Day after New Year's Day
+2026-01-26,Monday,Auckland Anniversary Day
+2026-02-06,Friday,Waitangi Day
+2026-04-03,Friday,Good Friday
+2026-04-06,Monday,Easter Monday
+2026-04-27,Monday,Anzac Day (observed)
+2026-06-01,Monday,King's Birthday
+2026-07-10,Friday,Matariki
+2026-10-26,Monday,Labour Day
+2026-12-25,Friday,Christmas Day
+2026-12-28,Monday,Boxing Day (observed)
+2027-01-01,Friday,New Year's Day
+2027-01-04,Monday,Day after New Year's Day (observed)
+2027-02-01,Monday,Auckland Anniversary Day
+2027-02-08,Monday,Waitangi Day (observed)
+2027-03-26,Friday,Good Friday
+2027-03-29,Monday,Easter Monday
+2027-04-26,Monday,Anzac Day (observed)
+2027-06-07,Monday,King's Birthday
+2027-06-25,Friday,Matariki
+2027-10-25,Monday,Labour Day
+2027-12-27,Monday,Christmas Day (observed)
+2027-12-28,Tuesday,Boxing Day (observed)
+2028-01-03,Monday,New Year's Day (observed)
+2028-01-04,Tuesday,Day after New Year's Day (observed)
+2028-01-31,Monday,Auckland Anniversary Day
+2028-02-07,Monday,Waitangi Day (observed)
+2028-04-14,Friday,Good Friday
+2028-04-17,Monday,Easter Monday
+2028-04-25,Tuesday,Anzac Day
+2028-06-05,Monday,King's Birthday
+2028-07-14,Friday,Matariki
+2028-10-23,Monday,Labour Day
+2028-12-25,Monday,Christmas Day
+2028-12-26,Tuesday,Boxing Day
+2029-01-01,Monday,New Year's Day
+2029-01-02,Tuesday,Day after New Year's Day
+2029-01-29,Monday,Auckland Anniversary Day
+2029-02-06,Tuesday,Waitangi Day
+2029-03-30,Friday,Good Friday
+2029-04-02,Monday,Easter Monday
+2029-04-25,Wednesday,Anzac Day
+2029-06-04,Monday,King's Birthday
+2029-07-06,Friday,Matariki
+2029-10-22,Monday,Labour Day
+2029-12-25,Tuesday,Christmas Day
+2029-12-26,Wednesday,Boxing Day
+2030-01-01,Tuesday,New Year's Day
+2030-01-02,Wednesday,Day after New Year's Day
+2030-01-28,Monday,Auckland Anniversary Day
+2030-02-06,Wednesday,Waitangi Day
+2030-04-19,Friday,Good Friday
+2030-04-22,Monday,Easter Monday
+2030-04-25,Thursday,Anzac Day
+2030-06-03,Monday,King's Birthday
+2030-06-21,Friday,Matariki
+2030-10-28,Monday,Labour Day
+2030-12-25,Wednesday,Christmas Day
+2030-12-26,Thursday,Boxing Day
+2031-01-01,Wednesday,New Year's Day
+2031-01-02,Thursday,Day after New Year's Day
+2031-01-27,Monday,Auckland Anniversary Day
+2031-02-06,Thursday,Waitangi Day
+2031-04-11,Friday,Good Friday
+2031-04-14,Monday,Easter Monday
+2031-04-25,Friday,Anzac Day
+2031-06-02,Monday,King's Birthday
+2031-07-11,Friday,Matariki
+2031-10-27,Monday,Labour Day
+2031-12-25,Thursday,Christmas Day
+2031-12-26,Friday,Boxing Day
+2032-01-01,Thursday,New Year's Day
+2032-01-02,Friday,Day after New Year's Day
+2032-01-26,Monday,Auckland Anniversary Day
+2032-02-06,Friday,Waitangi Day
+2032-03-26,Friday,Good Friday
+2032-03-29,Monday,Easter Monday
+2032-04-26,Monday,Anzac Day (observed)
+2032-06-07,Monday,King's Birthday
+2032-07-02,Friday,Matariki
+2032-10-25,Monday,Labour Day
+2032-12-27,Monday,Christmas Day (observed)
+2032-12-28,Tuesday,Boxing Day (observed)
+2033-01-03,Monday,New Year's Day (observed)
+2033-01-04,Tuesday,Day after New Year's Day (observed)
+2033-01-31,Monday,Auckland Anniversary Day
+2033-02-07,Monday,Waitangi Day (observed)
+2033-04-15,Friday,Good Friday
+2033-04-18,Monday,Easter Monday
+2033-04-25,Monday,Anzac Day
+2033-06-06,Monday,King's Birthday
+2033-06-24,Friday,Matariki
+2033-10-24,Monday,Labour Day
+2033-12-26,Monday,Boxing Day
+2033-12-27,Tuesday,Christmas Day (observed)
+2034-01-02,Monday,Day after New Year's Day
+2034-01-03,Tuesday,New Year's Day (observed)
+2034-01-30,Monday,Auckland Anniversary Day
+2034-02-06,Monday,Waitangi Day
+2034-04-07,Friday,Good Friday
+2034-04-10,Monday,Easter Monday
+2034-04-25,Tuesday,Anzac Day
+2034-06-05,Monday,King's Birthday
+2034-07-07,Friday,Matariki
+2034-10-23,Monday,Labour Day
+2034-12-25,Monday,Christmas Day
+2034-12-26,Tuesday,Boxing Day
+2035-01-01,Monday,New Year's Day
+2035-01-02,Tuesday,Day after New Year's Day
+2035-01-29,Monday,Auckland Anniversary Day
+2035-02-06,Tuesday,Waitangi Day
+2035-03-23,Friday,Good Friday
+2035-03-26,Monday,Easter Monday
+2035-04-25,Wednesday,Anzac Day
+2035-06-04,Monday,King's Birthday
+2035-06-29,Friday,Matariki
+2035-10-22,Monday,Labour Day
+2035-12-25,Tuesday,Christmas Day
+2035-12-26,Wednesday,Boxing Day
+2036-01-01,Tuesday,New Year's Day
+2036-01-02,Wednesday,Day after New Year's Day
+2036-01-28,Monday,Auckland Anniversary Day
+2036-02-06,Wednesday,Waitangi Day
+2036-04-11,Friday,Good Friday
+2036-04-14,Monday,Easter Monday
+2036-04-25,Friday,Anzac Day
+2036-06-02,Monday,King's Birthday
+2036-07-18,Friday,Matariki
+2036-10-27,Monday,Labour Day
+2036-12-25,Thursday,Christmas Day
+2036-12-26,Friday,Boxing Day
+2037-01-01,Thursday,New Year's Day
+2037-01-02,Friday,Day after New Year's Day
+2037-01-26,Monday,Auckland Anniversary Day
+2037-02-06,Friday,Waitangi Day
+2037-04-03,Friday,Good Friday
+2037-04-06,Monday,Easter Monday
+2037-04-27,Monday,Anzac Day (observed)
+2037-06-01,Monday,King's Birthday
+2037-07-10,Friday,Matariki
+2037-10-26,Monday,Labour Day
+2037-12-25,Friday,Christmas Day
+2037-12-28,Monday,Boxing Day (observed)
+2038-01-01,Friday,New Year's Day
+2038-01-04,Monday,Day after New Year's Day (observed)
+2038-02-01,Monday,Auckland Anniversary Day
+2038-02-08,Monday,Waitangi Day (observed)
+2038-04-23,Friday,Good Friday
+2038-04-26,Monday,Anzac Day (observed); Easter Monday
+2038-06-07,Monday,King's Birthday
+2038-06-25,Friday,Matariki
+2038-10-25,Monday,Labour Day
+2038-12-27,Monday,Christmas Day (observed)
+2038-12-28,Tuesday,Boxing Day (observed)
+2039-01-03,Monday,New Year's Day (observed)
+2039-01-04,Tuesday,Day after New Year's Day (observed)
+2039-01-31,Monday,Auckland Anniversary Day
+2039-02-07,Monday,Waitangi Day (observed)
+2039-04-08,Friday,Good Friday
+2039-04-11,Monday,Easter Monday
+2039-04-25,Monday,Anzac Day
+2039-06-06,Monday,King's Birthday
+2039-07-15,Friday,Matariki
+2039-10-24,Monday,Labour Day
+2039-12-26,Monday,Boxing Day
+2039-12-27,Tuesday,Christmas Day (observed)
+2040-01-02,Monday,Day after New Year's Day
+2040-01-03,Tuesday,New Year's Day (observed)
+2040-01-30,Monday,Auckland Anniversary Day
+2040-02-06,Monday,Waitangi Day
+2040-03-30,Friday,Good Friday
+2040-04-02,Monday,Easter Monday
+2040-04-25,Wednesday,Anzac Day
+2040-06-04,Monday,King's Birthday
+2040-07-06,Friday,Matariki
+2040-10-22,Monday,Labour Day
+2040-12-25,Tuesday,Christmas Day
+2040-12-26,Wednesday,Boxing Day
+2041-01-01,Tuesday,New Year's Day
+2041-01-02,Wednesday,Day after New Year's Day
+2041-01-28,Monday,Auckland Anniversary Day
+2041-02-06,Wednesday,Waitangi Day
+2041-04-19,Friday,Good Friday
+2041-04-22,Monday,Easter Monday
+2041-04-25,Thursday,Anzac Day
+2041-06-03,Monday,King's Birthday
+2041-07-19,Friday,Matariki
+2041-10-28,Monday,Labour Day
+2041-12-25,Wednesday,Christmas Day
+2041-12-26,Thursday,Boxing Day
+2042-01-01,Wednesday,New Year's Day
+2042-01-02,Thursday,Day after New Year's Day
+2042-01-27,Monday,Auckland Anniversary Day
+2042-02-06,Thursday,Waitangi Day
+2042-04-04,Friday,Good Friday
+2042-04-07,Monday,Easter Monday
+2042-04-25,Friday,Anzac Day
+2042-06-02,Monday,King's Birthday
+2042-07-11,Friday,Matariki
+2042-10-27,Monday,Labour Day
+2042-12-25,Thursday,Christmas Day
+2042-12-26,Friday,Boxing Day
+2043-01-01,Thursday,New Year's Day
+2043-01-02,Friday,Day after New Year's Day
+2043-01-26,Monday,Auckland Anniversary Day
+2043-02-06,Friday,Waitangi Day
+2043-03-27,Friday,Good Friday
+2043-03-30,Monday,Easter Monday
+2043-04-27,Monday,Anzac Day (observed)
+2043-06-01,Monday,King's Birthday
+2043-07-03,Friday,Matariki
+2043-10-26,Monday,Labour Day
+2043-12-25,Friday,Christmas Day
+2043-12-28,Monday,Boxing Day (observed)
+2044-01-01,Friday,New Year's Day
+2044-01-04,Monday,Day after New Year's Day (observed)
+2044-02-01,Monday,Auckland Anniversary Day
+2044-02-08,Monday,Waitangi Day (observed)
+2044-04-15,Friday,Good Friday
+2044-04-18,Monday,Easter Monday
+2044-04-25,Monday,Anzac Day
+2044-06-06,Monday,King's Birthday
+2044-06-24,Friday,Matariki
+2044-10-24,Monday,Labour Day
+2044-12-26,Monday,Boxing Day
+2044-12-27,Tuesday,Christmas Day (observed)
+2045-01-02,Monday,Day after New Year's Day
+2045-01-03,Tuesday,New Year's Day (observed)
+2045-01-30,Monday,Auckland Anniversary Day
+2045-02-06,Monday,Waitangi Day
+2045-04-07,Friday,Good Friday
+2045-04-10,Monday,Easter Monday
+2045-04-25,Tuesday,Anzac Day
+2045-06-05,Monday,King's Birthday
+2045-07-07,Friday,Matariki
+2045-10-23,Monday,Labour Day
+2045-12-25,Monday,Christmas Day
+2045-12-26,Tuesday,Boxing Day
+2046-01-01,Monday,New Year's Day
+2046-01-02,Tuesday,Day after New Year's Day
+2046-01-29,Monday,Auckland Anniversary Day
+2046-02-06,Tuesday,Waitangi Day
+2046-03-23,Friday,Good Friday
+2046-03-26,Monday,Easter Monday
+2046-04-25,Wednesday,Anzac Day
+2046-06-04,Monday,King's Birthday
+2046-06-29,Friday,Matariki
+2046-10-22,Monday,Labour Day
+2046-12-25,Tuesday,Christmas Day
+2046-12-26,Wednesday,Boxing Day
+2047-01-01,Tuesday,New Year's Day
+2047-01-02,Wednesday,Day after New Year's Day
+2047-01-28,Monday,Auckland Anniversary Day
+2047-02-06,Wednesday,Waitangi Day
+2047-04-12,Friday,Good Friday
+2047-04-15,Monday,Easter Monday
+2047-04-25,Thursday,Anzac Day
+2047-06-03,Monday,King's Birthday
+2047-07-19,Friday,Matariki
+2047-10-28,Monday,Labour Day
+2047-12-25,Wednesday,Christmas Day
+2047-12-26,Thursday,Boxing Day
+2048-01-01,Wednesday,New Year's Day
+2048-01-02,Thursday,Day after New Year's Day
+2048-01-27,Monday,Auckland Anniversary Day
+2048-02-06,Thursday,Waitangi Day
+2048-04-03,Friday,Good Friday
+2048-04-06,Monday,Easter Monday
+2048-04-27,Monday,Anzac Day (observed)
+2048-06-01,Monday,King's Birthday
+2048-07-03,Friday,Matariki
+2048-10-26,Monday,Labour Day
+2048-12-25,Friday,Christmas Day
+2048-12-28,Monday,Boxing Day (observed)
+2049-01-01,Friday,New Year's Day
+2049-01-04,Monday,Day after New Year's Day (observed)
+2049-02-01,Monday,Auckland Anniversary Day
+2049-02-08,Monday,Waitangi Day (observed)
+2049-04-16,Friday,Good Friday
+2049-04-19,Monday,Easter Monday
+2049-04-26,Monday,Anzac Day (observed)
+2049-06-07,Monday,King's Birthday
+2049-06-25,Friday,Matariki
+2049-10-25,Monday,Labour Day
+2049-12-27,Monday,Christmas Day (observed)
+2049-12-28,Tuesday,Boxing Day (observed)
+2050-01-03,Monday,New Year's Day (observed)
+2050-01-04,Tuesday,Day after New Year's Day (observed)
+2050-01-31,Monday,Auckland Anniversary Day
+2050-02-07,Monday,Waitangi Day (observed)
+2050-04-08,Friday,Good Friday
+2050-04-11,Monday,Easter Monday
+2050-04-25,Monday,Anzac Day
+2050-06-06,Monday,King's Birthday
+2050-07-15,Friday,Matariki
+2050-10-24,Monday,Labour Day
+2050-12-26,Monday,Boxing Day
+2050-12-27,Tuesday,Christmas Day (observed)
+2051-01-02,Monday,Day after New Year's Day
+2051-01-03,Tuesday,New Year's Day (observed)
+2051-01-30,Monday,Auckland Anniversary Day
+2051-02-06,Monday,Waitangi Day
+2051-03-31,Friday,Good Friday
+2051-04-03,Monday,Easter Monday
+2051-04-25,Tuesday,Anzac Day
+2051-06-05,Monday,King's Birthday
+2051-06-30,Friday,Matariki
+2051-10-23,Monday,Labour Day
+2051-12-25,Monday,Christmas Day
+2051-12-26,Tuesday,Boxing Day
+2052-01-01,Monday,New Year's Day
+2052-01-02,Tuesday,Day after New Year's Day
+2052-01-29,Monday,Auckland Anniversary Day
+2052-02-06,Tuesday,Waitangi Day
+2052-04-19,Friday,Good Friday
+2052-04-22,Monday,Easter Monday
+2052-04-25,Thursday,Anzac Day
+2052-06-03,Monday,King's Birthday
+2052-06-21,Friday,Matariki
+2052-10-28,Monday,Labour Day
+2052-12-25,Wednesday,Christmas Day
+2052-12-26,Thursday,Boxing Day
+2053-01-01,Wednesday,New Year's Day
+2053-01-02,Thursday,Day after New Year's Day
+2053-01-27,Monday,Auckland Anniversary Day
+2053-02-06,Thursday,Waitangi Day
+2053-04-04,Friday,Good Friday
+2053-04-07,Monday,Easter Monday
+2053-04-25,Friday,Anzac Day
+2053-06-02,Monday,King's Birthday
+2053-10-27,Monday,Labour Day
+2053-12-25,Thursday,Christmas Day
+2053-12-26,Friday,Boxing Day
+2054-01-01,Thursday,New Year's Day
+2054-01-02,Friday,Day after New Year's Day
+2054-01-26,Monday,Auckland Anniversary Day
+2054-02-06,Friday,Waitangi Day
+2054-03-27,Friday,Good Friday
+2054-03-30,Monday,Easter Monday
+2054-04-27,Monday,Anzac Day (observed)
+2054-06-01,Monday,King's Birthday
+2054-10-26,Monday,Labour Day
+2054-12-25,Friday,Christmas Day
+2054-12-28,Monday,Boxing Day (observed)
+2055-01-01,Friday,New Year's Day
+2055-01-04,Monday,Day after New Year's Day (observed)
+2055-02-01,Monday,Auckland Anniversary Day
+2055-02-08,Monday,Waitangi Day (observed)
+2055-04-16,Friday,Good Friday
+2055-04-19,Monday,Easter Monday
+2055-04-26,Monday,Anzac Day (observed)
+2055-06-07,Monday,King's Birthday
+2055-10-25,Monday,Labour Day
+2055-12-27,Monday,Christmas Day (observed)
+2055-12-28,Tuesday,Boxing Day (observed)
+2056-01-03,Monday,New Year's Day (observed)
+2056-01-04,Tuesday,Day after New Year's Day (observed)
+2056-01-31,Monday,Auckland Anniversary Day
+2056-02-07,Monday,Waitangi Day (observed)
+2056-03-31,Friday,Good Friday
+2056-04-03,Monday,Easter Monday
+2056-04-25,Tuesday,Anzac Day
+2056-06-05,Monday,King's Birthday
+2056-10-23,Monday,Labour Day
+2056-12-25,Monday,Christmas Day
+2056-12-26,Tuesday,Boxing Day
+2057-01-01,Monday,New Year's Day
+2057-01-02,Tuesday,Day after New Year's Day
+2057-01-29,Monday,Auckland Anniversary Day
+2057-02-06,Tuesday,Waitangi Day
+2057-04-20,Friday,Good Friday
+2057-04-23,Monday,Easter Monday
+2057-04-25,Wednesday,Anzac Day
+2057-06-04,Monday,King's Birthday
+2057-10-22,Monday,Labour Day
+2057-12-25,Tuesday,Christmas Day
+2057-12-26,Wednesday,Boxing Day
+2058-01-01,Tuesday,New Year's Day
+2058-01-02,Wednesday,Day after New Year's Day
+2058-01-28,Monday,Auckland Anniversary Day
+2058-02-06,Wednesday,Waitangi Day
+2058-04-12,Friday,Good Friday
+2058-04-15,Monday,Easter Monday
+2058-04-25,Thursday,Anzac Day
+2058-06-03,Monday,King's Birthday
+2058-10-28,Monday,Labour Day
+2058-12-25,Wednesday,Christmas Day
+2058-12-26,Thursday,Boxing Day
+2059-01-01,Wednesday,New Year's Day
+2059-01-02,Thursday,Day after New Year's Day
+2059-01-27,Monday,Auckland Anniversary Day
+2059-02-06,Thursday,Waitangi Day
+2059-03-28,Friday,Good Friday
+2059-03-31,Monday,Easter Monday
+2059-04-25,Friday,Anzac Day
+2059-06-02,Monday,King's Birthday
+2059-10-27,Monday,Labour Day
+2059-12-25,Thursday,Christmas Day
+2059-12-26,Friday,Boxing Day
+2060-01-01,Thursday,New Year's Day
+2060-01-02,Friday,Day after New Year's Day
+2060-01-26,Monday,Auckland Anniversary Day
+2060-02-06,Friday,Waitangi Day
+2060-04-16,Friday,Good Friday
+2060-04-19,Monday,Easter Monday
+2060-04-26,Monday,Anzac Day (observed)
+2060-06-07,Monday,King's Birthday
+2060-10-25,Monday,Labour Day
+2060-12-27,Monday,Christmas Day (observed)
+2060-12-28,Tuesday,Boxing Day (observed)
+2061-01-03,Monday,New Year's Day (observed)
+2061-01-04,Tuesday,Day after New Year's Day (observed)
+2061-01-31,Monday,Auckland Anniversary Day
+2061-02-07,Monday,Waitangi Day (observed)
+2061-04-08,Friday,Good Friday
+2061-04-11,Monday,Easter Monday
+2061-04-25,Monday,Anzac Day
+2061-06-06,Monday,King's Birthday
+2061-10-24,Monday,Labour Day
+2061-12-26,Monday,Boxing Day
+2061-12-27,Tuesday,Christmas Day (observed)
+2062-01-02,Monday,Day after New Year's Day
+2062-01-03,Tuesday,New Year's Day (observed)
+2062-01-30,Monday,Auckland Anniversary Day
+2062-02-06,Monday,Waitangi Day
+2062-03-24,Friday,Good Friday
+2062-03-27,Monday,Easter Monday
+2062-04-25,Tuesday,Anzac Day
+2062-06-05,Monday,King's Birthday
+2062-10-23,Monday,Labour Day
+2062-12-25,Monday,Christmas Day
+2062-12-26,Tuesday,Boxing Day
+2063-01-01,Monday,New Year's Day
+2063-01-02,Tuesday,Day after New Year's Day
+2063-01-29,Monday,Auckland Anniversary Day
+2063-02-06,Tuesday,Waitangi Day
+2063-04-13,Friday,Good Friday
+2063-04-16,Monday,Easter Monday
+2063-04-25,Wednesday,Anzac Day
+2063-06-04,Monday,King's Birthday
+2063-10-22,Monday,Labour Day
+2063-12-25,Tuesday,Christmas Day
+2063-12-26,Wednesday,Boxing Day
+2064-01-01,Tuesday,New Year's Day
+2064-01-02,Wednesday,Day after New Year's Day
+2064-01-28,Monday,Auckland Anniversary Day
+2064-02-06,Wednesday,Waitangi Day
+2064-04-04,Friday,Good Friday
+2064-04-07,Monday,Easter Monday
+2064-04-25,Friday,Anzac Day
+2064-06-02,Monday,King's Birthday
+2064-10-27,Monday,Labour Day
+2064-12-25,Thursday,Christmas Day
+2064-12-26,Friday,Boxing Day
+2065-01-01,Thursday,New Year's Day
+2065-01-02,Friday,Day after New Year's Day
+2065-01-26,Monday,Auckland Anniversary Day
+2065-02-06,Friday,Waitangi Day
+2065-03-27,Friday,Good Friday
+2065-03-30,Monday,Easter Monday
+2065-04-27,Monday,Anzac Day (observed)
+2065-06-01,Monday,King's Birthday
+2065-10-26,Monday,Labour Day
+2065-12-25,Friday,Christmas Day
+2065-12-28,Monday,Boxing Day (observed)
+2066-01-01,Friday,New Year's Day
+2066-01-04,Monday,Day after New Year's Day (observed)
+2066-02-01,Monday,Auckland Anniversary Day
+2066-02-08,Monday,Waitangi Day (observed)
+2066-04-09,Friday,Good Friday
+2066-04-12,Monday,Easter Monday
+2066-04-26,Monday,Anzac Day (observed)
+2066-06-07,Monday,King's Birthday
+2066-10-25,Monday,Labour Day
+2066-12-27,Monday,Christmas Day (observed)
+2066-12-28,Tuesday,Boxing Day (observed)
+2067-01-03,Monday,New Year's Day (observed)
+2067-01-04,Tuesday,Day after New Year's Day (observed)
+2067-01-31,Monday,Auckland Anniversary Day
+2067-02-07,Monday,Waitangi Day (observed)
+2067-04-01,Friday,Good Friday
+2067-04-04,Monday,Easter Monday
+2067-04-25,Monday,Anzac Day
+2067-06-06,Monday,King's Birthday
+2067-10-24,Monday,Labour Day
+2067-12-26,Monday,Boxing Day
+2067-12-27,Tuesday,Christmas Day (observed)
+2068-01-02,Monday,Day after New Year's Day
+2068-01-03,Tuesday,New Year's Day (observed)
+2068-01-30,Monday,Auckland Anniversary Day
+2068-02-06,Monday,Waitangi Day
+2068-04-20,Friday,Good Friday
+2068-04-23,Monday,Easter Monday
+2068-04-25,Wednesday,Anzac Day
+2068-06-04,Monday,King's Birthday
+2068-10-22,Monday,Labour Day
+2068-12-25,Tuesday,Christmas Day
+2068-12-26,Wednesday,Boxing Day
+2069-01-01,Tuesday,New Year's Day
+2069-01-02,Wednesday,Day after New Year's Day
+2069-01-28,Monday,Auckland Anniversary Day
+2069-02-06,Wednesday,Waitangi Day
+2069-04-12,Friday,Good Friday
+2069-04-15,Monday,Easter Monday
+2069-04-25,Thursday,Anzac Day
+2069-06-03,Monday,King's Birthday
+2069-10-28,Monday,Labour Day
+2069-12-25,Wednesday,Christmas Day
+2069-12-26,Thursday,Boxing Day
+2070-01-01,Wednesday,New Year's Day
+2070-01-02,Thursday,Day after New Year's Day
+2070-01-27,Monday,Auckland Anniversary Day
+2070-02-06,Thursday,Waitangi Day
+2070-03-28,Friday,Good Friday
+2070-03-31,Monday,Easter Monday
+2070-04-25,Friday,Anzac Day
+2070-06-02,Monday,King's Birthday
+2070-10-27,Monday,Labour Day
+2070-12-25,Thursday,Christmas Day
+2070-12-26,Friday,Boxing Day
+2071-01-01,Thursday,New Year's Day
+2071-01-02,Friday,Day after New Year's Day
+2071-01-26,Monday,Auckland Anniversary Day
+2071-02-06,Friday,Waitangi Day
+2071-04-17,Friday,Good Friday
+2071-04-20,Monday,Easter Monday
+2071-04-27,Monday,Anzac Day (observed)
+2071-06-01,Monday,King's Birthday
+2071-10-26,Monday,Labour Day
+2071-12-25,Friday,Christmas Day
+2071-12-28,Monday,Boxing Day (observed)
+2072-01-01,Friday,New Year's Day
+2072-01-04,Monday,Day after New Year's Day (observed)
+2072-02-01,Monday,Auckland Anniversary Day
+2072-02-08,Monday,Waitangi Day (observed)
+2072-04-08,Friday,Good Friday
+2072-04-11,Monday,Easter Monday
+2072-04-25,Monday,Anzac Day
+2072-06-06,Monday,King's Birthday
+2072-10-24,Monday,Labour Day
+2072-12-26,Monday,Boxing Day
+2072-12-27,Tuesday,Christmas Day (observed)
+2073-01-02,Monday,Day after New Year's Day
+2073-01-03,Tuesday,New Year's Day (observed)
+2073-01-30,Monday,Auckland Anniversary Day
+2073-02-06,Monday,Waitangi Day
+2073-03-24,Friday,Good Friday
+2073-03-27,Monday,Easter Monday
+2073-04-25,Tuesday,Anzac Day
+2073-06-05,Monday,King's Birthday
+2073-10-23,Monday,Labour Day
+2073-12-25,Monday,Christmas Day
+2073-12-26,Tuesday,Boxing Day
+2074-01-01,Monday,New Year's Day
+2074-01-02,Tuesday,Day after New Year's Day
+2074-01-29,Monday,Auckland Anniversary Day
+2074-02-06,Tuesday,Waitangi Day
+2074-04-13,Friday,Good Friday
+2074-04-16,Monday,Easter Monday
+2074-04-25,Wednesday,Anzac Day
+2074-06-04,Monday,King's Birthday
+2074-10-22,Monday,Labour Day
+2074-12-25,Tuesday,Christmas Day
+2074-12-26,Wednesday,Boxing Day
+2075-01-01,Tuesday,New Year's Day
+2075-01-02,Wednesday,Day after New Year's Day
+2075-01-28,Monday,Auckland Anniversary Day
+2075-02-06,Wednesday,Waitangi Day
+2075-04-05,Friday,Good Friday
+2075-04-08,Monday,Easter Monday
+2075-04-25,Thursday,Anzac Day
+2075-06-03,Monday,King's Birthday
+2075-10-28,Monday,Labour Day
+2075-12-25,Wednesday,Christmas Day
+2075-12-26,Thursday,Boxing Day
+2076-01-01,Wednesday,New Year's Day
+2076-01-02,Thursday,Day after New Year's Day
+2076-01-27,Monday,Auckland Anniversary Day
+2076-02-06,Thursday,Waitangi Day
+2076-04-17,Friday,Good Friday
+2076-04-20,Monday,Easter Monday
+2076-04-27,Monday,Anzac Day (observed)
+2076-06-01,Monday,King's Birthday
+2076-10-26,Monday,Labour Day
+2076-12-25,Friday,Christmas Day
+2076-12-28,Monday,Boxing Day (observed)
+2077-01-01,Friday,New Year's Day
+2077-01-04,Monday,Day after New Year's Day (observed)
+2077-02-01,Monday,Auckland Anniversary Day
+2077-02-08,Monday,Waitangi Day (observed)
+2077-04-09,Friday,Good Friday
+2077-04-12,Monday,Easter Monday
+2077-04-26,Monday,Anzac Day (observed)
+2077-06-07,Monday,King's Birthday
+2077-10-25,Monday,Labour Day
+2077-12-27,Monday,Christmas Day (observed)
+2077-12-28,Tuesday,Boxing Day (observed)
+2078-01-03,Monday,New Year's Day (observed)
+2078-01-04,Tuesday,Day after New Year's Day (observed)
+2078-01-31,Monday,Auckland Anniversary Day
+2078-02-07,Monday,Waitangi Day (observed)
+2078-04-01,Friday,Good Friday
+2078-04-04,Monday,Easter Monday
+2078-04-25,Monday,Anzac Day
+2078-06-06,Monday,King's Birthday
+2078-10-24,Monday,Labour Day
+2078-12-26,Monday,Boxing Day
+2078-12-27,Tuesday,Christmas Day (observed)
+2079-01-02,Monday,Day after New Year's Day
+2079-01-03,Tuesday,New Year's Day (observed)
+2079-01-30,Monday,Auckland Anniversary Day
+2079-02-06,Monday,Waitangi Day
+2079-04-21,Friday,Good Friday
+2079-04-24,Monday,Easter Monday
+2079-04-25,Tuesday,Anzac Day
+2079-06-05,Monday,King's Birthday
+2079-10-23,Monday,Labour Day
+2079-12-25,Monday,Christmas Day
+2079-12-26,Tuesday,Boxing Day
+2080-01-01,Monday,New Year's Day
+2080-01-02,Tuesday,Day after New Year's Day
+2080-01-29,Monday,Auckland Anniversary Day
+2080-02-06,Tuesday,Waitangi Day
+2080-04-05,Friday,Good Friday
+2080-04-08,Monday,Easter Monday
+2080-04-25,Thursday,Anzac Day
+2080-06-03,Monday,King's Birthday
+2080-10-28,Monday,Labour Day
+2080-12-25,Wednesday,Christmas Day
+2080-12-26,Thursday,Boxing Day

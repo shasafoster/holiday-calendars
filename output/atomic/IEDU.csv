@@ -1,0 +1,661 @@
+date,weekday,holiday_name
+2026-01-01,Thursday,New Year's Day
+2026-02-02,Monday,Saint Brigid's Day
+2026-03-17,Tuesday,Saint Patrick's Day
+2026-04-03,Friday,Good Friday
+2026-04-06,Monday,Easter Monday
+2026-05-04,Monday,May Bank Holiday
+2026-06-01,Monday,June Bank Holiday
+2026-08-03,Monday,August Bank Holiday
+2026-10-26,Monday,October Bank Holiday
+2026-12-25,Friday,Christmas Day
+2026-12-28,Monday,Christmas bank holiday
+2026-12-29,Tuesday,Christmas bank holiday
+2027-01-01,Friday,New Year's Day
+2027-02-01,Monday,Saint Brigid's Day
+2027-03-17,Wednesday,Saint Patrick's Day
+2027-03-26,Friday,Good Friday
+2027-03-29,Monday,Easter Monday
+2027-05-03,Monday,May Bank Holiday
+2027-06-07,Monday,June Bank Holiday
+2027-08-02,Monday,August Bank Holiday
+2027-10-25,Monday,October Bank Holiday
+2027-12-27,Monday,Christmas bank holiday
+2027-12-28,Tuesday,Christmas bank holiday
+2027-12-29,Wednesday,Christmas bank holiday
+2028-01-03,Monday,New Year's Day (bank holiday)
+2028-02-07,Monday,Saint Brigid's Day
+2028-03-17,Friday,Saint Patrick's Day
+2028-04-14,Friday,Good Friday
+2028-04-17,Monday,Easter Monday
+2028-05-01,Monday,May Bank Holiday
+2028-06-05,Monday,June Bank Holiday
+2028-08-07,Monday,August Bank Holiday
+2028-10-30,Monday,October Bank Holiday
+2028-12-25,Monday,Christmas Day
+2028-12-26,Tuesday,St Stephen's Day
+2028-12-27,Wednesday,Christmas bank holiday
+2029-01-01,Monday,New Year's Day
+2029-02-05,Monday,Saint Brigid's Day
+2029-03-19,Monday,Saint Patrick's Day (bank holiday)
+2029-03-30,Friday,Good Friday
+2029-04-02,Monday,Easter Monday
+2029-05-07,Monday,May Bank Holiday
+2029-06-04,Monday,June Bank Holiday
+2029-08-06,Monday,August Bank Holiday
+2029-10-29,Monday,October Bank Holiday
+2029-12-25,Tuesday,Christmas Day
+2029-12-26,Wednesday,St Stephen's Day
+2029-12-27,Thursday,Christmas bank holiday
+2030-01-01,Tuesday,New Year's Day
+2030-02-01,Friday,Saint Brigid's Day
+2030-03-18,Monday,Saint Patrick's Day (bank holiday)
+2030-04-19,Friday,Good Friday
+2030-04-22,Monday,Easter Monday
+2030-05-06,Monday,May Bank Holiday
+2030-06-03,Monday,June Bank Holiday
+2030-08-05,Monday,August Bank Holiday
+2030-10-28,Monday,October Bank Holiday
+2030-12-25,Wednesday,Christmas Day
+2030-12-26,Thursday,St Stephen's Day
+2030-12-27,Friday,Christmas bank holiday
+2031-01-01,Wednesday,New Year's Day
+2031-02-03,Monday,Saint Brigid's Day
+2031-03-17,Monday,Saint Patrick's Day
+2031-04-11,Friday,Good Friday
+2031-04-14,Monday,Easter Monday
+2031-05-05,Monday,May Bank Holiday
+2031-06-02,Monday,June Bank Holiday
+2031-08-04,Monday,August Bank Holiday
+2031-10-27,Monday,October Bank Holiday
+2031-12-25,Thursday,Christmas Day
+2031-12-26,Friday,St Stephen's Day
+2031-12-29,Monday,Christmas bank holiday
+2032-01-01,Thursday,New Year's Day
+2032-02-02,Monday,Saint Brigid's Day
+2032-03-17,Wednesday,Saint Patrick's Day
+2032-03-26,Friday,Good Friday
+2032-03-29,Monday,Easter Monday
+2032-05-03,Monday,May Bank Holiday
+2032-06-07,Monday,June Bank Holiday
+2032-08-02,Monday,August Bank Holiday
+2032-10-25,Monday,October Bank Holiday
+2032-12-27,Monday,Christmas bank holiday
+2032-12-28,Tuesday,Christmas bank holiday
+2032-12-29,Wednesday,Christmas bank holiday
+2033-01-03,Monday,New Year's Day (bank holiday)
+2033-02-07,Monday,Saint Brigid's Day
+2033-03-17,Thursday,Saint Patrick's Day
+2033-04-15,Friday,Good Friday
+2033-04-18,Monday,Easter Monday
+2033-05-02,Monday,May Bank Holiday
+2033-06-06,Monday,June Bank Holiday
+2033-08-01,Monday,August Bank Holiday
+2033-10-31,Monday,October Bank Holiday
+2033-12-26,Monday,St Stephen's Day
+2033-12-27,Tuesday,Christmas bank holiday
+2033-12-28,Wednesday,Christmas bank holiday
+2034-01-02,Monday,New Year's Day (bank holiday)
+2034-02-06,Monday,Saint Brigid's Day
+2034-03-17,Friday,Saint Patrick's Day
+2034-04-07,Friday,Good Friday
+2034-04-10,Monday,Easter Monday
+2034-05-01,Monday,May Bank Holiday
+2034-06-05,Monday,June Bank Holiday
+2034-08-07,Monday,August Bank Holiday
+2034-10-30,Monday,October Bank Holiday
+2034-12-25,Monday,Christmas Day
+2034-12-26,Tuesday,St Stephen's Day
+2034-12-27,Wednesday,Christmas bank holiday
+2035-01-01,Monday,New Year's Day
+2035-02-05,Monday,Saint Brigid's Day
+2035-03-19,Monday,Saint Patrick's Day (bank holiday)
+2035-03-23,Friday,Good Friday
+2035-03-26,Monday,Easter Monday
+2035-05-07,Monday,May Bank Holiday
+2035-06-04,Monday,June Bank Holiday
+2035-08-06,Monday,August Bank Holiday
+2035-10-29,Monday,October Bank Holiday
+2035-12-25,Tuesday,Christmas Day
+2035-12-26,Wednesday,St Stephen's Day
+2035-12-27,Thursday,Christmas bank holiday
+2036-01-01,Tuesday,New Year's Day
+2036-02-01,Friday,Saint Brigid's Day
+2036-03-17,Monday,Saint Patrick's Day
+2036-04-11,Friday,Good Friday
+2036-04-14,Monday,Easter Monday
+2036-05-05,Monday,May Bank Holiday
+2036-06-02,Monday,June Bank Holiday
+2036-08-04,Monday,August Bank Holiday
+2036-10-27,Monday,October Bank Holiday
+2036-12-25,Thursday,Christmas Day
+2036-12-26,Friday,St Stephen's Day
+2036-12-29,Monday,Christmas bank holiday
+2037-01-01,Thursday,New Year's Day
+2037-02-02,Monday,Saint Brigid's Day
+2037-03-17,Tuesday,Saint Patrick's Day
+2037-04-03,Friday,Good Friday
+2037-04-06,Monday,Easter Monday
+2037-05-04,Monday,May Bank Holiday
+2037-06-01,Monday,June Bank Holiday
+2037-08-03,Monday,August Bank Holiday
+2037-10-26,Monday,October Bank Holiday
+2037-12-25,Friday,Christmas Day
+2037-12-28,Monday,Christmas bank holiday
+2037-12-29,Tuesday,Christmas bank holiday
+2038-01-01,Friday,New Year's Day
+2038-02-01,Monday,Saint Brigid's Day
+2038-03-17,Wednesday,Saint Patrick's Day
+2038-04-23,Friday,Good Friday
+2038-04-26,Monday,Easter Monday
+2038-05-03,Monday,May Bank Holiday
+2038-06-07,Monday,June Bank Holiday
+2038-08-02,Monday,August Bank Holiday
+2038-10-25,Monday,October Bank Holiday
+2038-12-27,Monday,Christmas bank holiday
+2038-12-28,Tuesday,Christmas bank holiday
+2038-12-29,Wednesday,Christmas bank holiday
+2039-01-03,Monday,New Year's Day (bank holiday)
+2039-02-07,Monday,Saint Brigid's Day
+2039-03-17,Thursday,Saint Patrick's Day
+2039-04-08,Friday,Good Friday
+2039-04-11,Monday,Easter Monday
+2039-05-02,Monday,May Bank Holiday
+2039-06-06,Monday,June Bank Holiday
+2039-08-01,Monday,August Bank Holiday
+2039-10-31,Monday,October Bank Holiday
+2039-12-26,Monday,St Stephen's Day
+2039-12-27,Tuesday,Christmas bank holiday
+2039-12-28,Wednesday,Christmas bank holiday
+2040-01-02,Monday,New Year's Day (bank holiday)
+2040-02-06,Monday,Saint Brigid's Day
+2040-03-19,Monday,Saint Patrick's Day (bank holiday)
+2040-03-30,Friday,Good Friday
+2040-04-02,Monday,Easter Monday
+2040-05-07,Monday,May Bank Holiday
+2040-06-04,Monday,June Bank Holiday
+2040-08-06,Monday,August Bank Holiday
+2040-10-29,Monday,October Bank Holiday
+2040-12-25,Tuesday,Christmas Day
+2040-12-26,Wednesday,St Stephen's Day
+2040-12-27,Thursday,Christmas bank holiday
+2041-01-01,Tuesday,New Year's Day
+2041-02-01,Friday,Saint Brigid's Day
+2041-03-18,Monday,Saint Patrick's Day (bank holiday)
+2041-04-19,Friday,Good Friday
+2041-04-22,Monday,Easter Monday
+2041-05-06,Monday,May Bank Holiday
+2041-06-03,Monday,June Bank Holiday
+2041-08-05,Monday,August Bank Holiday
+2041-10-28,Monday,October Bank Holiday
+2041-12-25,Wednesday,Christmas Day
+2041-12-26,Thursday,St Stephen's Day
+2041-12-27,Friday,Christmas bank holiday
+2042-01-01,Wednesday,New Year's Day
+2042-02-03,Monday,Saint Brigid's Day
+2042-03-17,Monday,Saint Patrick's Day
+2042-04-04,Friday,Good Friday
+2042-04-07,Monday,Easter Monday
+2042-05-05,Monday,May Bank Holiday
+2042-06-02,Monday,June Bank Holiday
+2042-08-04,Monday,August Bank Holiday
+2042-10-27,Monday,October Bank Holiday
+2042-12-25,Thursday,Christmas Day
+2042-12-26,Friday,St Stephen's Day
+2042-12-29,Monday,Christmas bank holiday
+2043-01-01,Thursday,New Year's Day
+2043-02-02,Monday,Saint Brigid's Day
+2043-03-17,Tuesday,Saint Patrick's Day
+2043-03-27,Friday,Good Friday
+2043-03-30,Monday,Easter Monday
+2043-05-04,Monday,May Bank Holiday
+2043-06-01,Monday,June Bank Holiday
+2043-08-03,Monday,August Bank Holiday
+2043-10-26,Monday,October Bank Holiday
+2043-12-25,Friday,Christmas Day
+2043-12-28,Monday,Christmas bank holiday
+2043-12-29,Tuesday,Christmas bank holiday
+2044-01-01,Friday,New Year's Day
+2044-02-01,Monday,Saint Brigid's Day
+2044-03-17,Thursday,Saint Patrick's Day
+2044-04-15,Friday,Good Friday
+2044-04-18,Monday,Easter Monday
+2044-05-02,Monday,May Bank Holiday
+2044-06-06,Monday,June Bank Holiday
+2044-08-01,Monday,August Bank Holiday
+2044-10-31,Monday,October Bank Holiday
+2044-12-26,Monday,St Stephen's Day
+2044-12-27,Tuesday,Christmas bank holiday
+2044-12-28,Wednesday,Christmas bank holiday
+2045-01-02,Monday,New Year's Day (bank holiday)
+2045-02-06,Monday,Saint Brigid's Day
+2045-03-17,Friday,Saint Patrick's Day
+2045-04-07,Friday,Good Friday
+2045-04-10,Monday,Easter Monday
+2045-05-01,Monday,May Bank Holiday
+2045-06-05,Monday,June Bank Holiday
+2045-08-07,Monday,August Bank Holiday
+2045-10-30,Monday,October Bank Holiday
+2045-12-25,Monday,Christmas Day
+2045-12-26,Tuesday,St Stephen's Day
+2045-12-27,Wednesday,Christmas bank holiday
+2046-01-01,Monday,New Year's Day
+2046-02-05,Monday,Saint Brigid's Day
+2046-03-19,Monday,Saint Patrick's Day (bank holiday)
+2046-03-23,Friday,Good Friday
+2046-03-26,Monday,Easter Monday
+2046-05-07,Monday,May Bank Holiday
+2046-06-04,Monday,June Bank Holiday
+2046-08-06,Monday,August Bank Holiday
+2046-10-29,Monday,October Bank Holiday
+2046-12-25,Tuesday,Christmas Day
+2046-12-26,Wednesday,St Stephen's Day
+2046-12-27,Thursday,Christmas bank holiday
+2047-01-01,Tuesday,New Year's Day
+2047-02-01,Friday,Saint Brigid's Day
+2047-03-18,Monday,Saint Patrick's Day (bank holiday)
+2047-04-12,Friday,Good Friday
+2047-04-15,Monday,Easter Monday
+2047-05-06,Monday,May Bank Holiday
+2047-06-03,Monday,June Bank Holiday
+2047-08-05,Monday,August Bank Holiday
+2047-10-28,Monday,October Bank Holiday
+2047-12-25,Wednesday,Christmas Day
+2047-12-26,Thursday,St Stephen's Day
+2047-12-27,Friday,Christmas bank holiday
+2048-01-01,Wednesday,New Year's Day
+2048-02-03,Monday,Saint Brigid's Day
+2048-03-17,Tuesday,Saint Patrick's Day
+2048-04-03,Friday,Good Friday
+2048-04-06,Monday,Easter Monday
+2048-05-04,Monday,May Bank Holiday
+2048-06-01,Monday,June Bank Holiday
+2048-08-03,Monday,August Bank Holiday
+2048-10-26,Monday,October Bank Holiday
+2048-12-25,Friday,Christmas Day
+2048-12-28,Monday,Christmas bank holiday
+2048-12-29,Tuesday,Christmas bank holiday
+2049-01-01,Friday,New Year's Day
+2049-02-01,Monday,Saint Brigid's Day
+2049-03-17,Wednesday,Saint Patrick's Day
+2049-04-16,Friday,Good Friday
+2049-04-19,Monday,Easter Monday
+2049-05-03,Monday,May Bank Holiday
+2049-06-07,Monday,June Bank Holiday
+2049-08-02,Monday,August Bank Holiday
+2049-10-25,Monday,October Bank Holiday
+2049-12-27,Monday,Christmas bank holiday
+2049-12-28,Tuesday,Christmas bank holiday
+2049-12-29,Wednesday,Christmas bank holiday
+2050-01-03,Monday,New Year's Day (bank holiday)
+2050-02-07,Monday,Saint Brigid's Day
+2050-03-17,Thursday,Saint Patrick's Day
+2050-04-08,Friday,Good Friday
+2050-04-11,Monday,Easter Monday
+2050-05-02,Monday,May Bank Holiday
+2050-06-06,Monday,June Bank Holiday
+2050-08-01,Monday,August Bank Holiday
+2050-10-31,Monday,October Bank Holiday
+2050-12-26,Monday,St Stephen's Day
+2050-12-27,Tuesday,Christmas bank holiday
+2050-12-28,Wednesday,Christmas bank holiday
+2051-01-02,Monday,New Year's Day (bank holiday)
+2051-02-06,Monday,Saint Brigid's Day
+2051-03-17,Friday,Saint Patrick's Day
+2051-03-31,Friday,Good Friday
+2051-04-03,Monday,Easter Monday
+2051-05-01,Monday,May Bank Holiday
+2051-06-05,Monday,June Bank Holiday
+2051-08-07,Monday,August Bank Holiday
+2051-10-30,Monday,October Bank Holiday
+2051-12-25,Monday,Christmas Day
+2051-12-26,Tuesday,St Stephen's Day
+2051-12-27,Wednesday,Christmas bank holiday
+2052-01-01,Monday,New Year's Day
+2052-02-05,Monday,Saint Brigid's Day
+2052-03-18,Monday,Saint Patrick's Day (bank holiday)
+2052-04-19,Friday,Good Friday
+2052-04-22,Monday,Easter Monday
+2052-05-06,Monday,May Bank Holiday
+2052-06-03,Monday,June Bank Holiday
+2052-08-05,Monday,August Bank Holiday
+2052-10-28,Monday,October Bank Holiday
+2052-12-25,Wednesday,Christmas Day
+2052-12-26,Thursday,St Stephen's Day
+2052-12-27,Friday,Christmas bank holiday
+2053-01-01,Wednesday,New Year's Day
+2053-02-03,Monday,Saint Brigid's Day
+2053-03-17,Monday,Saint Patrick's Day
+2053-04-04,Friday,Good Friday
+2053-04-07,Monday,Easter Monday
+2053-05-05,Monday,May Bank Holiday
+2053-06-02,Monday,June Bank Holiday
+2053-08-04,Monday,August Bank Holiday
+2053-10-27,Monday,October Bank Holiday
+2053-12-25,Thursday,Christmas Day
+2053-12-26,Friday,St Stephen's Day
+2053-12-29,Monday,Christmas bank holiday
+2054-01-01,Thursday,New Year's Day
+2054-02-02,Monday,Saint Brigid's Day
+2054-03-17,Tuesday,Saint Patrick's Day
+2054-03-27,Friday,Good Friday
+2054-03-30,Monday,Easter Monday
+2054-05-04,Monday,May Bank Holiday
+2054-06-01,Monday,June Bank Holiday
+2054-08-03,Monday,August Bank Holiday
+2054-10-26,Monday,October Bank Holiday
+2054-12-25,Friday,Christmas Day
+2054-12-28,Monday,Christmas bank holiday
+2054-12-29,Tuesday,Christmas bank holiday
+2055-01-01,Friday,New Year's Day
+2055-02-01,Monday,Saint Brigid's Day
+2055-03-17,Wednesday,Saint Patrick's Day
+2055-04-16,Friday,Good Friday
+2055-04-19,Monday,Easter Monday
+2055-05-03,Monday,May Bank Holiday
+2055-06-07,Monday,June Bank Holiday
+2055-08-02,Monday,August Bank Holiday
+2055-10-25,Monday,October Bank Holiday
+2055-12-27,Monday,Christmas bank holiday
+2055-12-28,Tuesday,Christmas bank holiday
+2055-12-29,Wednesday,Christmas bank holiday
+2056-01-03,Monday,New Year's Day (bank holiday)
+2056-02-07,Monday,Saint Brigid's Day
+2056-03-17,Friday,Saint Patrick's Day
+2056-03-31,Friday,Good Friday
+2056-04-03,Monday,Easter Monday
+2056-05-01,Monday,May Bank Holiday
+2056-06-05,Monday,June Bank Holiday
+2056-08-07,Monday,August Bank Holiday
+2056-10-30,Monday,October Bank Holiday
+2056-12-25,Monday,Christmas Day
+2056-12-26,Tuesday,St Stephen's Day
+2056-12-27,Wednesday,Christmas bank holiday
+2057-01-01,Monday,New Year's Day
+2057-02-05,Monday,Saint Brigid's Day
+2057-03-19,Monday,Saint Patrick's Day (bank holiday)
+2057-04-20,Friday,Good Friday
+2057-04-23,Monday,Easter Monday
+2057-05-07,Monday,May Bank Holiday
+2057-06-04,Monday,June Bank Holiday
+2057-08-06,Monday,August Bank Holiday
+2057-10-29,Monday,October Bank Holiday
+2057-12-25,Tuesday,Christmas Day
+2057-12-26,Wednesday,St Stephen's Day
+2057-12-27,Thursday,Christmas bank holiday
+2058-01-01,Tuesday,New Year's Day
+2058-02-01,Friday,Saint Brigid's Day
+2058-03-18,Monday,Saint Patrick's Day (bank holiday)
+2058-04-12,Friday,Good Friday
+2058-04-15,Monday,Easter Monday
+2058-05-06,Monday,May Bank Holiday
+2058-06-03,Monday,June Bank Holiday
+2058-08-05,Monday,August Bank Holiday
+2058-10-28,Monday,October Bank Holiday
+2058-12-25,Wednesday,Christmas Day
+2058-12-26,Thursday,St Stephen's Day
+2058-12-27,Friday,Christmas bank holiday
+2059-01-01,Wednesday,New Year's Day
+2059-02-03,Monday,Saint Brigid's Day
+2059-03-17,Monday,Saint Patrick's Day
+2059-03-28,Friday,Good Friday
+2059-03-31,Monday,Easter Monday
+2059-05-05,Monday,May Bank Holiday
+2059-06-02,Monday,June Bank Holiday
+2059-08-04,Monday,August Bank Holiday
+2059-10-27,Monday,October Bank Holiday
+2059-12-25,Thursday,Christmas Day
+2059-12-26,Friday,St Stephen's Day
+2059-12-29,Monday,Christmas bank holiday
+2060-01-01,Thursday,New Year's Day
+2060-02-02,Monday,Saint Brigid's Day
+2060-03-17,Wednesday,Saint Patrick's Day
+2060-04-16,Friday,Good Friday
+2060-04-19,Monday,Easter Monday
+2060-05-03,Monday,May Bank Holiday
+2060-06-07,Monday,June Bank Holiday
+2060-08-02,Monday,August Bank Holiday
+2060-10-25,Monday,October Bank Holiday
+2060-12-27,Monday,Christmas bank holiday
+2060-12-28,Tuesday,Christmas bank holiday
+2060-12-29,Wednesday,Christmas bank holiday
+2061-01-03,Monday,New Year's Day (bank holiday)
+2061-02-07,Monday,Saint Brigid's Day
+2061-03-17,Thursday,Saint Patrick's Day
+2061-04-08,Friday,Good Friday
+2061-04-11,Monday,Easter Monday
+2061-05-02,Monday,May Bank Holiday
+2061-06-06,Monday,June Bank Holiday
+2061-08-01,Monday,August Bank Holiday
+2061-10-31,Monday,October Bank Holiday
+2061-12-26,Monday,St Stephen's Day
+2061-12-27,Tuesday,Christmas bank holiday
+2061-12-28,Wednesday,Christmas bank holiday
+2062-01-02,Monday,New Year's Day (bank holiday)
+2062-02-06,Monday,Saint Brigid's Day
+2062-03-17,Friday,Saint Patrick's Day
+2062-03-24,Friday,Good Friday
+2062-03-27,Monday,Easter Monday
+2062-05-01,Monday,May Bank Holiday
+2062-06-05,Monday,June Bank Holiday
+2062-08-07,Monday,August Bank Holiday
+2062-10-30,Monday,October Bank Holiday
+2062-12-25,Monday,Christmas Day
+2062-12-26,Tuesday,St Stephen's Day
+2062-12-27,Wednesday,Christmas bank holiday
+2063-01-01,Monday,New Year's Day
+2063-02-05,Monday,Saint Brigid's Day
+2063-03-19,Monday,Saint Patrick's Day (bank holiday)
+2063-04-13,Friday,Good Friday
+2063-04-16,Monday,Easter Monday
+2063-05-07,Monday,May Bank Holiday
+2063-06-04,Monday,June Bank Holiday
+2063-08-06,Monday,August Bank Holiday
+2063-10-29,Monday,October Bank Holiday
+2063-12-25,Tuesday,Christmas Day
+2063-12-26,Wednesday,St Stephen's Day
+2063-12-27,Thursday,Christmas bank holiday
+2064-01-01,Tuesday,New Year's Day
+2064-02-01,Friday,Saint Brigid's Day
+2064-03-17,Monday,Saint Patrick's Day
+2064-04-04,Friday,Good Friday
+2064-04-07,Monday,Easter Monday
+2064-05-05,Monday,May Bank Holiday
+2064-06-02,Monday,June Bank Holiday
+2064-08-04,Monday,August Bank Holiday
+2064-10-27,Monday,October Bank Holiday
+2064-12-25,Thursday,Christmas Day
+2064-12-26,Friday,St Stephen's Day
+2064-12-29,Monday,Christmas bank holiday
+2065-01-01,Thursday,New Year's Day
+2065-02-02,Monday,Saint Brigid's Day
+2065-03-17,Tuesday,Saint Patrick's Day
+2065-03-27,Friday,Good Friday
+2065-03-30,Monday,Easter Monday
+2065-05-04,Monday,May Bank Holiday
+2065-06-01,Monday,June Bank Holiday
+2065-08-03,Monday,August Bank Holiday
+2065-10-26,Monday,October Bank Holiday
+2065-12-25,Friday,Christmas Day
+2065-12-28,Monday,Christmas bank holiday
+2065-12-29,Tuesday,Christmas bank holiday
+2066-01-01,Friday,New Year's Day
+2066-02-01,Monday,Saint Brigid's Day
+2066-03-17,Wednesday,Saint Patrick's Day
+2066-04-09,Friday,Good Friday
+2066-04-12,Monday,Easter Monday
+2066-05-03,Monday,May Bank Holiday
+2066-06-07,Monday,June Bank Holiday
+2066-08-02,Monday,August Bank Holiday
+2066-10-25,Monday,October Bank Holiday
+2066-12-27,Monday,Christmas bank holiday
+2066-12-28,Tuesday,Christmas bank holiday
+2066-12-29,Wednesday,Christmas bank holiday
+2067-01-03,Monday,New Year's Day (bank holiday)
+2067-02-07,Monday,Saint Brigid's Day
+2067-03-17,Thursday,Saint Patrick's Day
+2067-04-01,Friday,Good Friday
+2067-04-04,Monday,Easter Monday
+2067-05-02,Monday,May Bank Holiday
+2067-06-06,Monday,June Bank Holiday
+2067-08-01,Monday,August Bank Holiday
+2067-10-31,Monday,October Bank Holiday
+2067-12-26,Monday,St Stephen's Day
+2067-12-27,Tuesday,Christmas bank holiday
+2067-12-28,Wednesday,Christmas bank holiday
+2068-01-02,Monday,New Year's Day (bank holiday)
+2068-02-06,Monday,Saint Brigid's Day
+2068-03-19,Monday,Saint Patrick's Day (bank holiday)
+2068-04-20,Friday,Good Friday
+2068-04-23,Monday,Easter Monday
+2068-05-07,Monday,May Bank Holiday
+2068-06-04,Monday,June Bank Holiday
+2068-08-06,Monday,August Bank Holiday
+2068-10-29,Monday,October Bank Holiday
+2068-12-25,Tuesday,Christmas Day
+2068-12-26,Wednesday,St Stephen's Day
+2068-12-27,Thursday,Christmas bank holiday
+2069-01-01,Tuesday,New Year's Day
+2069-02-01,Friday,Saint Brigid's Day
+2069-03-18,Monday,Saint Patrick's Day (bank holiday)
+2069-04-12,Friday,Good Friday
+2069-04-15,Monday,Easter Monday
+2069-05-06,Monday,May Bank Holiday
+2069-06-03,Monday,June Bank Holiday
+2069-08-05,Monday,August Bank Holiday
+2069-10-28,Monday,October Bank Holiday
+2069-12-25,Wednesday,Christmas Day
+2069-12-26,Thursday,St Stephen's Day
+2069-12-27,Friday,Christmas bank holiday
+2070-01-01,Wednesday,New Year's Day
+2070-02-03,Monday,Saint Brigid's Day
+2070-03-17,Monday,Saint Patrick's Day
+2070-03-28,Friday,Good Friday
+2070-03-31,Monday,Easter Monday
+2070-05-05,Monday,May Bank Holiday
+2070-06-02,Monday,June Bank Holiday
+2070-08-04,Monday,August Bank Holiday
+2070-10-27,Monday,October Bank Holiday
+2070-12-25,Thursday,Christmas Day
+2070-12-26,Friday,St Stephen's Day
+2070-12-29,Monday,Christmas bank holiday
+2071-01-01,Thursday,New Year's Day
+2071-02-02,Monday,Saint Brigid's Day
+2071-03-17,Tuesday,Saint Patrick's Day
+2071-04-17,Friday,Good Friday
+2071-04-20,Monday,Easter Monday
+2071-05-04,Monday,May Bank Holiday
+2071-06-01,Monday,June Bank Holiday
+2071-08-03,Monday,August Bank Holiday
+2071-10-26,Monday,October Bank Holiday
+2071-12-25,Friday,Christmas Day
+2071-12-28,Monday,Christmas bank holiday
+2071-12-29,Tuesday,Christmas bank holiday
+2072-01-01,Friday,New Year's Day
+2072-02-01,Monday,Saint Brigid's Day
+2072-03-17,Thursday,Saint Patrick's Day
+2072-04-08,Friday,Good Friday
+2072-04-11,Monday,Easter Monday
+2072-05-02,Monday,May Bank Holiday
+2072-06-06,Monday,June Bank Holiday
+2072-08-01,Monday,August Bank Holiday
+2072-10-31,Monday,October Bank Holiday
+2072-12-26,Monday,St Stephen's Day
+2072-12-27,Tuesday,Christmas bank holiday
+2072-12-28,Wednesday,Christmas bank holiday
+2073-01-02,Monday,New Year's Day (bank holiday)
+2073-02-06,Monday,Saint Brigid's Day
+2073-03-17,Friday,Saint Patrick's Day
+2073-03-24,Friday,Good Friday
+2073-03-27,Monday,Easter Monday
+2073-05-01,Monday,May Bank Holiday
+2073-06-05,Monday,June Bank Holiday
+2073-08-07,Monday,August Bank Holiday
+2073-10-30,Monday,October Bank Holiday
+2073-12-25,Monday,Christmas Day
+2073-12-26,Tuesday,St Stephen's Day
+2073-12-27,Wednesday,Christmas bank holiday
+2074-01-01,Monday,New Year's Day
+2074-02-05,Monday,Saint Brigid's Day
+2074-03-19,Monday,Saint Patrick's Day (bank holiday)
+2074-04-13,Friday,Good Friday
+2074-04-16,Monday,Easter Monday
+2074-05-07,Monday,May Bank Holiday
+2074-06-04,Monday,June Bank Holiday
+2074-08-06,Monday,August Bank Holiday
+2074-10-29,Monday,October Bank Holiday
+2074-12-25,Tuesday,Christmas Day
+2074-12-26,Wednesday,St Stephen's Day
+2074-12-27,Thursday,Christmas bank holiday
+2075-01-01,Tuesday,New Year's Day
+2075-02-01,Friday,Saint Brigid's Day
+2075-03-18,Monday,Saint Patrick's Day (bank holiday)
+2075-04-05,Friday,Good Friday
+2075-04-08,Monday,Easter Monday
+2075-05-06,Monday,May Bank Holiday
+2075-06-03,Monday,June Bank Holiday
+2075-08-05,Monday,August Bank Holiday
+2075-10-28,Monday,October Bank Holiday
+2075-12-25,Wednesday,Christmas Day
+2075-12-26,Thursday,St Stephen's Day
+2075-12-27,Friday,Christmas bank holiday
+2076-01-01,Wednesday,New Year's Day
+2076-02-03,Monday,Saint Brigid's Day
+2076-03-17,Tuesday,Saint Patrick's Day
+2076-04-17,Friday,Good Friday
+2076-04-20,Monday,Easter Monday
+2076-05-04,Monday,May Bank Holiday
+2076-06-01,Monday,June Bank Holiday
+2076-08-03,Monday,August Bank Holiday
+2076-10-26,Monday,October Bank Holiday
+2076-12-25,Friday,Christmas Day
+2076-12-28,Monday,Christmas bank holiday
+2076-12-29,Tuesday,Christmas bank holiday
+2077-01-01,Friday,New Year's Day
+2077-02-01,Monday,Saint Brigid's Day
+2077-03-17,Wednesday,Saint Patrick's Day
+2077-04-09,Friday,Good Friday
+2077-04-12,Monday,Easter Monday
+2077-05-03,Monday,May Bank Holiday
+2077-06-07,Monday,June Bank Holiday
+2077-08-02,Monday,August Bank Holiday
+2077-10-25,Monday,October Bank Holiday
+2077-12-27,Monday,Christmas bank holiday
+2077-12-28,Tuesday,Christmas bank holiday
+2077-12-29,Wednesday,Christmas bank holiday
+2078-01-03,Monday,New Year's Day (bank holiday)
+2078-02-07,Monday,Saint Brigid's Day
+2078-03-17,Thursday,Saint Patrick's Day
+2078-04-01,Friday,Good Friday
+2078-04-04,Monday,Easter Monday
+2078-05-02,Monday,May Bank Holiday
+2078-06-06,Monday,June Bank Holiday
+2078-08-01,Monday,August Bank Holiday
+2078-10-31,Monday,October Bank Holiday
+2078-12-26,Monday,St Stephen's Day
+2078-12-27,Tuesday,Christmas bank holiday
+2078-12-28,Wednesday,Christmas bank holiday
+2079-01-02,Monday,New Year's Day (bank holiday)
+2079-02-06,Monday,Saint Brigid's Day
+2079-03-17,Friday,Saint Patrick's Day
+2079-04-21,Friday,Good Friday
+2079-04-24,Monday,Easter Monday
+2079-05-01,Monday,May Bank Holiday
+2079-06-05,Monday,June Bank Holiday
+2079-08-07,Monday,August Bank Holiday
+2079-10-30,Monday,October Bank Holiday
+2079-12-25,Monday,Christmas Day
+2079-12-26,Tuesday,St Stephen's Day
+2079-12-27,Wednesday,Christmas bank holiday
+2080-01-01,Monday,New Year's Day
+2080-02-05,Monday,Saint Brigid's Day
+2080-03-18,Monday,Saint Patrick's Day (bank holiday)
+2080-04-05,Friday,Good Friday
+2080-04-08,Monday,Easter Monday
+2080-05-06,Monday,May Bank Holiday
+2080-06-03,Monday,June Bank Holiday
+2080-08-05,Monday,August Bank Holiday
+2080-10-28,Monday,October Bank Holiday
+2080-12-25,Wednesday,Christmas Day
+2080-12-26,Thursday,St Stephen's Day
+2080-12-27,Friday,Christmas bank holiday

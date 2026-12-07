@@ -1,0 +1,542 @@
+date,weekday,holiday_name
+2026-01-01,Thursday,New Year's Day
+2026-01-26,Monday,Australia Day
+2026-04-03,Friday,Good Friday
+2026-04-06,Monday,Easter Monday
+2026-05-04,Monday,Labour Day
+2026-08-12,Wednesday,Royal Queensland Show (Ekka People's Day)
+2026-10-05,Monday,King's Birthday
+2026-12-25,Friday,Christmas Day
+2026-12-28,Monday,Boxing Day (observed)
+2027-01-01,Friday,New Year's Day
+2027-01-26,Tuesday,Australia Day
+2027-03-26,Friday,Good Friday
+2027-03-29,Monday,Easter Monday
+2027-04-26,Monday,ANZAC Day
+2027-05-03,Monday,Labour Day
+2027-08-11,Wednesday,Royal Queensland Show (Ekka People's Day)
+2027-10-04,Monday,King's Birthday
+2027-12-27,Monday,Christmas Day (observed)
+2027-12-28,Tuesday,Boxing Day (observed)
+2028-01-03,Monday,New Year's Day (observed)
+2028-01-26,Wednesday,Australia Day
+2028-04-14,Friday,Good Friday
+2028-04-17,Monday,Easter Monday
+2028-04-25,Tuesday,ANZAC Day
+2028-05-01,Monday,Labour Day
+2028-08-16,Wednesday,Royal Queensland Show (Ekka People's Day)
+2028-10-02,Monday,King's Birthday
+2028-12-25,Monday,Christmas Day
+2028-12-26,Tuesday,Boxing Day
+2029-01-01,Monday,New Year's Day
+2029-01-26,Friday,Australia Day
+2029-03-30,Friday,Good Friday
+2029-04-02,Monday,Easter Monday
+2029-04-25,Wednesday,ANZAC Day
+2029-05-07,Monday,Labour Day
+2029-08-15,Wednesday,Royal Queensland Show (Ekka People's Day)
+2029-10-01,Monday,King's Birthday
+2029-12-25,Tuesday,Christmas Day
+2029-12-26,Wednesday,Boxing Day
+2030-01-01,Tuesday,New Year's Day
+2030-01-28,Monday,Australia Day
+2030-04-19,Friday,Good Friday
+2030-04-22,Monday,Easter Monday
+2030-04-25,Thursday,ANZAC Day
+2030-05-06,Monday,Labour Day
+2030-08-14,Wednesday,Royal Queensland Show (Ekka People's Day)
+2030-10-07,Monday,King's Birthday
+2030-12-25,Wednesday,Christmas Day
+2030-12-26,Thursday,Boxing Day
+2031-01-01,Wednesday,New Year's Day
+2031-01-27,Monday,Australia Day
+2031-04-11,Friday,Good Friday
+2031-04-14,Monday,Easter Monday
+2031-04-25,Friday,ANZAC Day
+2031-05-05,Monday,Labour Day
+2031-08-13,Wednesday,Royal Queensland Show (Ekka People's Day)
+2031-10-06,Monday,King's Birthday
+2031-12-25,Thursday,Christmas Day
+2031-12-26,Friday,Boxing Day
+2032-01-01,Thursday,New Year's Day
+2032-01-26,Monday,Australia Day
+2032-03-26,Friday,Good Friday
+2032-03-29,Monday,Easter Monday
+2032-04-26,Monday,ANZAC Day
+2032-05-03,Monday,Labour Day
+2032-08-11,Wednesday,Royal Queensland Show (Ekka People's Day)
+2032-10-04,Monday,King's Birthday
+2032-12-27,Monday,Christmas Day (observed)
+2032-12-28,Tuesday,Boxing Day (observed)
+2033-01-03,Monday,New Year's Day (observed)
+2033-01-26,Wednesday,Australia Day
+2033-04-15,Friday,Good Friday
+2033-04-18,Monday,Easter Monday
+2033-04-25,Monday,ANZAC Day
+2033-05-02,Monday,Labour Day
+2033-08-10,Wednesday,Royal Queensland Show (Ekka People's Day)
+2033-10-03,Monday,King's Birthday
+2033-12-26,Monday,Boxing Day
+2033-12-27,Tuesday,Christmas Day (observed)
+2034-01-02,Monday,New Year's Day (observed)
+2034-01-26,Thursday,Australia Day
+2034-04-07,Friday,Good Friday
+2034-04-10,Monday,Easter Monday
+2034-04-25,Tuesday,ANZAC Day
+2034-05-01,Monday,Labour Day
+2034-08-16,Wednesday,Royal Queensland Show (Ekka People's Day)
+2034-10-02,Monday,King's Birthday
+2034-12-25,Monday,Christmas Day
+2034-12-26,Tuesday,Boxing Day
+2035-01-01,Monday,New Year's Day
+2035-01-26,Friday,Australia Day
+2035-03-23,Friday,Good Friday
+2035-03-26,Monday,Easter Monday
+2035-04-25,Wednesday,ANZAC Day
+2035-05-07,Monday,Labour Day
+2035-08-15,Wednesday,Royal Queensland Show (Ekka People's Day)
+2035-10-01,Monday,King's Birthday
+2035-12-25,Tuesday,Christmas Day
+2035-12-26,Wednesday,Boxing Day
+2036-01-01,Tuesday,New Year's Day
+2036-01-28,Monday,Australia Day
+2036-04-11,Friday,Good Friday
+2036-04-14,Monday,Easter Monday
+2036-04-25,Friday,ANZAC Day
+2036-05-05,Monday,Labour Day
+2036-08-13,Wednesday,Royal Queensland Show (Ekka People's Day)
+2036-10-06,Monday,King's Birthday
+2036-12-25,Thursday,Christmas Day
+2036-12-26,Friday,Boxing Day
+2037-01-01,Thursday,New Year's Day
+2037-01-26,Monday,Australia Day
+2037-04-03,Friday,Good Friday
+2037-04-06,Monday,Easter Monday
+2037-05-04,Monday,Labour Day
+2037-08-12,Wednesday,Royal Queensland Show (Ekka People's Day)
+2037-10-05,Monday,King's Birthday
+2037-12-25,Friday,Christmas Day
+2037-12-28,Monday,Boxing Day (observed)
+2038-01-01,Friday,New Year's Day
+2038-01-26,Tuesday,Australia Day
+2038-04-23,Friday,Good Friday
+2038-04-26,Monday,ANZAC Day; Easter Monday
+2038-05-03,Monday,Labour Day
+2038-08-11,Wednesday,Royal Queensland Show (Ekka People's Day)
+2038-10-04,Monday,King's Birthday
+2038-12-27,Monday,Christmas Day (observed)
+2038-12-28,Tuesday,Boxing Day (observed)
+2039-01-03,Monday,New Year's Day (observed)
+2039-01-26,Wednesday,Australia Day
+2039-04-08,Friday,Good Friday
+2039-04-11,Monday,Easter Monday
+2039-04-25,Monday,ANZAC Day
+2039-05-02,Monday,Labour Day
+2039-08-10,Wednesday,Royal Queensland Show (Ekka People's Day)
+2039-10-03,Monday,King's Birthday
+2039-12-26,Monday,Boxing Day
+2039-12-27,Tuesday,Christmas Day (observed)
+2040-01-02,Monday,New Year's Day (observed)
+2040-01-26,Thursday,Australia Day
+2040-03-30,Friday,Good Friday
+2040-04-02,Monday,Easter Monday
+2040-04-25,Wednesday,ANZAC Day
+2040-05-07,Monday,Labour Day
+2040-08-15,Wednesday,Royal Queensland Show (Ekka People's Day)
+2040-10-01,Monday,King's Birthday
+2040-12-25,Tuesday,Christmas Day
+2040-12-26,Wednesday,Boxing Day
+2041-01-01,Tuesday,New Year's Day
+2041-01-28,Monday,Australia Day
+2041-04-19,Friday,Good Friday
+2041-04-22,Monday,Easter Monday
+2041-04-25,Thursday,ANZAC Day
+2041-05-06,Monday,Labour Day
+2041-08-14,Wednesday,Royal Queensland Show (Ekka People's Day)
+2041-10-07,Monday,King's Birthday
+2041-12-25,Wednesday,Christmas Day
+2041-12-26,Thursday,Boxing Day
+2042-01-01,Wednesday,New Year's Day
+2042-01-27,Monday,Australia Day
+2042-04-04,Friday,Good Friday
+2042-04-07,Monday,Easter Monday
+2042-04-25,Friday,ANZAC Day
+2042-05-05,Monday,Labour Day
+2042-08-13,Wednesday,Royal Queensland Show (Ekka People's Day)
+2042-10-06,Monday,King's Birthday
+2042-12-25,Thursday,Christmas Day
+2042-12-26,Friday,Boxing Day
+2043-01-01,Thursday,New Year's Day
+2043-01-26,Monday,Australia Day
+2043-03-27,Friday,Good Friday
+2043-03-30,Monday,Easter Monday
+2043-05-04,Monday,Labour Day
+2043-08-12,Wednesday,Royal Queensland Show (Ekka People's Day)
+2043-10-05,Monday,King's Birthday
+2043-12-25,Friday,Christmas Day
+2043-12-28,Monday,Boxing Day (observed)
+2044-01-01,Friday,New Year's Day
+2044-01-26,Tuesday,Australia Day
+2044-04-15,Friday,Good Friday
+2044-04-18,Monday,Easter Monday
+2044-04-25,Monday,ANZAC Day
+2044-05-02,Monday,Labour Day
+2044-08-10,Wednesday,Royal Queensland Show (Ekka People's Day)
+2044-10-03,Monday,King's Birthday
+2044-12-26,Monday,Boxing Day
+2044-12-27,Tuesday,Christmas Day (observed)
+2045-01-02,Monday,New Year's Day (observed)
+2045-01-26,Thursday,Australia Day
+2045-04-07,Friday,Good Friday
+2045-04-10,Monday,Easter Monday
+2045-04-25,Tuesday,ANZAC Day
+2045-05-01,Monday,Labour Day
+2045-08-16,Wednesday,Royal Queensland Show (Ekka People's Day)
+2045-10-02,Monday,King's Birthday
+2045-12-25,Monday,Christmas Day
+2045-12-26,Tuesday,Boxing Day
+2046-01-01,Monday,New Year's Day
+2046-01-26,Friday,Australia Day
+2046-03-23,Friday,Good Friday
+2046-03-26,Monday,Easter Monday
+2046-04-25,Wednesday,ANZAC Day
+2046-05-07,Monday,Labour Day
+2046-08-15,Wednesday,Royal Queensland Show (Ekka People's Day)
+2046-10-01,Monday,King's Birthday
+2046-12-25,Tuesday,Christmas Day
+2046-12-26,Wednesday,Boxing Day
+2047-01-01,Tuesday,New Year's Day
+2047-01-28,Monday,Australia Day
+2047-04-12,Friday,Good Friday
+2047-04-15,Monday,Easter Monday
+2047-04-25,Thursday,ANZAC Day
+2047-05-06,Monday,Labour Day
+2047-08-14,Wednesday,Royal Queensland Show (Ekka People's Day)
+2047-10-07,Monday,King's Birthday
+2047-12-25,Wednesday,Christmas Day
+2047-12-26,Thursday,Boxing Day
+2048-01-01,Wednesday,New Year's Day
+2048-01-27,Monday,Australia Day
+2048-04-03,Friday,Good Friday
+2048-04-06,Monday,Easter Monday
+2048-05-04,Monday,Labour Day
+2048-08-12,Wednesday,Royal Queensland Show (Ekka People's Day)
+2048-10-05,Monday,King's Birthday
+2048-12-25,Friday,Christmas Day
+2048-12-28,Monday,Boxing Day (observed)
+2049-01-01,Friday,New Year's Day
+2049-01-26,Tuesday,Australia Day
+2049-04-16,Friday,Good Friday
+2049-04-19,Monday,Easter Monday
+2049-04-26,Monday,ANZAC Day
+2049-05-03,Monday,Labour Day
+2049-08-11,Wednesday,Royal Queensland Show (Ekka People's Day)
+2049-10-04,Monday,King's Birthday
+2049-12-27,Monday,Christmas Day (observed)
+2049-12-28,Tuesday,Boxing Day (observed)
+2050-01-03,Monday,New Year's Day (observed)
+2050-01-26,Wednesday,Australia Day
+2050-04-08,Friday,Good Friday
+2050-04-11,Monday,Easter Monday
+2050-04-25,Monday,ANZAC Day
+2050-05-02,Monday,Labour Day
+2050-08-10,Wednesday,Royal Queensland Show (Ekka People's Day)
+2050-10-03,Monday,King's Birthday
+2050-12-26,Monday,Boxing Day
+2050-12-27,Tuesday,Christmas Day (observed)
+2051-01-02,Monday,New Year's Day (observed)
+2051-01-26,Thursday,Australia Day
+2051-03-31,Friday,Good Friday
+2051-04-03,Monday,Easter Monday
+2051-04-25,Tuesday,ANZAC Day
+2051-05-01,Monday,Labour Day
+2051-08-16,Wednesday,Royal Queensland Show (Ekka People's Day)
+2051-10-02,Monday,King's Birthday
+2051-12-25,Monday,Christmas Day
+2051-12-26,Tuesday,Boxing Day
+2052-01-01,Monday,New Year's Day
+2052-01-26,Friday,Australia Day
+2052-04-19,Friday,Good Friday
+2052-04-22,Monday,Easter Monday
+2052-04-25,Thursday,ANZAC Day
+2052-05-06,Monday,Labour Day
+2052-08-14,Wednesday,Royal Queensland Show (Ekka People's Day)
+2052-10-07,Monday,King's Birthday
+2052-12-25,Wednesday,Christmas Day
+2052-12-26,Thursday,Boxing Day
+2053-01-01,Wednesday,New Year's Day
+2053-01-27,Monday,Australia Day
+2053-04-04,Friday,Good Friday
+2053-04-07,Monday,Easter Monday
+2053-04-25,Friday,ANZAC Day
+2053-05-05,Monday,Labour Day
+2053-08-13,Wednesday,Royal Queensland Show (Ekka People's Day)
+2053-10-06,Monday,King's Birthday
+2053-12-25,Thursday,Christmas Day
+2053-12-26,Friday,Boxing Day
+2054-01-01,Thursday,New Year's Day
+2054-01-26,Monday,Australia Day
+2054-03-27,Friday,Good Friday
+2054-03-30,Monday,Easter Monday
+2054-05-04,Monday,Labour Day
+2054-08-12,Wednesday,Royal Queensland Show (Ekka People's Day)
+2054-10-05,Monday,King's Birthday
+2054-12-25,Friday,Christmas Day
+2054-12-28,Monday,Boxing Day (observed)
+2055-01-01,Friday,New Year's Day
+2055-01-26,Tuesday,Australia Day
+2055-04-16,Friday,Good Friday
+2055-04-19,Monday,Easter Monday
+2055-04-26,Monday,ANZAC Day
+2055-05-03,Monday,Labour Day
+2055-08-11,Wednesday,Royal Queensland Show (Ekka People's Day)
+2055-10-04,Monday,King's Birthday
+2055-12-27,Monday,Christmas Day (observed)
+2055-12-28,Tuesday,Boxing Day (observed)
+2056-01-03,Monday,New Year's Day (observed)
+2056-01-26,Wednesday,Australia Day
+2056-03-31,Friday,Good Friday
+2056-04-03,Monday,Easter Monday
+2056-04-25,Tuesday,ANZAC Day
+2056-05-01,Monday,Labour Day
+2056-08-16,Wednesday,Royal Queensland Show (Ekka People's Day)
+2056-10-02,Monday,King's Birthday
+2056-12-25,Monday,Christmas Day
+2056-12-26,Tuesday,Boxing Day
+2057-01-01,Monday,New Year's Day
+2057-01-26,Friday,Australia Day
+2057-04-20,Friday,Good Friday
+2057-04-23,Monday,Easter Monday
+2057-04-25,Wednesday,ANZAC Day
+2057-05-07,Monday,Labour Day
+2057-08-15,Wednesday,Royal Queensland Show (Ekka People's Day)
+2057-10-01,Monday,King's Birthday
+2057-12-25,Tuesday,Christmas Day
+2057-12-26,Wednesday,Boxing Day
+2058-01-01,Tuesday,New Year's Day
+2058-01-28,Monday,Australia Day
+2058-04-12,Friday,Good Friday
+2058-04-15,Monday,Easter Monday
+2058-04-25,Thursday,ANZAC Day
+2058-05-06,Monday,Labour Day
+2058-08-14,Wednesday,Royal Queensland Show (Ekka People's Day)
+2058-10-07,Monday,King's Birthday
+2058-12-25,Wednesday,Christmas Day
+2058-12-26,Thursday,Boxing Day
+2059-01-01,Wednesday,New Year's Day
+2059-01-27,Monday,Australia Day
+2059-03-28,Friday,Good Friday
+2059-03-31,Monday,Easter Monday
+2059-04-25,Friday,ANZAC Day
+2059-05-05,Monday,Labour Day
+2059-08-13,Wednesday,Royal Queensland Show (Ekka People's Day)
+2059-10-06,Monday,King's Birthday
+2059-12-25,Thursday,Christmas Day
+2059-12-26,Friday,Boxing Day
+2060-01-01,Thursday,New Year's Day
+2060-01-26,Monday,Australia Day
+2060-04-16,Friday,Good Friday
+2060-04-19,Monday,Easter Monday
+2060-04-26,Monday,ANZAC Day
+2060-05-03,Monday,Labour Day
+2060-08-11,Wednesday,Royal Queensland Show (Ekka People's Day)
+2060-10-04,Monday,King's Birthday
+2060-12-27,Monday,Christmas Day (observed)
+2060-12-28,Tuesday,Boxing Day (observed)
+2061-01-03,Monday,New Year's Day (observed)
+2061-01-26,Wednesday,Australia Day
+2061-04-08,Friday,Good Friday
+2061-04-11,Monday,Easter Monday
+2061-04-25,Monday,ANZAC Day
+2061-05-02,Monday,Labour Day
+2061-08-10,Wednesday,Royal Queensland Show (Ekka People's Day)
+2061-10-03,Monday,King's Birthday
+2061-12-26,Monday,Boxing Day
+2061-12-27,Tuesday,Christmas Day (observed)
+2062-01-02,Monday,New Year's Day (observed)
+2062-01-26,Thursday,Australia Day
+2062-03-24,Friday,Good Friday
+2062-03-27,Monday,Easter Monday
+2062-04-25,Tuesday,ANZAC Day
+2062-05-01,Monday,Labour Day
+2062-08-16,Wednesday,Royal Queensland Show (Ekka People's Day)
+2062-10-02,Monday,King's Birthday
+2062-12-25,Monday,Christmas Day
+2062-12-26,Tuesday,Boxing Day
+2063-01-01,Monday,New Year's Day
+2063-01-26,Friday,Australia Day
+2063-04-13,Friday,Good Friday
+2063-04-16,Monday,Easter Monday
+2063-04-25,Wednesday,ANZAC Day
+2063-05-07,Monday,Labour Day
+2063-08-15,Wednesday,Royal Queensland Show (Ekka People's Day)
+2063-10-01,Monday,King's Birthday
+2063-12-25,Tuesday,Christmas Day
+2063-12-26,Wednesday,Boxing Day
+2064-01-01,Tuesday,New Year's Day
+2064-01-28,Monday,Australia Day
+2064-04-04,Friday,Good Friday
+2064-04-07,Monday,Easter Monday
+2064-04-25,Friday,ANZAC Day
+2064-05-05,Monday,Labour Day
+2064-08-13,Wednesday,Royal Queensland Show (Ekka People's Day)
+2064-10-06,Monday,King's Birthday
+2064-12-25,Thursday,Christmas Day
+2064-12-26,Friday,Boxing Day
+2065-01-01,Thursday,New Year's Day
+2065-01-26,Monday,Australia Day
+2065-03-27,Friday,Good Friday
+2065-03-30,Monday,Easter Monday
+2065-05-04,Monday,Labour Day
+2065-08-12,Wednesday,Royal Queensland Show (Ekka People's Day)
+2065-10-05,Monday,King's Birthday
+2065-12-25,Friday,Christmas Day
+2065-12-28,Monday,Boxing Day (observed)
+2066-01-01,Friday,New Year's Day
+2066-01-26,Tuesday,Australia Day
+2066-04-09,Friday,Good Friday
+2066-04-12,Monday,Easter Monday
+2066-04-26,Monday,ANZAC Day
+2066-05-03,Monday,Labour Day
+2066-08-11,Wednesday,Royal Queensland Show (Ekka People's Day)
+2066-10-04,Monday,King's Birthday
+2066-12-27,Monday,Christmas Day (observed)
+2066-12-28,Tuesday,Boxing Day (observed)
+2067-01-03,Monday,New Year's Day (observed)
+2067-01-26,Wednesday,Australia Day
+2067-04-01,Friday,Good Friday
+2067-04-04,Monday,Easter Monday
+2067-04-25,Monday,ANZAC Day
+2067-05-02,Monday,Labour Day
+2067-08-10,Wednesday,Royal Queensland Show (Ekka People's Day)
+2067-10-03,Monday,King's Birthday
+2067-12-26,Monday,Boxing Day
+2067-12-27,Tuesday,Christmas Day (observed)
+2068-01-02,Monday,New Year's Day (observed)
+2068-01-26,Thursday,Australia Day
+2068-04-20,Friday,Good Friday
+2068-04-23,Monday,Easter Monday
+2068-04-25,Wednesday,ANZAC Day
+2068-05-07,Monday,Labour Day
+2068-08-15,Wednesday,Royal Queensland Show (Ekka People's Day)
+2068-10-01,Monday,King's Birthday
+2068-12-25,Tuesday,Christmas Day
+2068-12-26,Wednesday,Boxing Day
+2069-01-01,Tuesday,New Year's Day
+2069-01-28,Monday,Australia Day
+2069-04-12,Friday,Good Friday
+2069-04-15,Monday,Easter Monday
+2069-04-25,Thursday,ANZAC Day
+2069-05-06,Monday,Labour Day
+2069-08-14,Wednesday,Royal Queensland Show (Ekka People's Day)
+2069-10-07,Monday,King's Birthday
+2069-12-25,Wednesday,Christmas Day
+2069-12-26,Thursday,Boxing Day
+2070-01-01,Wednesday,New Year's Day
+2070-01-27,Monday,Australia Day
+2070-03-28,Friday,Good Friday
+2070-03-31,Monday,Easter Monday
+2070-04-25,Friday,ANZAC Day
+2070-05-05,Monday,Labour Day
+2070-08-13,Wednesday,Royal Queensland Show (Ekka People's Day)
+2070-10-06,Monday,King's Birthday
+2070-12-25,Thursday,Christmas Day
+2070-12-26,Friday,Boxing Day
+2071-01-01,Thursday,New Year's Day
+2071-01-26,Monday,Australia Day
+2071-04-17,Friday,Good Friday
+2071-04-20,Monday,Easter Monday
+2071-05-04,Monday,Labour Day
+2071-08-12,Wednesday,Royal Queensland Show (Ekka People's Day)
+2071-10-05,Monday,King's Birthday
+2071-12-25,Friday,Christmas Day
+2071-12-28,Monday,Boxing Day (observed)
+2072-01-01,Friday,New Year's Day
+2072-01-26,Tuesday,Australia Day
+2072-04-08,Friday,Good Friday
+2072-04-11,Monday,Easter Monday
+2072-04-25,Monday,ANZAC Day
+2072-05-02,Monday,Labour Day
+2072-08-10,Wednesday,Royal Queensland Show (Ekka People's Day)
+2072-10-03,Monday,King's Birthday
+2072-12-26,Monday,Boxing Day
+2072-12-27,Tuesday,Christmas Day (observed)
+2073-01-02,Monday,New Year's Day (observed)
+2073-01-26,Thursday,Australia Day
+2073-03-24,Friday,Good Friday
+2073-03-27,Monday,Easter Monday
+2073-04-25,Tuesday,ANZAC Day
+2073-05-01,Monday,Labour Day
+2073-08-16,Wednesday,Royal Queensland Show (Ekka People's Day)
+2073-10-02,Monday,King's Birthday
+2073-12-25,Monday,Christmas Day
+2073-12-26,Tuesday,Boxing Day
+2074-01-01,Monday,New Year's Day
+2074-01-26,Friday,Australia Day
+2074-04-13,Friday,Good Friday
+2074-04-16,Monday,Easter Monday
+2074-04-25,Wednesday,ANZAC Day
+2074-05-07,Monday,Labour Day
+2074-08-15,Wednesday,Royal Queensland Show (Ekka People's Day)
+2074-10-01,Monday,King's Birthday
+2074-12-25,Tuesday,Christmas Day
+2074-12-26,Wednesday,Boxing Day
+2075-01-01,Tuesday,New Year's Day
+2075-01-28,Monday,Australia Day
+2075-04-05,Friday,Good Friday
+2075-04-08,Monday,Easter Monday
+2075-04-25,Thursday,ANZAC Day
+2075-05-06,Monday,Labour Day
+2075-08-14,Wednesday,Royal Queensland Show (Ekka People's Day)
+2075-10-07,Monday,King's Birthday
+2075-12-25,Wednesday,Christmas Day
+2075-12-26,Thursday,Boxing Day
+2076-01-01,Wednesday,New Year's Day
+2076-01-27,Monday,Australia Day
+2076-04-17,Friday,Good Friday
+2076-04-20,Monday,Easter Monday
+2076-05-04,Monday,Labour Day
+2076-08-12,Wednesday,Royal Queensland Show (Ekka People's Day)
+2076-10-05,Monday,King's Birthday
+2076-12-25,Friday,Christmas Day
+2076-12-28,Monday,Boxing Day (observed)
+2077-01-01,Friday,New Year's Day
+2077-01-26,Tuesday,Australia Day
+2077-04-09,Friday,Good Friday
+2077-04-12,Monday,Easter Monday
+2077-04-26,Monday,ANZAC Day
+2077-05-03,Monday,Labour Day
+2077-08-11,Wednesday,Royal Queensland Show (Ekka People's Day)
+2077-10-04,Monday,King's Birthday
+2077-12-27,Monday,Christmas Day (observed)
+2077-12-28,Tuesday,Boxing Day (observed)
+2078-01-03,Monday,New Year's Day (observed)
+2078-01-26,Wednesday,Australia Day
+2078-04-01,Friday,Good Friday
+2078-04-04,Monday,Easter Monday
+2078-04-25,Monday,ANZAC Day
+2078-05-02,Monday,Labour Day
+2078-08-10,Wednesday,Royal Queensland Show (Ekka People's Day)
+2078-10-03,Monday,King's Birthday
+2078-12-26,Monday,Boxing Day
+2078-12-27,Tuesday,Christmas Day (observed)
+2079-01-02,Monday,New Year's Day (observed)
+2079-01-26,Thursday,Australia Day
+2079-04-21,Friday,Good Friday
+2079-04-24,Monday,Easter Monday
+2079-04-25,Tuesday,ANZAC Day
+2079-05-01,Monday,Labour Day
+2079-08-16,Wednesday,Royal Queensland Show (Ekka People's Day)
+2079-10-02,Monday,King's Birthday
+2079-12-25,Monday,Christmas Day
+2079-12-26,Tuesday,Boxing Day
+2080-01-01,Monday,New Year's Day
+2080-01-26,Friday,Australia Day
+2080-04-05,Friday,Good Friday
+2080-04-08,Monday,Easter Monday
+2080-04-25,Thursday,ANZAC Day
+2080-05-06,Monday,Labour Day
+2080-08-14,Wednesday,Royal Queensland Show (Ekka People's Day)
+2080-10-07,Monday,King's Birthday
+2080-12-25,Wednesday,Christmas Day
+2080-12-26,Thursday,Boxing Day

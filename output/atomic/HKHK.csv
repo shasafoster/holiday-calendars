@@ -1,0 +1,777 @@
+date,weekday,holiday_name
+2026-01-01,Thursday,The first day of January
+2026-02-17,Tuesday,Lunar New Year's Day
+2026-02-18,Wednesday,The second day of Lunar New Year
+2026-02-19,Thursday,The third day of Lunar New Year
+2026-04-03,Friday,Good Friday
+2026-04-06,Monday,The day following Ching Ming Festival
+2026-04-07,Tuesday,The day following Easter Monday
+2026-05-01,Friday,Labour Day
+2026-05-25,Monday,The day following the Birthday of the Buddha
+2026-06-19,Friday,Tuen Ng Festival
+2026-07-01,Wednesday,Hong Kong Special Administrative Region Establishment Day
+2026-10-01,Thursday,National Day
+2026-10-19,Monday,The day following Chung Yeung Festival
+2026-12-25,Friday,Christmas Day
+2027-01-01,Friday,The first day of January
+2027-02-08,Monday,The third day of Lunar New Year
+2027-02-09,Tuesday,The fourth day of Lunar New Year
+2027-03-26,Friday,Good Friday
+2027-03-29,Monday,Easter Monday
+2027-04-05,Monday,Ching Ming Festival
+2027-05-13,Thursday,The Birthday of the Buddha
+2027-06-09,Wednesday,Tuen Ng Festival
+2027-07-01,Thursday,Hong Kong Special Administrative Region Establishment Day
+2027-09-16,Thursday,The day following the Chinese Mid-Autumn Festival
+2027-10-01,Friday,National Day
+2027-10-08,Friday,Chung Yeung Festival
+2027-12-27,Monday,The first weekday after Christmas Day
+2028-01-26,Wednesday,Lunar New Year's Day
+2028-01-27,Thursday,The second day of Lunar New Year
+2028-01-28,Friday,The third day of Lunar New Year
+2028-04-04,Tuesday,Ching Ming Festival
+2028-04-14,Friday,Good Friday
+2028-04-17,Monday,Easter Monday
+2028-05-01,Monday,Labour Day
+2028-05-02,Tuesday,The Birthday of the Buddha
+2028-05-29,Monday,The day following Tuen Ng Festival
+2028-10-02,Monday,The day following National Day
+2028-10-04,Wednesday,The day following the Chinese Mid-Autumn Festival
+2028-10-26,Thursday,Chung Yeung Festival
+2028-12-25,Monday,Christmas Day
+2028-12-26,Tuesday,The first weekday after Christmas Day
+2029-01-01,Monday,The first day of January
+2029-02-13,Tuesday,Lunar New Year's Day
+2029-02-14,Wednesday,The second day of Lunar New Year
+2029-02-15,Thursday,The third day of Lunar New Year
+2029-03-30,Friday,Good Friday
+2029-04-02,Monday,Easter Monday
+2029-04-04,Wednesday,Ching Ming Festival
+2029-05-01,Tuesday,Labour Day
+2029-05-21,Monday,The day following the Birthday of the Buddha
+2029-07-02,Monday,The day following Hong Kong Special Administrative Region Establishment Day
+2029-09-24,Monday,The second day following the Chinese Mid-Autumn Festival
+2029-10-01,Monday,National Day
+2029-10-16,Tuesday,Chung Yeung Festival
+2029-12-25,Tuesday,Christmas Day
+2029-12-26,Wednesday,The first weekday after Christmas Day
+2030-01-01,Tuesday,The first day of January
+2030-02-04,Monday,The second day of Lunar New Year
+2030-02-05,Tuesday,The third day of Lunar New Year
+2030-02-06,Wednesday,The fourth day of Lunar New Year
+2030-04-05,Friday,Ching Ming Festival
+2030-04-19,Friday,Good Friday
+2030-04-22,Monday,Easter Monday
+2030-05-01,Wednesday,Labour Day
+2030-05-09,Thursday,The Birthday of the Buddha
+2030-06-05,Wednesday,Tuen Ng Festival
+2030-07-01,Monday,Hong Kong Special Administrative Region Establishment Day
+2030-09-13,Friday,The day following the Chinese Mid-Autumn Festival
+2030-10-01,Tuesday,National Day
+2030-12-25,Wednesday,Christmas Day
+2030-12-26,Thursday,The first weekday after Christmas Day
+2031-01-01,Wednesday,The first day of January
+2031-01-23,Thursday,Lunar New Year's Day
+2031-01-24,Friday,The second day of Lunar New Year
+2031-04-11,Friday,Good Friday
+2031-04-14,Monday,Easter Monday
+2031-05-01,Thursday,Labour Day
+2031-05-28,Wednesday,The Birthday of the Buddha
+2031-06-24,Tuesday,Tuen Ng Festival
+2031-07-01,Tuesday,Hong Kong Special Administrative Region Establishment Day
+2031-10-01,Wednesday,National Day
+2031-10-02,Thursday,The day following the Chinese Mid-Autumn Festival
+2031-10-24,Friday,Chung Yeung Festival
+2031-12-25,Thursday,Christmas Day
+2031-12-26,Friday,The first weekday after Christmas Day
+2032-01-01,Thursday,The first day of January
+2032-02-11,Wednesday,Lunar New Year's Day
+2032-02-12,Thursday,The second day of Lunar New Year
+2032-02-13,Friday,The third day of Lunar New Year
+2032-03-26,Friday,Good Friday
+2032-03-29,Monday,Easter Monday
+2032-04-05,Monday,The day following Ching Ming Festival
+2032-05-17,Monday,The day following the Birthday of the Buddha
+2032-07-01,Thursday,Hong Kong Special Administrative Region Establishment Day
+2032-09-20,Monday,The day following the Chinese Mid-Autumn Festival
+2032-10-01,Friday,National Day
+2032-10-12,Tuesday,Chung Yeung Festival
+2032-12-27,Monday,The first weekday after Christmas Day
+2033-01-31,Monday,Lunar New Year's Day
+2033-02-01,Tuesday,The second day of Lunar New Year
+2033-02-02,Wednesday,The third day of Lunar New Year
+2033-04-04,Monday,Ching Ming Festival
+2033-04-15,Friday,Good Friday
+2033-04-18,Monday,Easter Monday
+2033-05-02,Monday,The day following Labour Day
+2033-05-06,Friday,The Birthday of the Buddha
+2033-06-01,Wednesday,Tuen Ng Festival
+2033-07-01,Friday,Hong Kong Special Administrative Region Establishment Day
+2033-09-09,Friday,The day following the Chinese Mid-Autumn Festival
+2033-10-03,Monday,The day following National Day
+2033-12-26,Monday,The first weekday after Christmas Day
+2033-12-27,Tuesday,The second weekday after Christmas Day
+2034-01-02,Monday,The day following the first day of January
+2034-02-20,Monday,The second day of Lunar New Year
+2034-02-21,Tuesday,The third day of Lunar New Year
+2034-02-22,Wednesday,The fourth day of Lunar New Year
+2034-04-05,Wednesday,Ching Ming Festival
+2034-04-07,Friday,Good Friday
+2034-04-10,Monday,Easter Monday
+2034-05-01,Monday,Labour Day
+2034-05-25,Thursday,The Birthday of the Buddha
+2034-06-20,Tuesday,Tuen Ng Festival
+2034-09-28,Thursday,The day following the Chinese Mid-Autumn Festival
+2034-10-02,Monday,The day following National Day
+2034-10-20,Friday,Chung Yeung Festival
+2034-12-25,Monday,Christmas Day
+2034-12-26,Tuesday,The first weekday after Christmas Day
+2035-01-01,Monday,The first day of January
+2035-02-08,Thursday,Lunar New Year's Day
+2035-02-09,Friday,The second day of Lunar New Year
+2035-03-23,Friday,Good Friday
+2035-03-26,Monday,Easter Monday
+2035-04-05,Thursday,Ching Ming Festival
+2035-05-01,Tuesday,Labour Day
+2035-05-15,Tuesday,The Birthday of the Buddha
+2035-06-11,Monday,The day following Tuen Ng Festival
+2035-07-02,Monday,The day following Hong Kong Special Administrative Region Establishment Day
+2035-09-17,Monday,The day following the Chinese Mid-Autumn Festival
+2035-10-01,Monday,National Day
+2035-10-09,Tuesday,Chung Yeung Festival
+2035-12-25,Tuesday,Christmas Day
+2035-12-26,Wednesday,The first weekday after Christmas Day
+2036-01-01,Tuesday,The first day of January
+2036-01-28,Monday,Lunar New Year's Day
+2036-01-29,Tuesday,The second day of Lunar New Year
+2036-01-30,Wednesday,The third day of Lunar New Year
+2036-04-04,Friday,Ching Ming Festival
+2036-04-11,Friday,Good Friday
+2036-04-14,Monday,Easter Monday
+2036-05-01,Thursday,Labour Day
+2036-05-30,Friday,Tuen Ng Festival
+2036-07-01,Tuesday,Hong Kong Special Administrative Region Establishment Day
+2036-10-01,Wednesday,National Day
+2036-10-06,Monday,The second day following the Chinese Mid-Autumn Festival
+2036-10-27,Monday,Chung Yeung Festival
+2036-12-25,Thursday,Christmas Day
+2036-12-26,Friday,The first weekday after Christmas Day
+2037-01-01,Thursday,The first day of January
+2037-02-16,Monday,The second day of Lunar New Year
+2037-02-17,Tuesday,The third day of Lunar New Year
+2037-02-18,Wednesday,The fourth day of Lunar New Year
+2037-04-03,Friday,Good Friday
+2037-04-06,Monday,Easter Monday
+2037-04-07,Tuesday,Additional general holiday (Ching Ming Festival; The day following Good Friday)
+2037-05-01,Friday,Labour Day
+2037-05-22,Friday,The Birthday of the Buddha
+2037-06-18,Thursday,Tuen Ng Festival
+2037-07-01,Wednesday,Hong Kong Special Administrative Region Establishment Day
+2037-09-25,Friday,The day following the Chinese Mid-Autumn Festival
+2037-10-01,Thursday,National Day
+2037-12-25,Friday,Christmas Day
+2038-01-01,Friday,The first day of January
+2038-02-04,Thursday,Lunar New Year's Day
+2038-02-05,Friday,The second day of Lunar New Year
+2038-04-05,Monday,Ching Ming Festival
+2038-04-23,Friday,Good Friday
+2038-04-26,Monday,Easter Monday
+2038-05-11,Tuesday,The Birthday of the Buddha
+2038-06-07,Monday,Tuen Ng Festival
+2038-07-01,Thursday,Hong Kong Special Administrative Region Establishment Day
+2038-09-14,Tuesday,The day following the Chinese Mid-Autumn Festival
+2038-10-01,Friday,National Day
+2038-10-07,Thursday,Chung Yeung Festival
+2038-12-27,Monday,The first weekday after Christmas Day
+2039-01-24,Monday,Lunar New Year's Day
+2039-01-25,Tuesday,The second day of Lunar New Year
+2039-01-26,Wednesday,The third day of Lunar New Year
+2039-04-05,Tuesday,Ching Ming Festival
+2039-04-08,Friday,Good Friday
+2039-04-11,Monday,Easter Monday
+2039-05-02,Monday,The day following Labour Day
+2039-05-27,Friday,Tuen Ng Festival
+2039-07-01,Friday,Hong Kong Special Administrative Region Establishment Day
+2039-10-03,Monday,The day following the Chinese Mid-Autumn Festival
+2039-10-26,Wednesday,Chung Yeung Festival
+2039-12-26,Monday,The first weekday after Christmas Day
+2039-12-27,Tuesday,The second weekday after Christmas Day
+2040-01-02,Monday,The day following the first day of January
+2040-02-13,Monday,The second day of Lunar New Year
+2040-02-14,Tuesday,The third day of Lunar New Year
+2040-02-15,Wednesday,The fourth day of Lunar New Year
+2040-03-30,Friday,Good Friday
+2040-04-02,Monday,Easter Monday
+2040-04-04,Wednesday,Ching Ming Festival
+2040-05-01,Tuesday,Labour Day
+2040-05-18,Friday,The Birthday of the Buddha
+2040-06-14,Thursday,Tuen Ng Festival
+2040-07-02,Monday,The day following Hong Kong Special Administrative Region Establishment Day
+2040-09-21,Friday,The day following the Chinese Mid-Autumn Festival
+2040-10-01,Monday,National Day
+2040-10-15,Monday,The day following Chung Yeung Festival
+2040-12-25,Tuesday,Christmas Day
+2040-12-26,Wednesday,The first weekday after Christmas Day
+2041-01-01,Tuesday,The first day of January
+2041-02-01,Friday,Lunar New Year's Day
+2041-02-04,Monday,The fourth day of Lunar New Year
+2041-04-04,Thursday,Ching Ming Festival
+2041-04-19,Friday,Good Friday
+2041-04-22,Monday,Easter Monday
+2041-05-01,Wednesday,Labour Day
+2041-05-07,Tuesday,The Birthday of the Buddha
+2041-06-03,Monday,Tuen Ng Festival
+2041-07-01,Monday,Hong Kong Special Administrative Region Establishment Day
+2041-09-11,Wednesday,The day following the Chinese Mid-Autumn Festival
+2041-10-01,Tuesday,National Day
+2041-10-03,Thursday,Chung Yeung Festival
+2041-12-25,Wednesday,Christmas Day
+2041-12-26,Thursday,The first weekday after Christmas Day
+2042-01-01,Wednesday,The first day of January
+2042-01-22,Wednesday,Lunar New Year's Day
+2042-01-23,Thursday,The second day of Lunar New Year
+2042-01-24,Friday,The third day of Lunar New Year
+2042-04-04,Friday,Ching Ming Festival; Good Friday
+2042-04-07,Monday,Easter Monday
+2042-04-08,Tuesday,Additional general holiday (Ching Ming Festival; Good Friday)
+2042-05-01,Thursday,Labour Day
+2042-05-26,Monday,The Birthday of the Buddha
+2042-06-23,Monday,The day following Tuen Ng Festival
+2042-07-01,Tuesday,Hong Kong Special Administrative Region Establishment Day
+2042-09-29,Monday,The day following the Chinese Mid-Autumn Festival
+2042-10-01,Wednesday,National Day
+2042-10-22,Wednesday,Chung Yeung Festival
+2042-12-25,Thursday,Christmas Day
+2042-12-26,Friday,The first weekday after Christmas Day
+2043-01-01,Thursday,The first day of January
+2043-02-10,Tuesday,Lunar New Year's Day
+2043-02-11,Wednesday,The second day of Lunar New Year
+2043-02-12,Thursday,The third day of Lunar New Year
+2043-03-27,Friday,Good Friday
+2043-03-30,Monday,Easter Monday
+2043-04-06,Monday,The day following Ching Ming Festival
+2043-05-01,Friday,Labour Day
+2043-06-11,Thursday,Tuen Ng Festival
+2043-07-01,Wednesday,Hong Kong Special Administrative Region Establishment Day
+2043-09-18,Friday,The day following the Chinese Mid-Autumn Festival
+2043-10-01,Thursday,National Day
+2043-10-12,Monday,The day following Chung Yeung Festival
+2043-12-25,Friday,Christmas Day
+2044-01-01,Friday,The first day of January
+2044-02-01,Monday,The third day of Lunar New Year
+2044-02-02,Tuesday,The fourth day of Lunar New Year
+2044-04-04,Monday,Ching Ming Festival
+2044-04-15,Friday,Good Friday
+2044-04-18,Monday,Easter Monday
+2044-05-02,Monday,The day following Labour Day
+2044-05-05,Thursday,The Birthday of the Buddha
+2044-05-31,Tuesday,Tuen Ng Festival
+2044-07-01,Friday,Hong Kong Special Administrative Region Establishment Day
+2044-10-06,Thursday,The day following the Chinese Mid-Autumn Festival
+2044-12-26,Monday,The first weekday after Christmas Day
+2044-12-27,Tuesday,The second weekday after Christmas Day
+2045-01-02,Monday,The day following the first day of January
+2045-02-17,Friday,Lunar New Year's Day
+2045-02-20,Monday,The fourth day of Lunar New Year
+2045-04-04,Tuesday,Ching Ming Festival
+2045-04-07,Friday,Good Friday
+2045-04-10,Monday,Easter Monday
+2045-05-01,Monday,Labour Day
+2045-05-24,Wednesday,The Birthday of the Buddha
+2045-06-19,Monday,Tuen Ng Festival
+2045-09-26,Tuesday,The day following the Chinese Mid-Autumn Festival
+2045-10-02,Monday,The day following National Day
+2045-10-18,Wednesday,Chung Yeung Festival
+2045-12-25,Monday,Christmas Day
+2045-12-26,Tuesday,The first weekday after Christmas Day
+2046-01-01,Monday,The first day of January
+2046-02-06,Tuesday,Lunar New Year's Day
+2046-02-07,Wednesday,The second day of Lunar New Year
+2046-02-08,Thursday,The third day of Lunar New Year
+2046-03-23,Friday,Good Friday
+2046-03-26,Monday,Easter Monday
+2046-04-04,Wednesday,Ching Ming Festival
+2046-05-01,Tuesday,Labour Day
+2046-05-14,Monday,The day following the Birthday of the Buddha
+2046-06-08,Friday,Tuen Ng Festival
+2046-07-02,Monday,The day following Hong Kong Special Administrative Region Establishment Day
+2046-09-17,Monday,The second day following the Chinese Mid-Autumn Festival
+2046-10-01,Monday,National Day
+2046-10-08,Monday,Chung Yeung Festival
+2046-12-25,Tuesday,Christmas Day
+2046-12-26,Wednesday,The first weekday after Christmas Day
+2047-01-01,Tuesday,The first day of January
+2047-01-28,Monday,The third day of Lunar New Year
+2047-01-29,Tuesday,The fourth day of Lunar New Year
+2047-04-05,Friday,Ching Ming Festival
+2047-04-12,Friday,Good Friday
+2047-04-15,Monday,Easter Monday
+2047-05-01,Wednesday,Labour Day
+2047-05-02,Thursday,The Birthday of the Buddha
+2047-05-29,Wednesday,Tuen Ng Festival
+2047-07-01,Monday,Hong Kong Special Administrative Region Establishment Day
+2047-10-01,Tuesday,National Day
+2047-10-28,Monday,The day following Chung Yeung Festival
+2047-12-25,Wednesday,Christmas Day
+2047-12-26,Thursday,The first weekday after Christmas Day
+2048-01-01,Wednesday,The first day of January
+2048-02-14,Friday,Lunar New Year's Day
+2048-02-17,Monday,The fourth day of Lunar New Year
+2048-04-03,Friday,Good Friday
+2048-04-06,Monday,Easter Monday
+2048-04-07,Tuesday,Additional general holiday (Ching Ming Festival; The day following Good Friday)
+2048-05-01,Friday,Labour Day
+2048-05-20,Wednesday,The Birthday of the Buddha
+2048-06-15,Monday,Tuen Ng Festival
+2048-07-01,Wednesday,Hong Kong Special Administrative Region Establishment Day
+2048-09-23,Wednesday,The day following the Chinese Mid-Autumn Festival
+2048-10-01,Thursday,National Day
+2048-10-16,Friday,Chung Yeung Festival
+2048-12-25,Friday,Christmas Day
+2049-01-01,Friday,The first day of January
+2049-02-02,Tuesday,Lunar New Year's Day
+2049-02-03,Wednesday,The second day of Lunar New Year
+2049-02-04,Thursday,The third day of Lunar New Year
+2049-04-05,Monday,The day following Ching Ming Festival
+2049-04-16,Friday,Good Friday
+2049-04-19,Monday,Easter Monday
+2049-05-10,Monday,The day following the Birthday of the Buddha
+2049-06-04,Friday,Tuen Ng Festival
+2049-07-01,Thursday,Hong Kong Special Administrative Region Establishment Day
+2049-09-13,Monday,The second day following the Chinese Mid-Autumn Festival
+2049-10-01,Friday,National Day
+2049-10-05,Tuesday,Chung Yeung Festival
+2049-12-27,Monday,The first weekday after Christmas Day
+2050-01-24,Monday,The second day of Lunar New Year
+2050-01-25,Tuesday,The third day of Lunar New Year
+2050-01-26,Wednesday,The fourth day of Lunar New Year
+2050-04-04,Monday,Ching Ming Festival
+2050-04-08,Friday,Good Friday
+2050-04-11,Monday,Easter Monday
+2050-05-02,Monday,The day following Labour Day
+2050-06-23,Thursday,Tuen Ng Festival
+2050-07-01,Friday,Hong Kong Special Administrative Region Establishment Day
+2050-10-03,Monday,The day following National Day
+2050-10-24,Monday,Chung Yeung Festival
+2050-12-26,Monday,The first weekday after Christmas Day
+2050-12-27,Tuesday,The second weekday after Christmas Day
+2051-01-02,Monday,The day following the first day of January
+2051-02-13,Monday,The third day of Lunar New Year
+2051-02-14,Tuesday,The fourth day of Lunar New Year
+2051-03-31,Friday,Good Friday
+2051-04-03,Monday,Easter Monday
+2051-04-05,Wednesday,Ching Ming Festival
+2051-05-01,Monday,Labour Day
+2051-05-17,Wednesday,The Birthday of the Buddha
+2051-06-13,Tuesday,Tuen Ng Festival
+2051-09-20,Wednesday,The day following the Chinese Mid-Autumn Festival
+2051-10-02,Monday,The day following National Day
+2051-10-13,Friday,Chung Yeung Festival
+2051-12-25,Monday,Christmas Day
+2051-12-26,Tuesday,The first weekday after Christmas Day
+2052-01-01,Monday,The first day of January
+2052-02-01,Thursday,Lunar New Year's Day
+2052-02-02,Friday,The second day of Lunar New Year
+2052-04-04,Thursday,Ching Ming Festival
+2052-04-19,Friday,Good Friday
+2052-04-22,Monday,Easter Monday
+2052-05-01,Wednesday,Labour Day
+2052-05-06,Monday,The Birthday of the Buddha
+2052-07-01,Monday,Hong Kong Special Administrative Region Establishment Day
+2052-09-09,Monday,The second day following the Chinese Mid-Autumn Festival
+2052-10-01,Tuesday,National Day
+2052-10-30,Wednesday,Chung Yeung Festival
+2052-12-25,Wednesday,Christmas Day
+2052-12-26,Thursday,The first weekday after Christmas Day
+2053-01-01,Wednesday,The first day of January
+2053-02-19,Wednesday,Lunar New Year's Day
+2053-02-20,Thursday,The second day of Lunar New Year
+2053-02-21,Friday,The third day of Lunar New Year
+2053-04-04,Friday,Ching Ming Festival; Good Friday
+2053-04-07,Monday,Easter Monday
+2053-04-08,Tuesday,Additional general holiday (Ching Ming Festival; Good Friday)
+2053-05-01,Thursday,Labour Day
+2053-05-26,Monday,The day following the Birthday of the Buddha
+2053-06-20,Friday,Tuen Ng Festival
+2053-07-01,Tuesday,Hong Kong Special Administrative Region Establishment Day
+2053-10-01,Wednesday,National Day
+2053-10-20,Monday,Chung Yeung Festival
+2053-12-25,Thursday,Christmas Day
+2053-12-26,Friday,The first weekday after Christmas Day
+2054-01-01,Thursday,The first day of January
+2054-02-09,Monday,The second day of Lunar New Year
+2054-02-10,Tuesday,The third day of Lunar New Year
+2054-02-11,Wednesday,The fourth day of Lunar New Year
+2054-03-27,Friday,Good Friday
+2054-03-30,Monday,Easter Monday
+2054-05-01,Friday,Labour Day
+2054-05-15,Friday,The Birthday of the Buddha
+2054-06-10,Wednesday,Tuen Ng Festival
+2054-07-01,Wednesday,Hong Kong Special Administrative Region Establishment Day
+2054-09-17,Thursday,The day following the Chinese Mid-Autumn Festival
+2054-10-01,Thursday,National Day
+2054-10-09,Friday,Chung Yeung Festival
+2054-12-25,Friday,Christmas Day
+2055-01-01,Friday,The first day of January
+2055-01-28,Thursday,Lunar New Year's Day
+2055-01-29,Friday,The second day of Lunar New Year
+2055-04-05,Monday,Ching Ming Festival
+2055-04-16,Friday,Good Friday
+2055-04-19,Monday,Easter Monday
+2055-05-04,Tuesday,The Birthday of the Buddha
+2055-05-31,Monday,The day following Tuen Ng Festival
+2055-07-01,Thursday,Hong Kong Special Administrative Region Establishment Day
+2055-10-01,Friday,National Day
+2055-10-06,Wednesday,The day following the Chinese Mid-Autumn Festival
+2055-10-28,Thursday,Chung Yeung Festival
+2055-12-27,Monday,The first weekday after Christmas Day
+2056-02-15,Tuesday,Lunar New Year's Day
+2056-02-16,Wednesday,The second day of Lunar New Year
+2056-02-17,Thursday,The third day of Lunar New Year
+2056-03-31,Friday,Good Friday
+2056-04-03,Monday,Easter Monday
+2056-04-04,Tuesday,Ching Ming Festival
+2056-05-01,Monday,Labour Day
+2056-05-22,Monday,The Birthday of the Buddha
+2056-09-25,Monday,The day following the Chinese Mid-Autumn Festival
+2056-10-02,Monday,The day following National Day
+2056-10-17,Tuesday,Chung Yeung Festival
+2056-12-25,Monday,Christmas Day
+2056-12-26,Tuesday,The first weekday after Christmas Day
+2057-01-01,Monday,The first day of January
+2057-02-05,Monday,The second day of Lunar New Year
+2057-02-06,Tuesday,The third day of Lunar New Year
+2057-02-07,Wednesday,The fourth day of Lunar New Year
+2057-04-04,Wednesday,Ching Ming Festival
+2057-04-20,Friday,Good Friday
+2057-04-23,Monday,Easter Monday
+2057-05-01,Tuesday,Labour Day
+2057-05-11,Friday,The Birthday of the Buddha
+2057-06-06,Wednesday,Tuen Ng Festival
+2057-07-02,Monday,The day following Hong Kong Special Administrative Region Establishment Day
+2057-09-14,Friday,The day following the Chinese Mid-Autumn Festival
+2057-10-01,Monday,National Day
+2057-12-25,Tuesday,Christmas Day
+2057-12-26,Wednesday,The first weekday after Christmas Day
+2058-01-01,Tuesday,The first day of January
+2058-01-24,Thursday,Lunar New Year's Day
+2058-01-25,Friday,The second day of Lunar New Year
+2058-04-04,Thursday,Ching Ming Festival
+2058-04-12,Friday,Good Friday
+2058-04-15,Monday,Easter Monday
+2058-04-30,Tuesday,The Birthday of the Buddha
+2058-05-01,Wednesday,Labour Day
+2058-06-25,Tuesday,Tuen Ng Festival
+2058-07-01,Monday,Hong Kong Special Administrative Region Establishment Day
+2058-10-01,Tuesday,National Day
+2058-10-03,Thursday,The day following the Chinese Mid-Autumn Festival
+2058-10-25,Friday,Chung Yeung Festival
+2058-12-25,Wednesday,Christmas Day
+2058-12-26,Thursday,The first weekday after Christmas Day
+2059-01-01,Wednesday,The first day of January
+2059-02-12,Wednesday,Lunar New Year's Day
+2059-02-13,Thursday,The second day of Lunar New Year
+2059-02-14,Friday,The third day of Lunar New Year
+2059-03-28,Friday,Good Friday
+2059-03-31,Monday,Easter Monday
+2059-05-01,Thursday,Labour Day
+2059-05-19,Monday,The Birthday of the Buddha
+2059-07-01,Tuesday,Hong Kong Special Administrative Region Establishment Day
+2059-09-22,Monday,The day following the Chinese Mid-Autumn Festival
+2059-10-01,Wednesday,National Day
+2059-10-14,Tuesday,Chung Yeung Festival
+2059-12-25,Thursday,Christmas Day
+2059-12-26,Friday,The first weekday after Christmas Day
+2060-01-01,Thursday,The first day of January
+2060-02-02,Monday,Lunar New Year's Day
+2060-02-03,Tuesday,The second day of Lunar New Year
+2060-02-04,Wednesday,The third day of Lunar New Year
+2060-04-05,Monday,The day following Ching Ming Festival
+2060-04-16,Friday,Good Friday
+2060-04-19,Monday,Easter Monday
+2060-05-07,Friday,The Birthday of the Buddha
+2060-06-03,Thursday,Tuen Ng Festival
+2060-07-01,Thursday,Hong Kong Special Administrative Region Establishment Day
+2060-09-10,Friday,The day following the Chinese Mid-Autumn Festival
+2060-10-01,Friday,National Day
+2060-12-27,Monday,The first weekday after Christmas Day
+2061-01-21,Friday,Lunar New Year's Day
+2061-01-24,Monday,The fourth day of Lunar New Year
+2061-04-04,Monday,Ching Ming Festival
+2061-04-08,Friday,Good Friday
+2061-04-11,Monday,Easter Monday
+2061-05-02,Monday,The day following Labour Day
+2061-05-26,Thursday,The Birthday of the Buddha
+2061-06-22,Wednesday,Tuen Ng Festival
+2061-07-01,Friday,Hong Kong Special Administrative Region Establishment Day
+2061-09-29,Thursday,The day following the Chinese Mid-Autumn Festival
+2061-10-21,Friday,Chung Yeung Festival
+2061-12-26,Monday,The first weekday after Christmas Day
+2061-12-27,Tuesday,The second weekday after Christmas Day
+2062-01-02,Monday,The day following the first day of January
+2062-02-09,Thursday,Lunar New Year's Day
+2062-02-10,Friday,The second day of Lunar New Year
+2062-03-24,Friday,Good Friday
+2062-03-27,Monday,Easter Monday
+2062-04-04,Tuesday,Ching Ming Festival
+2062-05-01,Monday,Labour Day
+2062-05-16,Tuesday,The Birthday of the Buddha
+2062-06-12,Monday,The day following Tuen Ng Festival
+2062-09-18,Monday,The day following the Chinese Mid-Autumn Festival
+2062-10-02,Monday,The day following National Day
+2062-10-11,Wednesday,Chung Yeung Festival
+2062-12-25,Monday,Christmas Day
+2062-12-26,Tuesday,The first weekday after Christmas Day
+2063-01-01,Monday,The first day of January
+2063-01-29,Monday,Lunar New Year's Day
+2063-01-30,Tuesday,The second day of Lunar New Year
+2063-01-31,Wednesday,The third day of Lunar New Year
+2063-04-05,Thursday,Ching Ming Festival
+2063-04-13,Friday,Good Friday
+2063-04-16,Monday,Easter Monday
+2063-05-01,Tuesday,Labour Day
+2063-06-01,Friday,Tuen Ng Festival
+2063-07-02,Monday,The day following Hong Kong Special Administrative Region Establishment Day
+2063-10-01,Monday,National Day
+2063-10-08,Monday,The second day following the Chinese Mid-Autumn Festival
+2063-10-30,Tuesday,Chung Yeung Festival
+2063-12-25,Tuesday,Christmas Day
+2063-12-26,Wednesday,The first weekday after Christmas Day
+2064-01-01,Tuesday,The first day of January
+2064-02-18,Monday,The second day of Lunar New Year
+2064-02-19,Tuesday,The third day of Lunar New Year
+2064-02-20,Wednesday,The fourth day of Lunar New Year
+2064-04-04,Friday,Ching Ming Festival; Good Friday
+2064-04-07,Monday,Easter Monday
+2064-04-08,Tuesday,Additional general holiday (Ching Ming Festival; Good Friday)
+2064-05-01,Thursday,Labour Day
+2064-05-23,Friday,The Birthday of the Buddha
+2064-06-19,Thursday,Tuen Ng Festival
+2064-07-01,Tuesday,Hong Kong Special Administrative Region Establishment Day
+2064-09-26,Friday,The day following the Chinese Mid-Autumn Festival
+2064-10-01,Wednesday,National Day
+2064-12-25,Thursday,Christmas Day
+2064-12-26,Friday,The first weekday after Christmas Day
+2065-01-01,Thursday,The first day of January
+2065-02-05,Thursday,Lunar New Year's Day
+2065-02-06,Friday,The second day of Lunar New Year
+2065-03-27,Friday,Good Friday
+2065-03-30,Monday,Easter Monday
+2065-05-01,Friday,Labour Day
+2065-05-12,Tuesday,The Birthday of the Buddha
+2065-06-08,Monday,Tuen Ng Festival
+2065-07-01,Wednesday,Hong Kong Special Administrative Region Establishment Day
+2065-09-16,Wednesday,The day following the Chinese Mid-Autumn Festival
+2065-10-01,Thursday,National Day
+2065-10-08,Thursday,Chung Yeung Festival
+2065-12-25,Friday,Christmas Day
+2066-01-01,Friday,The first day of January
+2066-01-26,Tuesday,Lunar New Year's Day
+2066-01-27,Wednesday,The second day of Lunar New Year
+2066-01-28,Thursday,The third day of Lunar New Year
+2066-04-05,Monday,The day following Ching Ming Festival
+2066-04-09,Friday,Good Friday
+2066-04-12,Monday,Easter Monday
+2066-05-03,Monday,Additional general holiday (Labour Day; The Birthday of the Buddha)
+2066-05-28,Friday,Tuen Ng Festival
+2066-07-01,Thursday,Hong Kong Special Administrative Region Establishment Day
+2066-10-01,Friday,National Day
+2066-10-04,Monday,The day following the Chinese Mid-Autumn Festival
+2066-10-27,Wednesday,Chung Yeung Festival
+2066-12-27,Monday,The first weekday after Christmas Day
+2067-02-14,Monday,Lunar New Year's Day
+2067-02-15,Tuesday,The second day of Lunar New Year
+2067-02-16,Wednesday,The third day of Lunar New Year
+2067-04-01,Friday,Good Friday
+2067-04-04,Monday,Easter Monday
+2067-04-05,Tuesday,Ching Ming Festival
+2067-05-02,Monday,The day following Labour Day
+2067-05-20,Friday,The Birthday of the Buddha
+2067-06-16,Thursday,Tuen Ng Festival
+2067-07-01,Friday,Hong Kong Special Administrative Region Establishment Day
+2067-10-17,Monday,The day following Chung Yeung Festival
+2067-12-26,Monday,The first weekday after Christmas Day
+2067-12-27,Tuesday,The second weekday after Christmas Day
+2068-01-02,Monday,The day following the first day of January
+2068-02-03,Friday,Lunar New Year's Day
+2068-02-06,Monday,The fourth day of Lunar New Year
+2068-04-04,Wednesday,Ching Ming Festival
+2068-04-20,Friday,Good Friday
+2068-04-23,Monday,Easter Monday
+2068-05-01,Tuesday,Labour Day
+2068-05-09,Wednesday,The Birthday of the Buddha
+2068-06-04,Monday,Tuen Ng Festival
+2068-07-02,Monday,The day following Hong Kong Special Administrative Region Establishment Day
+2068-09-12,Wednesday,The day following the Chinese Mid-Autumn Festival
+2068-10-01,Monday,National Day
+2068-10-04,Thursday,Chung Yeung Festival
+2068-12-25,Tuesday,Christmas Day
+2068-12-26,Wednesday,The first weekday after Christmas Day
+2069-01-01,Tuesday,The first day of January
+2069-01-23,Wednesday,Lunar New Year's Day
+2069-01-24,Thursday,The second day of Lunar New Year
+2069-01-25,Friday,The third day of Lunar New Year
+2069-04-04,Thursday,Ching Ming Festival
+2069-04-12,Friday,Good Friday
+2069-04-15,Monday,Easter Monday
+2069-04-29,Monday,The day following the Birthday of the Buddha
+2069-05-01,Wednesday,Labour Day
+2069-06-24,Monday,The day following Tuen Ng Festival
+2069-07-01,Monday,Hong Kong Special Administrative Region Establishment Day
+2069-09-30,Monday,The day following the Chinese Mid-Autumn Festival
+2069-10-01,Tuesday,National Day
+2069-10-23,Wednesday,Chung Yeung Festival
+2069-12-25,Wednesday,Christmas Day
+2069-12-26,Thursday,The first weekday after Christmas Day
+2070-01-01,Wednesday,The first day of January
+2070-02-11,Tuesday,Lunar New Year's Day
+2070-02-12,Wednesday,The second day of Lunar New Year
+2070-02-13,Thursday,The third day of Lunar New Year
+2070-03-28,Friday,Good Friday
+2070-03-31,Monday,Easter Monday
+2070-04-04,Friday,Ching Ming Festival
+2070-05-01,Thursday,Labour Day
+2070-06-13,Friday,Tuen Ng Festival
+2070-07-01,Tuesday,Hong Kong Special Administrative Region Establishment Day
+2070-10-01,Wednesday,National Day
+2070-10-13,Monday,The day following Chung Yeung Festival
+2070-12-25,Thursday,Christmas Day
+2070-12-26,Friday,The first weekday after Christmas Day
+2071-01-01,Thursday,The first day of January
+2071-02-02,Monday,The third day of Lunar New Year
+2071-02-03,Tuesday,The fourth day of Lunar New Year
+2071-04-06,Monday,The day following Ching Ming Festival
+2071-04-17,Friday,Good Friday
+2071-04-20,Monday,Easter Monday
+2071-05-01,Friday,Labour Day
+2071-05-07,Thursday,The Birthday of the Buddha
+2071-06-02,Tuesday,Tuen Ng Festival
+2071-07-01,Wednesday,Hong Kong Special Administrative Region Establishment Day
+2071-09-09,Wednesday,The day following the Chinese Mid-Autumn Festival
+2071-10-01,Thursday,National Day
+2071-12-25,Friday,Christmas Day
+2072-01-01,Friday,The first day of January
+2072-02-19,Friday,Lunar New Year's Day
+2072-02-22,Monday,The fourth day of Lunar New Year
+2072-04-04,Monday,Ching Ming Festival
+2072-04-08,Friday,Good Friday
+2072-04-11,Monday,Easter Monday
+2072-05-02,Monday,The day following Labour Day
+2072-05-25,Wednesday,The Birthday of the Buddha
+2072-06-20,Monday,Tuen Ng Festival
+2072-07-01,Friday,Hong Kong Special Administrative Region Establishment Day
+2072-09-27,Tuesday,The day following the Chinese Mid-Autumn Festival
+2072-10-20,Thursday,Chung Yeung Festival
+2072-12-26,Monday,The first weekday after Christmas Day
+2072-12-27,Tuesday,The second weekday after Christmas Day
+2073-01-02,Monday,The day following the first day of January
+2073-02-07,Tuesday,Lunar New Year's Day
+2073-02-08,Wednesday,The second day of Lunar New Year
+2073-02-09,Thursday,The third day of Lunar New Year
+2073-03-24,Friday,Good Friday
+2073-03-27,Monday,Easter Monday
+2073-04-04,Tuesday,Ching Ming Festival
+2073-05-01,Monday,Labour Day
+2073-05-15,Monday,The day following the Birthday of the Buddha
+2073-09-18,Monday,The second day following the Chinese Mid-Autumn Festival
+2073-10-02,Monday,The day following National Day
+2073-10-09,Monday,Chung Yeung Festival
+2073-12-25,Monday,Christmas Day
+2073-12-26,Tuesday,The first weekday after Christmas Day
+2074-01-01,Monday,The first day of January
+2074-01-29,Monday,The third day of Lunar New Year
+2074-01-30,Tuesday,The fourth day of Lunar New Year
+2074-04-04,Wednesday,Ching Ming Festival
+2074-04-13,Friday,Good Friday
+2074-04-16,Monday,Easter Monday
+2074-05-01,Tuesday,Labour Day
+2074-05-03,Thursday,The Birthday of the Buddha
+2074-05-30,Wednesday,Tuen Ng Festival
+2074-07-02,Monday,The day following Hong Kong Special Administrative Region Establishment Day
+2074-10-01,Monday,National Day
+2074-10-29,Monday,The day following Chung Yeung Festival
+2074-12-25,Tuesday,Christmas Day
+2074-12-26,Wednesday,The first weekday after Christmas Day
+2075-01-01,Tuesday,The first day of January
+2075-02-15,Friday,Lunar New Year's Day
+2075-02-18,Monday,The fourth day of Lunar New Year
+2075-04-04,Thursday,Ching Ming Festival
+2075-04-05,Friday,Good Friday
+2075-04-08,Monday,Easter Monday
+2075-05-01,Wednesday,Labour Day
+2075-05-22,Wednesday,The Birthday of the Buddha
+2075-06-17,Monday,Tuen Ng Festival
+2075-07-01,Monday,Hong Kong Special Administrative Region Establishment Day
+2075-09-25,Wednesday,The day following the Chinese Mid-Autumn Festival
+2075-10-01,Tuesday,National Day
+2075-10-18,Friday,Chung Yeung Festival
+2075-12-25,Wednesday,Christmas Day
+2075-12-26,Thursday,The first weekday after Christmas Day
+2076-01-01,Wednesday,The first day of January
+2076-02-05,Wednesday,Lunar New Year's Day
+2076-02-06,Thursday,The second day of Lunar New Year
+2076-02-07,Friday,The third day of Lunar New Year
+2076-04-17,Friday,Good Friday
+2076-04-20,Monday,Easter Monday
+2076-05-01,Friday,Labour Day
+2076-05-11,Monday,The day following the Birthday of the Buddha
+2076-07-01,Wednesday,Hong Kong Special Administrative Region Establishment Day
+2076-09-14,Monday,The second day following the Chinese Mid-Autumn Festival
+2076-10-01,Thursday,National Day
+2076-10-06,Tuesday,Chung Yeung Festival
+2076-12-25,Friday,Christmas Day
+2077-01-01,Friday,The first day of January
+2077-01-25,Monday,The second day of Lunar New Year
+2077-01-26,Tuesday,The third day of Lunar New Year
+2077-01-27,Wednesday,The fourth day of Lunar New Year
+2077-04-05,Monday,The day following Ching Ming Festival
+2077-04-09,Friday,Good Friday
+2077-04-12,Monday,Easter Monday
+2077-04-30,Friday,The Birthday of the Buddha
+2077-06-24,Thursday,Tuen Ng Festival
+2077-07-01,Thursday,Hong Kong Special Administrative Region Establishment Day
+2077-10-01,Friday,National Day
+2077-10-25,Monday,Chung Yeung Festival
+2077-12-27,Monday,The first weekday after Christmas Day
+2078-02-14,Monday,The third day of Lunar New Year
+2078-02-15,Tuesday,The fourth day of Lunar New Year
+2078-04-01,Friday,Good Friday
+2078-04-04,Monday,Easter Monday
+2078-04-05,Tuesday,The day following Ching Ming Festival
+2078-05-02,Monday,The day following Labour Day
+2078-05-19,Thursday,The Birthday of the Buddha
+2078-06-14,Tuesday,Tuen Ng Festival
+2078-07-01,Friday,Hong Kong Special Administrative Region Establishment Day
+2078-09-21,Wednesday,The day following the Chinese Mid-Autumn Festival
+2078-10-14,Friday,Chung Yeung Festival
+2078-12-26,Monday,The first weekday after Christmas Day
+2078-12-27,Tuesday,The second weekday after Christmas Day
+2079-01-02,Monday,The day following the first day of January
+2079-02-02,Thursday,Lunar New Year's Day
+2079-02-03,Friday,The second day of Lunar New Year
+2079-04-04,Tuesday,Ching Ming Festival
+2079-04-21,Friday,Good Friday
+2079-04-24,Monday,Easter Monday
+2079-05-01,Monday,Labour Day
+2079-05-08,Monday,The Birthday of the Buddha
+2079-06-05,Monday,The day following Tuen Ng Festival
+2079-09-11,Monday,The day following the Chinese Mid-Autumn Festival
+2079-10-02,Monday,The day following National Day
+2079-10-03,Tuesday,Chung Yeung Festival
+2079-12-25,Monday,Christmas Day
+2079-12-26,Tuesday,The first weekday after Christmas Day
+2080-01-01,Monday,The first day of January
+2080-01-22,Monday,Lunar New Year's Day
+2080-01-23,Tuesday,The second day of Lunar New Year
+2080-01-24,Wednesday,The third day of Lunar New Year
+2080-04-04,Thursday,Ching Ming Festival
+2080-04-05,Friday,Good Friday
+2080-04-08,Monday,Easter Monday
+2080-05-01,Wednesday,Labour Day
+2080-05-27,Monday,The day following the Birthday of the Buddha
+2080-07-01,Monday,Hong Kong Special Administrative Region Establishment Day
+2080-09-30,Monday,The second day following the Chinese Mid-Autumn Festival
+2080-10-01,Tuesday,National Day
+2080-10-21,Monday,Chung Yeung Festival
+2080-12-25,Wednesday,Christmas Day
+2080-12-26,Thursday,The first weekday after Christmas Day

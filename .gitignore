@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+*.egg-info/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
