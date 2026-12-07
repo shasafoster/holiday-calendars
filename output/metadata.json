@@ -1,6 +1,6 @@
 {
   "holidays_package_version": "0.109",
-  "first_year": 2026,
+  "first_year": 2020,
   "last_year": 2080,
   "calendar_count": 17,
   "calendars": [
@@ -14,7 +14,7 @@
       "verification_source": "https://www.nsw.gov.au/about-nsw/public-holidays | https://www.rba.gov.au/schedules-events/bank-holidays/",
       "verified_through": 2027,
       "projected_through": 2080,
-      "holiday_count": 536,
+      "holiday_count": 595,
       "caveats": [
         "Includes NSW August Bank Holiday (first Monday in August) and NSW Labour Day.",
         "Weekend-Anzac-Day substitute Monday is legislated for 2026 and 2027 only (NSW review after 2027)."
@@ -30,7 +30,7 @@
       "verification_source": "https://www.vic.gov.au/ical-calendar-downloads | https://www.rba.gov.au/schedules-events/bank-holidays/",
       "verified_through": 2028,
       "projected_through": 2080,
-      "holiday_count": 536,
+      "holiday_count": 601,
       "caveats": [
         "Friday before the AFL Grand Final is included through 2027 only (announced dates); 2028+ dates are added once fixed by the AFL."
       ]
@@ -45,7 +45,7 @@
       "verification_source": "https://www.qld.gov.au/recreation/travel/holidays/public | https://www.rba.gov.au/schedules-events/bank-holidays/",
       "verified_through": 2027,
       "projected_through": 2080,
-      "holiday_count": 541,
+      "holiday_count": 601,
       "caveats": [
         "Includes Brisbane-only Royal Queensland Show (Ekka People's Day); excludes Christmas Eve part-day (from 6pm).",
         "Post-2027 Ekka dates follow the RNA Show Wednesday formula (first Friday >= Aug 5, +5 days) and are verified annually."
@@ -61,7 +61,7 @@
       "verification_source": "https://www.safework.sa.gov.au/resources/public-holidays | https://www.rba.gov.au/schedules-events/bank-holidays/",
       "verified_through": 2027,
       "projected_through": 2080,
-      "holiday_count": 534,
+      "holiday_count": 594,
       "caveats": [
         "Under SA's Public Holidays Act 2023 (from 1 Jan 2024), weekend Anzac Day (including Sun 25 Apr 2027) has no Monday substitute.",
         "Excludes Christmas Eve and New Year's Eve part-day holidays (from 7pm)."
@@ -77,7 +77,7 @@
       "verification_source": "https://www.gov.uk/bank-holidays.json",
       "verified_through": 2028,
       "projected_through": 2080,
-      "holiday_count": 440,
+      "holiday_count": 491,
       "caveats": [
         "One-off Royal Proclamations appear only once proclaimed."
       ]
@@ -92,7 +92,7 @@
       "verification_source": "https://calendrier.api.gouv.fr/jours-feries/metropole.json",
       "verified_through": 2027,
       "projected_through": 2080,
-      "holiday_count": 570,
+      "holiday_count": 632,
       "caveats": [
         "Includes TARGET-only closing days (Good Friday, 26 December) per CFONB/FBF Paris calendrier de place."
       ]
@@ -107,7 +107,7 @@
       "verification_source": "https://date.nager.at/api/v3/PublicHolidays/{year}/IE + BPFI annual notices",
       "verified_through": 2026,
       "projected_through": 2080,
-      "holiday_count": 660,
+      "holiday_count": 730,
       "caveats": [
         "Includes BPFI commercial bank overlays (Good Friday, weekend Jan 1/Mar 17 Monday roll, 3-weekday Christmas)."
       ]
@@ -122,7 +122,7 @@
       "verification_source": "https://data.public.lu/api/1/datasets/?q=jours-feries",
       "verified_through": 2027,
       "projected_through": 2080,
-      "holiday_count": 533,
+      "holiday_count": 589,
       "caveats": [
         "Includes Good Friday (banking collective agreement); 24 Dec (afternoon only) and 31 Dec (open per BCL) remain business days."
       ]
@@ -137,7 +137,7 @@
       "verification_source": "https://www.1823.gov.hk/common/ical/en.json",
       "verified_through": 2027,
       "projected_through": 2080,
-      "holiday_count": 776,
+      "holiday_count": 860,
       "caveats": [
         "Ad-hoc severe weather closures (Typhoon Signal 8 / Black Rainstorm) cannot be predicted in advance."
       ]
@@ -152,7 +152,7 @@
       "verification_source": "https://api-production.data.gov.sg/v2/public/api/collections/691/metadata",
       "verified_through": 2027,
       "projected_through": 2080,
-      "holiday_count": 525,
+      "holiday_count": 583,
       "caveats": [
         "Lunar, Islamic (Hari Raya Puasa/Haji), and Hindu (Deepavali/Vesak) dates beyond MOM-gazetted years (2027) are astronomical estimates.",
         "Polling Days and one-off holidays appear only once gazetted."
@@ -168,7 +168,7 @@
       "verification_source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv",
       "verified_through": 2027,
       "projected_through": 2080,
-      "holiday_count": 905,
+      "holiday_count": 1005,
       "caveats": [
         "Includes Dec 31 and Jan 2-3 bank holidays (Banking Act Art. 15; weekend Jan 2-3 do not roll to Jan 4).",
         "Post-2027 Vernal/Autumnal Equinox dates are astronomical projections until NAOJ gazettes each year."
@@ -184,7 +184,7 @@
       "verification_source": "https://www.federalreserve.gov/aboutthefed/k8.htm",
       "verified_through": 2030,
       "projected_through": 2080,
-      "holiday_count": 565,
+      "holiday_count": 625,
       "caveats": [
         "Saturday holidays are NOT moved to Friday (Reserve Banks remain open). Distinct from SIFMA/SOFR market calendar (USGS)."
       ]
@@ -199,7 +199,7 @@
       "verification_source": "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates",
       "verified_through": 2027,
       "projected_through": 2080,
-      "holiday_count": 631,
+      "holiday_count": 702,
       "caveats": [
         "Matariki dates are legislated through 2052 only (none projected after 2052)."
       ]
@@ -214,7 +214,7 @@
       "verification_source": "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates",
       "verified_through": 2027,
       "projected_through": 2080,
-      "holiday_count": 631,
+      "holiday_count": 702,
       "caveats": [
         "Matariki dates are legislated through 2052 only (none projected after 2052)."
       ]
@@ -229,7 +229,7 @@
       "verification_source": "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates",
       "verified_through": 2027,
       "projected_through": 2080,
-      "holiday_count": 576,
+      "holiday_count": 641,
       "caveats": [
         "Excludes Auckland and Wellington provincial anniversary days (ISDA NZD default from 6 Oct 2025).",
         "Matariki dates are legislated through 2052 only (none projected after 2052)."
@@ -245,7 +245,7 @@
       "verification_source": "https://www.ecb.europa.eu/paym/target/t2/html/index.en.html",
       "verified_through": 2027,
       "projected_through": 2080,
-      "holiday_count": 266,
+      "holiday_count": 294,
       "caveats": [
         "Fixed 6-day annual rule (1 Jan, Good Friday, Easter Monday, 1 May, 25 Dec, 26 Dec) plus 2001-12-31."
       ]
@@ -260,7 +260,7 @@
       "verification_source": "https://www.sifma.org/resources/general/holiday-schedule/",
       "verified_through": 2027,
       "projected_through": 2080,
-      "holiday_count": 643,
+      "holiday_count": 709,
       "caveats": [
         "Full-day closures only; excludes 12:00pm/2:00pm early closes (such as Good Friday NFP days). Includes Good Friday (non-NFP years) and Friday-observed Saturday holidays."
       ]

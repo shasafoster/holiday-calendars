@@ -1,12 +1,12 @@
 # Financial Centre Holiday Calendars (FpML)
 
-Audited long-horizon weekday holiday schedules (`2026–2080` pre-generated; `2000–2080` supported in code) for 17 major financial centres, identified by canonical **FpML 4-letter BusinessCenter codes**.
+Audited long-horizon weekday holiday schedules (`2020–2080` pre-generated; `2000–2080` supported in code) for 17 major financial centres, identified by canonical **FpML 4-letter BusinessCenter codes**.
 
 Built on [`vacanza/holidays`](https://github.com/vacanza/holidays) (`holidays==0.109`) with minimal, fail-fast overrides for confirmed upstream gaps so any future library upgrade that resolves an override fails loudly rather than drifting silently.
 
 ## Quick download (CSV)
 
-No Python setup required — grab pre-generated `2026–2080` weekday holiday CSVs directly from [`output/`](output/):
+No Python setup required — grab pre-generated `2020–2080` weekday holiday CSVs directly from [`output/`](output/):
 
 - **All 17 calendars in one file:** [`output/all_calendars.csv`](output/all_calendars.csv) (`calendar_code,calendar_name,date,weekday,holiday_name`)
 - **Individual financial centres:** [`output/atomic/<CODE>.csv`](output/atomic/) (`date,weekday,holiday_name`), e.g. `AUSY.csv`, `AUME.csv`, `GBLO.csv`, `USNY.csv`
@@ -49,7 +49,7 @@ No Python setup required — grab pre-generated `2026–2080` weekday holiday CS
 Requires Python 3.12+ and [`uv`](https://docs.astral.sh/uv/) (or `pip install holidays==0.109`).
 
 ```bash
-# Regenerate default 2026-2080 atomic CSVs + all_calendars.csv + metadata.json
+# Regenerate default 2020-2080 atomic CSVs + all_calendars.csv + metadata.json
 uv run export_holidays.py
 
 # Export a custom year range

@@ -1,4 +1,63 @@
 calendar_code,calendar_name,date,weekday,holiday_name
+AUSY,Sydney,2020-01-01,Wednesday,New Year's Day
+AUSY,Sydney,2020-01-27,Monday,Australia Day
+AUSY,Sydney,2020-04-10,Friday,Good Friday
+AUSY,Sydney,2020-04-13,Monday,Easter Monday
+AUSY,Sydney,2020-06-08,Monday,Queen's Birthday
+AUSY,Sydney,2020-08-03,Monday,Bank Holiday
+AUSY,Sydney,2020-10-05,Monday,Labour Day
+AUSY,Sydney,2020-12-25,Friday,Christmas Day
+AUSY,Sydney,2020-12-28,Monday,Boxing Day (observed)
+AUSY,Sydney,2021-01-01,Friday,New Year's Day
+AUSY,Sydney,2021-01-26,Tuesday,Australia Day
+AUSY,Sydney,2021-04-02,Friday,Good Friday
+AUSY,Sydney,2021-04-05,Monday,Easter Monday
+AUSY,Sydney,2021-06-14,Monday,Queen's Birthday
+AUSY,Sydney,2021-08-02,Monday,Bank Holiday
+AUSY,Sydney,2021-10-04,Monday,Labour Day
+AUSY,Sydney,2021-12-27,Monday,Christmas Day (observed)
+AUSY,Sydney,2021-12-28,Tuesday,Boxing Day (observed)
+AUSY,Sydney,2022-01-03,Monday,New Year's Day (observed)
+AUSY,Sydney,2022-01-26,Wednesday,Australia Day
+AUSY,Sydney,2022-04-15,Friday,Good Friday
+AUSY,Sydney,2022-04-18,Monday,Easter Monday
+AUSY,Sydney,2022-04-25,Monday,ANZAC Day
+AUSY,Sydney,2022-06-13,Monday,Queen's Birthday
+AUSY,Sydney,2022-08-01,Monday,Bank Holiday
+AUSY,Sydney,2022-09-22,Thursday,National Day of Mourning for Queen Elizabeth II
+AUSY,Sydney,2022-10-03,Monday,Labour Day
+AUSY,Sydney,2022-12-26,Monday,Boxing Day
+AUSY,Sydney,2022-12-27,Tuesday,Christmas Day (observed)
+AUSY,Sydney,2023-01-02,Monday,New Year's Day (observed)
+AUSY,Sydney,2023-01-26,Thursday,Australia Day
+AUSY,Sydney,2023-04-07,Friday,Good Friday
+AUSY,Sydney,2023-04-10,Monday,Easter Monday
+AUSY,Sydney,2023-04-25,Tuesday,ANZAC Day
+AUSY,Sydney,2023-06-12,Monday,King's Birthday
+AUSY,Sydney,2023-08-07,Monday,Bank Holiday
+AUSY,Sydney,2023-10-02,Monday,Labour Day
+AUSY,Sydney,2023-12-25,Monday,Christmas Day
+AUSY,Sydney,2023-12-26,Tuesday,Boxing Day
+AUSY,Sydney,2024-01-01,Monday,New Year's Day
+AUSY,Sydney,2024-01-26,Friday,Australia Day
+AUSY,Sydney,2024-03-29,Friday,Good Friday
+AUSY,Sydney,2024-04-01,Monday,Easter Monday
+AUSY,Sydney,2024-04-25,Thursday,ANZAC Day
+AUSY,Sydney,2024-06-10,Monday,King's Birthday
+AUSY,Sydney,2024-08-05,Monday,Bank Holiday
+AUSY,Sydney,2024-10-07,Monday,Labour Day
+AUSY,Sydney,2024-12-25,Wednesday,Christmas Day
+AUSY,Sydney,2024-12-26,Thursday,Boxing Day
+AUSY,Sydney,2025-01-01,Wednesday,New Year's Day
+AUSY,Sydney,2025-01-27,Monday,Australia Day
+AUSY,Sydney,2025-04-18,Friday,Good Friday
+AUSY,Sydney,2025-04-21,Monday,Easter Monday
+AUSY,Sydney,2025-04-25,Friday,ANZAC Day
+AUSY,Sydney,2025-06-09,Monday,King's Birthday
+AUSY,Sydney,2025-08-04,Monday,Bank Holiday
+AUSY,Sydney,2025-10-06,Monday,Labour Day
+AUSY,Sydney,2025-12-25,Thursday,Christmas Day
+AUSY,Sydney,2025-12-26,Friday,Boxing Day
 AUSY,Sydney,2026-01-01,Thursday,New Year's Day
 AUSY,Sydney,2026-01-26,Monday,Australia Day
 AUSY,Sydney,2026-04-03,Friday,Good Friday
@@ -535,6 +594,71 @@ AUSY,Sydney,2080-08-05,Monday,Bank Holiday
 AUSY,Sydney,2080-10-07,Monday,Labour Day
 AUSY,Sydney,2080-12-25,Wednesday,Christmas Day
 AUSY,Sydney,2080-12-26,Thursday,Boxing Day
+AUME,Melbourne,2020-01-01,Wednesday,New Year's Day
+AUME,Melbourne,2020-01-27,Monday,Australia Day
+AUME,Melbourne,2020-03-09,Monday,Labour Day
+AUME,Melbourne,2020-04-10,Friday,Good Friday
+AUME,Melbourne,2020-04-13,Monday,Easter Monday
+AUME,Melbourne,2020-06-08,Monday,Queen's Birthday
+AUME,Melbourne,2020-10-23,Friday,Friday before the AFL Grand Final
+AUME,Melbourne,2020-11-03,Tuesday,Melbourne Cup Day
+AUME,Melbourne,2020-12-25,Friday,Christmas Day
+AUME,Melbourne,2020-12-28,Monday,Boxing Day (observed)
+AUME,Melbourne,2021-01-01,Friday,New Year's Day
+AUME,Melbourne,2021-01-26,Tuesday,Australia Day
+AUME,Melbourne,2021-03-08,Monday,Labour Day
+AUME,Melbourne,2021-04-02,Friday,Good Friday
+AUME,Melbourne,2021-04-05,Monday,Easter Monday
+AUME,Melbourne,2021-06-14,Monday,Queen's Birthday
+AUME,Melbourne,2021-09-24,Friday,Friday before the AFL Grand Final
+AUME,Melbourne,2021-11-02,Tuesday,Melbourne Cup Day
+AUME,Melbourne,2021-12-27,Monday,Christmas Day (observed)
+AUME,Melbourne,2021-12-28,Tuesday,Boxing Day (observed)
+AUME,Melbourne,2022-01-03,Monday,New Year's Day (observed)
+AUME,Melbourne,2022-01-26,Wednesday,Australia Day
+AUME,Melbourne,2022-03-14,Monday,Labour Day
+AUME,Melbourne,2022-04-15,Friday,Good Friday
+AUME,Melbourne,2022-04-18,Monday,Easter Monday
+AUME,Melbourne,2022-04-25,Monday,ANZAC Day
+AUME,Melbourne,2022-06-13,Monday,Queen's Birthday
+AUME,Melbourne,2022-09-22,Thursday,National Day of Mourning for Queen Elizabeth II
+AUME,Melbourne,2022-09-23,Friday,Friday before the AFL Grand Final
+AUME,Melbourne,2022-11-01,Tuesday,Melbourne Cup Day
+AUME,Melbourne,2022-12-26,Monday,Boxing Day
+AUME,Melbourne,2022-12-27,Tuesday,Christmas Day (observed)
+AUME,Melbourne,2023-01-02,Monday,New Year's Day (observed)
+AUME,Melbourne,2023-01-26,Thursday,Australia Day
+AUME,Melbourne,2023-03-13,Monday,Labour Day
+AUME,Melbourne,2023-04-07,Friday,Good Friday
+AUME,Melbourne,2023-04-10,Monday,Easter Monday
+AUME,Melbourne,2023-04-25,Tuesday,ANZAC Day
+AUME,Melbourne,2023-06-12,Monday,King's Birthday
+AUME,Melbourne,2023-09-29,Friday,Friday before the AFL Grand Final
+AUME,Melbourne,2023-11-07,Tuesday,Melbourne Cup Day
+AUME,Melbourne,2023-12-25,Monday,Christmas Day
+AUME,Melbourne,2023-12-26,Tuesday,Boxing Day
+AUME,Melbourne,2024-01-01,Monday,New Year's Day
+AUME,Melbourne,2024-01-26,Friday,Australia Day
+AUME,Melbourne,2024-03-11,Monday,Labour Day
+AUME,Melbourne,2024-03-29,Friday,Good Friday
+AUME,Melbourne,2024-04-01,Monday,Easter Monday
+AUME,Melbourne,2024-04-25,Thursday,ANZAC Day
+AUME,Melbourne,2024-06-10,Monday,King's Birthday
+AUME,Melbourne,2024-09-27,Friday,Friday before the AFL Grand Final
+AUME,Melbourne,2024-11-05,Tuesday,Melbourne Cup Day
+AUME,Melbourne,2024-12-25,Wednesday,Christmas Day
+AUME,Melbourne,2024-12-26,Thursday,Boxing Day
+AUME,Melbourne,2025-01-01,Wednesday,New Year's Day
+AUME,Melbourne,2025-01-27,Monday,Australia Day
+AUME,Melbourne,2025-03-10,Monday,Labour Day
+AUME,Melbourne,2025-04-18,Friday,Good Friday
+AUME,Melbourne,2025-04-21,Monday,Easter Monday
+AUME,Melbourne,2025-04-25,Friday,ANZAC Day
+AUME,Melbourne,2025-06-09,Monday,King's Birthday
+AUME,Melbourne,2025-09-26,Friday,Friday before the AFL Grand Final
+AUME,Melbourne,2025-11-04,Tuesday,Melbourne Cup Day
+AUME,Melbourne,2025-12-25,Thursday,Christmas Day
+AUME,Melbourne,2025-12-26,Friday,Boxing Day
 AUME,Melbourne,2026-01-01,Thursday,New Year's Day
 AUME,Melbourne,2026-01-26,Monday,Australia Day
 AUME,Melbourne,2026-03-09,Monday,Labour Day
@@ -1071,6 +1195,66 @@ AUME,Melbourne,2080-06-10,Monday,King's Birthday
 AUME,Melbourne,2080-11-05,Tuesday,Melbourne Cup Day
 AUME,Melbourne,2080-12-25,Wednesday,Christmas Day
 AUME,Melbourne,2080-12-26,Thursday,Boxing Day
+AUBR,Brisbane,2020-01-01,Wednesday,New Year's Day
+AUBR,Brisbane,2020-01-27,Monday,Australia Day
+AUBR,Brisbane,2020-04-10,Friday,Good Friday
+AUBR,Brisbane,2020-04-13,Monday,Easter Monday
+AUBR,Brisbane,2020-05-04,Monday,Labour Day
+AUBR,Brisbane,2020-08-14,Friday,Royal Queensland Show (Ekka People's Day)
+AUBR,Brisbane,2020-10-05,Monday,Queen's Birthday
+AUBR,Brisbane,2020-12-25,Friday,Christmas Day
+AUBR,Brisbane,2020-12-28,Monday,Boxing Day (observed)
+AUBR,Brisbane,2021-01-01,Friday,New Year's Day
+AUBR,Brisbane,2021-01-26,Tuesday,Australia Day
+AUBR,Brisbane,2021-04-02,Friday,Good Friday
+AUBR,Brisbane,2021-04-05,Monday,Easter Monday
+AUBR,Brisbane,2021-04-26,Monday,ANZAC Day
+AUBR,Brisbane,2021-05-03,Monday,Labour Day
+AUBR,Brisbane,2021-10-04,Monday,Queen's Birthday
+AUBR,Brisbane,2021-10-29,Friday,Royal Queensland Show (Ekka People's Day)
+AUBR,Brisbane,2021-12-27,Monday,Christmas Day (observed)
+AUBR,Brisbane,2021-12-28,Tuesday,Boxing Day (observed)
+AUBR,Brisbane,2022-01-03,Monday,New Year's Day (observed)
+AUBR,Brisbane,2022-01-26,Wednesday,Australia Day
+AUBR,Brisbane,2022-04-15,Friday,Good Friday
+AUBR,Brisbane,2022-04-18,Monday,Easter Monday
+AUBR,Brisbane,2022-04-25,Monday,ANZAC Day
+AUBR,Brisbane,2022-05-02,Monday,Labour Day
+AUBR,Brisbane,2022-08-10,Wednesday,Royal Queensland Show (Ekka People's Day)
+AUBR,Brisbane,2022-09-22,Thursday,National Day of Mourning for Queen Elizabeth II
+AUBR,Brisbane,2022-10-03,Monday,Queen's Birthday
+AUBR,Brisbane,2022-12-26,Monday,Boxing Day
+AUBR,Brisbane,2022-12-27,Tuesday,Christmas Day (observed)
+AUBR,Brisbane,2023-01-02,Monday,New Year's Day (observed)
+AUBR,Brisbane,2023-01-26,Thursday,Australia Day
+AUBR,Brisbane,2023-04-07,Friday,Good Friday
+AUBR,Brisbane,2023-04-10,Monday,Easter Monday
+AUBR,Brisbane,2023-04-25,Tuesday,ANZAC Day
+AUBR,Brisbane,2023-05-01,Monday,Labour Day
+AUBR,Brisbane,2023-08-16,Wednesday,Royal Queensland Show (Ekka People's Day)
+AUBR,Brisbane,2023-10-02,Monday,King's Birthday
+AUBR,Brisbane,2023-12-25,Monday,Christmas Day
+AUBR,Brisbane,2023-12-26,Tuesday,Boxing Day
+AUBR,Brisbane,2024-01-01,Monday,New Year's Day
+AUBR,Brisbane,2024-01-26,Friday,Australia Day
+AUBR,Brisbane,2024-03-29,Friday,Good Friday
+AUBR,Brisbane,2024-04-01,Monday,Easter Monday
+AUBR,Brisbane,2024-04-25,Thursday,ANZAC Day
+AUBR,Brisbane,2024-05-06,Monday,Labour Day
+AUBR,Brisbane,2024-08-14,Wednesday,Royal Queensland Show (Ekka People's Day)
+AUBR,Brisbane,2024-10-07,Monday,King's Birthday
+AUBR,Brisbane,2024-12-25,Wednesday,Christmas Day
+AUBR,Brisbane,2024-12-26,Thursday,Boxing Day
+AUBR,Brisbane,2025-01-01,Wednesday,New Year's Day
+AUBR,Brisbane,2025-01-27,Monday,Australia Day
+AUBR,Brisbane,2025-04-18,Friday,Good Friday
+AUBR,Brisbane,2025-04-21,Monday,Easter Monday
+AUBR,Brisbane,2025-04-25,Friday,ANZAC Day
+AUBR,Brisbane,2025-05-05,Monday,Labour Day
+AUBR,Brisbane,2025-08-13,Wednesday,Royal Queensland Show (Ekka People's Day)
+AUBR,Brisbane,2025-10-06,Monday,King's Birthday
+AUBR,Brisbane,2025-12-25,Thursday,Christmas Day
+AUBR,Brisbane,2025-12-26,Friday,Boxing Day
 AUBR,Brisbane,2026-01-01,Thursday,New Year's Day
 AUBR,Brisbane,2026-01-26,Monday,Australia Day
 AUBR,Brisbane,2026-04-03,Friday,Good Friday
@@ -1612,6 +1796,66 @@ AUBR,Brisbane,2080-08-14,Wednesday,Royal Queensland Show (Ekka People's Day)
 AUBR,Brisbane,2080-10-07,Monday,King's Birthday
 AUBR,Brisbane,2080-12-25,Wednesday,Christmas Day
 AUBR,Brisbane,2080-12-26,Thursday,Boxing Day
+AUAD,Adelaide,2020-01-01,Wednesday,New Year's Day
+AUAD,Adelaide,2020-01-27,Monday,Australia Day (observed)
+AUAD,Adelaide,2020-03-09,Monday,Adelaide Cup Day
+AUAD,Adelaide,2020-04-10,Friday,Good Friday
+AUAD,Adelaide,2020-04-13,Monday,Easter Monday
+AUAD,Adelaide,2020-06-08,Monday,Queen's Birthday
+AUAD,Adelaide,2020-10-05,Monday,Labour Day
+AUAD,Adelaide,2020-12-25,Friday,Christmas Day
+AUAD,Adelaide,2020-12-28,Monday,Proclamation Day
+AUAD,Adelaide,2021-01-01,Friday,New Year's Day
+AUAD,Adelaide,2021-01-26,Tuesday,Australia Day
+AUAD,Adelaide,2021-03-08,Monday,Adelaide Cup Day
+AUAD,Adelaide,2021-04-02,Friday,Good Friday
+AUAD,Adelaide,2021-04-05,Monday,Easter Monday
+AUAD,Adelaide,2021-04-26,Monday,ANZAC Day (observed)
+AUAD,Adelaide,2021-06-14,Monday,Queen's Birthday
+AUAD,Adelaide,2021-10-04,Monday,Labour Day
+AUAD,Adelaide,2021-12-27,Monday,Christmas Day
+AUAD,Adelaide,2021-12-28,Tuesday,Proclamation Day (observed)
+AUAD,Adelaide,2022-01-03,Monday,New Year's Day
+AUAD,Adelaide,2022-01-26,Wednesday,Australia Day
+AUAD,Adelaide,2022-03-14,Monday,Adelaide Cup Day
+AUAD,Adelaide,2022-04-15,Friday,Good Friday
+AUAD,Adelaide,2022-04-18,Monday,Easter Monday
+AUAD,Adelaide,2022-04-25,Monday,ANZAC Day
+AUAD,Adelaide,2022-06-13,Monday,Queen's Birthday
+AUAD,Adelaide,2022-09-22,Thursday,National Day of Mourning for Queen Elizabeth II
+AUAD,Adelaide,2022-10-03,Monday,Labour Day
+AUAD,Adelaide,2022-12-26,Monday,Christmas Day (observed); Proclamation Day
+AUAD,Adelaide,2022-12-27,Tuesday,Proclamation Day (observed)
+AUAD,Adelaide,2023-01-02,Monday,New Year's Day (observed)
+AUAD,Adelaide,2023-01-26,Thursday,Australia Day
+AUAD,Adelaide,2023-03-13,Monday,Adelaide Cup Day
+AUAD,Adelaide,2023-04-07,Friday,Good Friday
+AUAD,Adelaide,2023-04-10,Monday,Easter Monday
+AUAD,Adelaide,2023-04-25,Tuesday,ANZAC Day
+AUAD,Adelaide,2023-06-12,Monday,King's Birthday
+AUAD,Adelaide,2023-10-02,Monday,Labour Day
+AUAD,Adelaide,2023-12-25,Monday,Christmas Day
+AUAD,Adelaide,2023-12-26,Tuesday,Proclamation Day
+AUAD,Adelaide,2024-01-01,Monday,New Year's Day
+AUAD,Adelaide,2024-01-26,Friday,Australia Day
+AUAD,Adelaide,2024-03-11,Monday,Adelaide Cup Day
+AUAD,Adelaide,2024-03-29,Friday,Good Friday
+AUAD,Adelaide,2024-04-01,Monday,Easter Monday
+AUAD,Adelaide,2024-04-25,Thursday,ANZAC Day
+AUAD,Adelaide,2024-06-10,Monday,King's Birthday
+AUAD,Adelaide,2024-10-07,Monday,Labour Day
+AUAD,Adelaide,2024-12-25,Wednesday,Christmas Day
+AUAD,Adelaide,2024-12-26,Thursday,Proclamation Day
+AUAD,Adelaide,2025-01-01,Wednesday,New Year's Day
+AUAD,Adelaide,2025-01-27,Monday,Australia Day
+AUAD,Adelaide,2025-03-10,Monday,Adelaide Cup Day
+AUAD,Adelaide,2025-04-18,Friday,Good Friday
+AUAD,Adelaide,2025-04-21,Monday,Easter Monday
+AUAD,Adelaide,2025-04-25,Friday,ANZAC Day
+AUAD,Adelaide,2025-06-09,Monday,King's Birthday
+AUAD,Adelaide,2025-10-06,Monday,Labour Day
+AUAD,Adelaide,2025-12-25,Thursday,Christmas Day
+AUAD,Adelaide,2025-12-26,Friday,Proclamation Day
 AUAD,Adelaide,2026-01-01,Thursday,New Year's Day
 AUAD,Adelaide,2026-01-26,Monday,Australia Day
 AUAD,Adelaide,2026-03-09,Monday,Adelaide Cup Day
@@ -2146,6 +2390,57 @@ AUAD,Adelaide,2080-06-10,Monday,King's Birthday
 AUAD,Adelaide,2080-10-07,Monday,Labour Day
 AUAD,Adelaide,2080-12-25,Wednesday,Christmas Day
 AUAD,Adelaide,2080-12-26,Thursday,Proclamation Day
+GBLO,London,2020-01-01,Wednesday,New Year's Day
+GBLO,London,2020-04-10,Friday,Good Friday
+GBLO,London,2020-04-13,Monday,Easter Monday
+GBLO,London,2020-05-08,Friday,May Day
+GBLO,London,2020-05-25,Monday,Spring Bank Holiday
+GBLO,London,2020-08-31,Monday,Late Summer Bank Holiday
+GBLO,London,2020-12-25,Friday,Christmas Day
+GBLO,London,2020-12-28,Monday,Boxing Day (observed)
+GBLO,London,2021-01-01,Friday,New Year's Day
+GBLO,London,2021-04-02,Friday,Good Friday
+GBLO,London,2021-04-05,Monday,Easter Monday
+GBLO,London,2021-05-03,Monday,May Day
+GBLO,London,2021-05-31,Monday,Spring Bank Holiday
+GBLO,London,2021-08-30,Monday,Late Summer Bank Holiday
+GBLO,London,2021-12-27,Monday,Christmas Day (observed)
+GBLO,London,2021-12-28,Tuesday,Boxing Day (observed)
+GBLO,London,2022-01-03,Monday,New Year's Day (observed)
+GBLO,London,2022-04-15,Friday,Good Friday
+GBLO,London,2022-04-18,Monday,Easter Monday
+GBLO,London,2022-05-02,Monday,May Day
+GBLO,London,2022-06-02,Thursday,Spring Bank Holiday
+GBLO,London,2022-06-03,Friday,Platinum Jubilee of Elizabeth II
+GBLO,London,2022-08-29,Monday,Late Summer Bank Holiday
+GBLO,London,2022-09-19,Monday,State Funeral of Queen Elizabeth II
+GBLO,London,2022-12-26,Monday,Boxing Day
+GBLO,London,2022-12-27,Tuesday,Christmas Day (observed)
+GBLO,London,2023-01-02,Monday,New Year's Day (observed)
+GBLO,London,2023-04-07,Friday,Good Friday
+GBLO,London,2023-04-10,Monday,Easter Monday
+GBLO,London,2023-05-01,Monday,May Day
+GBLO,London,2023-05-08,Monday,Coronation of Charles III
+GBLO,London,2023-05-29,Monday,Spring Bank Holiday
+GBLO,London,2023-08-28,Monday,Late Summer Bank Holiday
+GBLO,London,2023-12-25,Monday,Christmas Day
+GBLO,London,2023-12-26,Tuesday,Boxing Day
+GBLO,London,2024-01-01,Monday,New Year's Day
+GBLO,London,2024-03-29,Friday,Good Friday
+GBLO,London,2024-04-01,Monday,Easter Monday
+GBLO,London,2024-05-06,Monday,May Day
+GBLO,London,2024-05-27,Monday,Spring Bank Holiday
+GBLO,London,2024-08-26,Monday,Late Summer Bank Holiday
+GBLO,London,2024-12-25,Wednesday,Christmas Day
+GBLO,London,2024-12-26,Thursday,Boxing Day
+GBLO,London,2025-01-01,Wednesday,New Year's Day
+GBLO,London,2025-04-18,Friday,Good Friday
+GBLO,London,2025-04-21,Monday,Easter Monday
+GBLO,London,2025-05-05,Monday,May Day
+GBLO,London,2025-05-26,Monday,Spring Bank Holiday
+GBLO,London,2025-08-25,Monday,Late Summer Bank Holiday
+GBLO,London,2025-12-25,Thursday,Christmas Day
+GBLO,London,2025-12-26,Friday,Boxing Day
 GBLO,London,2026-01-01,Thursday,New Year's Day
 GBLO,London,2026-04-03,Friday,Good Friday
 GBLO,London,2026-04-06,Monday,Easter Monday
@@ -2586,6 +2881,68 @@ GBLO,London,2080-05-27,Monday,Spring Bank Holiday
 GBLO,London,2080-08-26,Monday,Late Summer Bank Holiday
 GBLO,London,2080-12-25,Wednesday,Christmas Day
 GBLO,London,2080-12-26,Thursday,Boxing Day
+FRPA,Paris,2020-01-01,Wednesday,New Year's Day
+FRPA,Paris,2020-04-10,Friday,Good Friday
+FRPA,Paris,2020-04-13,Monday,Easter Monday
+FRPA,Paris,2020-05-01,Friday,Labor Day
+FRPA,Paris,2020-05-08,Friday,Victory Day
+FRPA,Paris,2020-05-21,Thursday,Ascension Day
+FRPA,Paris,2020-06-01,Monday,Pentecost Monday
+FRPA,Paris,2020-07-14,Tuesday,National Day
+FRPA,Paris,2020-11-11,Wednesday,Armistice Day
+FRPA,Paris,2020-12-25,Friday,Christmas Day
+FRPA,Paris,2021-01-01,Friday,New Year's Day
+FRPA,Paris,2021-04-02,Friday,Good Friday
+FRPA,Paris,2021-04-05,Monday,Easter Monday
+FRPA,Paris,2021-05-13,Thursday,Ascension Day
+FRPA,Paris,2021-05-24,Monday,Pentecost Monday
+FRPA,Paris,2021-07-14,Wednesday,National Day
+FRPA,Paris,2021-11-01,Monday,All Saints' Day
+FRPA,Paris,2021-11-11,Thursday,Armistice Day
+FRPA,Paris,2022-04-15,Friday,Good Friday
+FRPA,Paris,2022-04-18,Monday,Easter Monday
+FRPA,Paris,2022-05-26,Thursday,Ascension Day
+FRPA,Paris,2022-06-06,Monday,Pentecost Monday
+FRPA,Paris,2022-07-14,Thursday,National Day
+FRPA,Paris,2022-08-15,Monday,Assumption Day
+FRPA,Paris,2022-11-01,Tuesday,All Saints' Day
+FRPA,Paris,2022-11-11,Friday,Armistice Day
+FRPA,Paris,2022-12-26,Monday,Christmas Holiday
+FRPA,Paris,2023-04-07,Friday,Good Friday
+FRPA,Paris,2023-04-10,Monday,Easter Monday
+FRPA,Paris,2023-05-01,Monday,Labor Day
+FRPA,Paris,2023-05-08,Monday,Victory Day
+FRPA,Paris,2023-05-18,Thursday,Ascension Day
+FRPA,Paris,2023-05-29,Monday,Pentecost Monday
+FRPA,Paris,2023-07-14,Friday,National Day
+FRPA,Paris,2023-08-15,Tuesday,Assumption Day
+FRPA,Paris,2023-11-01,Wednesday,All Saints' Day
+FRPA,Paris,2023-12-25,Monday,Christmas Day
+FRPA,Paris,2023-12-26,Tuesday,Christmas Holiday
+FRPA,Paris,2024-01-01,Monday,New Year's Day
+FRPA,Paris,2024-03-29,Friday,Good Friday
+FRPA,Paris,2024-04-01,Monday,Easter Monday
+FRPA,Paris,2024-05-01,Wednesday,Labor Day
+FRPA,Paris,2024-05-08,Wednesday,Victory Day
+FRPA,Paris,2024-05-09,Thursday,Ascension Day
+FRPA,Paris,2024-05-20,Monday,Pentecost Monday
+FRPA,Paris,2024-08-15,Thursday,Assumption Day
+FRPA,Paris,2024-11-01,Friday,All Saints' Day
+FRPA,Paris,2024-11-11,Monday,Armistice Day
+FRPA,Paris,2024-12-25,Wednesday,Christmas Day
+FRPA,Paris,2024-12-26,Thursday,Christmas Holiday
+FRPA,Paris,2025-01-01,Wednesday,New Year's Day
+FRPA,Paris,2025-04-18,Friday,Good Friday
+FRPA,Paris,2025-04-21,Monday,Easter Monday
+FRPA,Paris,2025-05-01,Thursday,Labor Day
+FRPA,Paris,2025-05-08,Thursday,Victory Day
+FRPA,Paris,2025-05-29,Thursday,Ascension Day
+FRPA,Paris,2025-06-09,Monday,Pentecost Monday
+FRPA,Paris,2025-07-14,Monday,National Day
+FRPA,Paris,2025-08-15,Friday,Assumption Day
+FRPA,Paris,2025-11-11,Tuesday,Armistice Day
+FRPA,Paris,2025-12-25,Thursday,Christmas Day
+FRPA,Paris,2025-12-26,Friday,Christmas Holiday
 FRPA,Paris,2026-01-01,Thursday,New Year's Day
 FRPA,Paris,2026-04-03,Friday,Good Friday
 FRPA,Paris,2026-04-06,Monday,Easter Monday
@@ -3156,6 +3513,76 @@ FRPA,Paris,2080-11-01,Friday,All Saints' Day
 FRPA,Paris,2080-11-11,Monday,Armistice Day
 FRPA,Paris,2080-12-25,Wednesday,Christmas Day
 FRPA,Paris,2080-12-26,Thursday,Christmas Holiday
+IEDU,Dublin,2020-01-01,Wednesday,New Year's Day
+IEDU,Dublin,2020-03-17,Tuesday,Saint Patrick's Day
+IEDU,Dublin,2020-04-10,Friday,Good Friday
+IEDU,Dublin,2020-04-13,Monday,Easter Monday
+IEDU,Dublin,2020-05-04,Monday,May Bank Holiday
+IEDU,Dublin,2020-06-01,Monday,June Bank Holiday
+IEDU,Dublin,2020-08-03,Monday,August Bank Holiday
+IEDU,Dublin,2020-10-26,Monday,October Bank Holiday
+IEDU,Dublin,2020-12-25,Friday,Christmas Day
+IEDU,Dublin,2020-12-28,Monday,Christmas bank holiday
+IEDU,Dublin,2020-12-29,Tuesday,Christmas bank holiday
+IEDU,Dublin,2021-01-01,Friday,New Year's Day
+IEDU,Dublin,2021-03-17,Wednesday,Saint Patrick's Day
+IEDU,Dublin,2021-04-02,Friday,Good Friday
+IEDU,Dublin,2021-04-05,Monday,Easter Monday
+IEDU,Dublin,2021-05-03,Monday,May Bank Holiday
+IEDU,Dublin,2021-06-07,Monday,June Bank Holiday
+IEDU,Dublin,2021-08-02,Monday,August Bank Holiday
+IEDU,Dublin,2021-10-25,Monday,October Bank Holiday
+IEDU,Dublin,2021-12-27,Monday,Christmas bank holiday
+IEDU,Dublin,2021-12-28,Tuesday,Christmas bank holiday
+IEDU,Dublin,2021-12-29,Wednesday,Christmas bank holiday
+IEDU,Dublin,2022-01-03,Monday,New Year's Day (bank holiday)
+IEDU,Dublin,2022-03-17,Thursday,Saint Patrick's Day
+IEDU,Dublin,2022-03-18,Friday,Day of Remembrance and Recognition
+IEDU,Dublin,2022-04-15,Friday,Good Friday
+IEDU,Dublin,2022-04-18,Monday,Easter Monday
+IEDU,Dublin,2022-05-02,Monday,May Bank Holiday
+IEDU,Dublin,2022-06-06,Monday,June Bank Holiday
+IEDU,Dublin,2022-08-01,Monday,August Bank Holiday
+IEDU,Dublin,2022-10-31,Monday,October Bank Holiday
+IEDU,Dublin,2022-12-26,Monday,St Stephen's Day
+IEDU,Dublin,2022-12-27,Tuesday,Christmas bank holiday
+IEDU,Dublin,2022-12-28,Wednesday,Christmas bank holiday
+IEDU,Dublin,2023-01-02,Monday,New Year's Day (bank holiday)
+IEDU,Dublin,2023-02-06,Monday,Saint Brigid's Day
+IEDU,Dublin,2023-03-17,Friday,Saint Patrick's Day
+IEDU,Dublin,2023-04-07,Friday,Good Friday
+IEDU,Dublin,2023-04-10,Monday,Easter Monday
+IEDU,Dublin,2023-05-01,Monday,May Bank Holiday
+IEDU,Dublin,2023-06-05,Monday,June Bank Holiday
+IEDU,Dublin,2023-08-07,Monday,August Bank Holiday
+IEDU,Dublin,2023-10-30,Monday,October Bank Holiday
+IEDU,Dublin,2023-12-25,Monday,Christmas Day
+IEDU,Dublin,2023-12-26,Tuesday,St Stephen's Day
+IEDU,Dublin,2023-12-27,Wednesday,Christmas bank holiday
+IEDU,Dublin,2024-01-01,Monday,New Year's Day
+IEDU,Dublin,2024-02-05,Monday,Saint Brigid's Day
+IEDU,Dublin,2024-03-18,Monday,Saint Patrick's Day (bank holiday)
+IEDU,Dublin,2024-03-29,Friday,Good Friday
+IEDU,Dublin,2024-04-01,Monday,Easter Monday
+IEDU,Dublin,2024-05-06,Monday,May Bank Holiday
+IEDU,Dublin,2024-06-03,Monday,June Bank Holiday
+IEDU,Dublin,2024-08-05,Monday,August Bank Holiday
+IEDU,Dublin,2024-10-28,Monday,October Bank Holiday
+IEDU,Dublin,2024-12-25,Wednesday,Christmas Day
+IEDU,Dublin,2024-12-26,Thursday,St Stephen's Day
+IEDU,Dublin,2024-12-27,Friday,Christmas bank holiday
+IEDU,Dublin,2025-01-01,Wednesday,New Year's Day
+IEDU,Dublin,2025-02-03,Monday,Saint Brigid's Day
+IEDU,Dublin,2025-03-17,Monday,Saint Patrick's Day
+IEDU,Dublin,2025-04-18,Friday,Good Friday
+IEDU,Dublin,2025-04-21,Monday,Easter Monday
+IEDU,Dublin,2025-05-05,Monday,May Bank Holiday
+IEDU,Dublin,2025-06-02,Monday,June Bank Holiday
+IEDU,Dublin,2025-08-04,Monday,August Bank Holiday
+IEDU,Dublin,2025-10-27,Monday,October Bank Holiday
+IEDU,Dublin,2025-12-25,Thursday,Christmas Day
+IEDU,Dublin,2025-12-26,Friday,St Stephen's Day
+IEDU,Dublin,2025-12-29,Monday,Christmas bank holiday
 IEDU,Dublin,2026-01-01,Thursday,New Year's Day
 IEDU,Dublin,2026-02-02,Monday,Saint Brigid's Day
 IEDU,Dublin,2026-03-17,Tuesday,Saint Patrick's Day
@@ -3816,6 +4243,62 @@ IEDU,Dublin,2080-10-28,Monday,October Bank Holiday
 IEDU,Dublin,2080-12-25,Wednesday,Christmas Day
 IEDU,Dublin,2080-12-26,Thursday,St Stephen's Day
 IEDU,Dublin,2080-12-27,Friday,Christmas bank holiday
+LULU,Luxembourg,2020-01-01,Wednesday,New Year's Day
+LULU,Luxembourg,2020-04-10,Friday,Good Friday
+LULU,Luxembourg,2020-04-13,Monday,Easter Monday
+LULU,Luxembourg,2020-05-01,Friday,Labor Day
+LULU,Luxembourg,2020-05-21,Thursday,Ascension Day
+LULU,Luxembourg,2020-06-01,Monday,Pentecost Monday
+LULU,Luxembourg,2020-06-23,Tuesday,National Day
+LULU,Luxembourg,2020-12-25,Friday,Christmas Day
+LULU,Luxembourg,2021-01-01,Friday,New Year's Day
+LULU,Luxembourg,2021-04-02,Friday,Good Friday
+LULU,Luxembourg,2021-04-05,Monday,Easter Monday
+LULU,Luxembourg,2021-05-13,Thursday,Ascension Day
+LULU,Luxembourg,2021-05-24,Monday,Pentecost Monday
+LULU,Luxembourg,2021-06-23,Wednesday,National Day
+LULU,Luxembourg,2021-11-01,Monday,All Saints' Day
+LULU,Luxembourg,2022-04-15,Friday,Good Friday
+LULU,Luxembourg,2022-04-18,Monday,Easter Monday
+LULU,Luxembourg,2022-05-09,Monday,Europe Day
+LULU,Luxembourg,2022-05-26,Thursday,Ascension Day
+LULU,Luxembourg,2022-06-06,Monday,Pentecost Monday
+LULU,Luxembourg,2022-06-23,Thursday,National Day
+LULU,Luxembourg,2022-08-15,Monday,Assumption Day
+LULU,Luxembourg,2022-11-01,Tuesday,All Saints' Day
+LULU,Luxembourg,2022-12-26,Monday,Saint Stephen's Day
+LULU,Luxembourg,2023-04-07,Friday,Good Friday
+LULU,Luxembourg,2023-04-10,Monday,Easter Monday
+LULU,Luxembourg,2023-05-01,Monday,Labor Day
+LULU,Luxembourg,2023-05-09,Tuesday,Europe Day
+LULU,Luxembourg,2023-05-18,Thursday,Ascension Day
+LULU,Luxembourg,2023-05-29,Monday,Pentecost Monday
+LULU,Luxembourg,2023-06-23,Friday,National Day
+LULU,Luxembourg,2023-08-15,Tuesday,Assumption Day
+LULU,Luxembourg,2023-11-01,Wednesday,All Saints' Day
+LULU,Luxembourg,2023-12-25,Monday,Christmas Day
+LULU,Luxembourg,2023-12-26,Tuesday,Saint Stephen's Day
+LULU,Luxembourg,2024-01-01,Monday,New Year's Day
+LULU,Luxembourg,2024-03-29,Friday,Good Friday
+LULU,Luxembourg,2024-04-01,Monday,Easter Monday
+LULU,Luxembourg,2024-05-01,Wednesday,Labor Day
+LULU,Luxembourg,2024-05-09,Thursday,Ascension Day; Europe Day
+LULU,Luxembourg,2024-05-20,Monday,Pentecost Monday
+LULU,Luxembourg,2024-08-15,Thursday,Assumption Day
+LULU,Luxembourg,2024-11-01,Friday,All Saints' Day
+LULU,Luxembourg,2024-12-25,Wednesday,Christmas Day
+LULU,Luxembourg,2024-12-26,Thursday,Saint Stephen's Day
+LULU,Luxembourg,2025-01-01,Wednesday,New Year's Day
+LULU,Luxembourg,2025-04-18,Friday,Good Friday
+LULU,Luxembourg,2025-04-21,Monday,Easter Monday
+LULU,Luxembourg,2025-05-01,Thursday,Labor Day
+LULU,Luxembourg,2025-05-09,Friday,Europe Day
+LULU,Luxembourg,2025-05-29,Thursday,Ascension Day
+LULU,Luxembourg,2025-06-09,Monday,Pentecost Monday
+LULU,Luxembourg,2025-06-23,Monday,National Day
+LULU,Luxembourg,2025-08-15,Friday,Assumption Day
+LULU,Luxembourg,2025-12-25,Thursday,Christmas Day
+LULU,Luxembourg,2025-12-26,Friday,Saint Stephen's Day
 LULU,Luxembourg,2026-01-01,Thursday,New Year's Day
 LULU,Luxembourg,2026-04-03,Friday,Good Friday
 LULU,Luxembourg,2026-04-06,Monday,Easter Monday
@@ -4349,6 +4832,90 @@ LULU,Luxembourg,2080-08-15,Thursday,Assumption Day
 LULU,Luxembourg,2080-11-01,Friday,All Saints' Day
 LULU,Luxembourg,2080-12-25,Wednesday,Christmas Day
 LULU,Luxembourg,2080-12-26,Thursday,Saint Stephen's Day
+HKHK,Hong Kong,2020-01-01,Wednesday,The first day of January
+HKHK,Hong Kong,2020-01-27,Monday,The third day of Lunar New Year
+HKHK,Hong Kong,2020-01-28,Tuesday,The fourth day of Lunar New Year
+HKHK,Hong Kong,2020-04-10,Friday,Good Friday
+HKHK,Hong Kong,2020-04-13,Monday,Easter Monday
+HKHK,Hong Kong,2020-04-30,Thursday,The Birthday of the Buddha
+HKHK,Hong Kong,2020-05-01,Friday,Labour Day
+HKHK,Hong Kong,2020-06-25,Thursday,Tuen Ng Festival
+HKHK,Hong Kong,2020-07-01,Wednesday,Hong Kong Special Administrative Region Establishment Day
+HKHK,Hong Kong,2020-10-01,Thursday,National Day
+HKHK,Hong Kong,2020-10-02,Friday,The day following the Chinese Mid-Autumn Festival
+HKHK,Hong Kong,2020-10-26,Monday,The day following Chung Yeung Festival
+HKHK,Hong Kong,2020-12-25,Friday,Christmas Day
+HKHK,Hong Kong,2021-01-01,Friday,The first day of January
+HKHK,Hong Kong,2021-02-12,Friday,Lunar New Year's Day
+HKHK,Hong Kong,2021-02-15,Monday,The fourth day of Lunar New Year
+HKHK,Hong Kong,2021-04-02,Friday,Good Friday
+HKHK,Hong Kong,2021-04-05,Monday,The day following Ching Ming Festival
+HKHK,Hong Kong,2021-04-06,Tuesday,The day following Easter Monday
+HKHK,Hong Kong,2021-05-19,Wednesday,The Birthday of the Buddha
+HKHK,Hong Kong,2021-06-14,Monday,Tuen Ng Festival
+HKHK,Hong Kong,2021-07-01,Thursday,Hong Kong Special Administrative Region Establishment Day
+HKHK,Hong Kong,2021-09-22,Wednesday,The day following the Chinese Mid-Autumn Festival
+HKHK,Hong Kong,2021-10-01,Friday,National Day
+HKHK,Hong Kong,2021-10-14,Thursday,Chung Yeung Festival
+HKHK,Hong Kong,2021-12-27,Monday,The first weekday after Christmas Day
+HKHK,Hong Kong,2022-02-01,Tuesday,Lunar New Year's Day
+HKHK,Hong Kong,2022-02-02,Wednesday,The second day of Lunar New Year
+HKHK,Hong Kong,2022-02-03,Thursday,The third day of Lunar New Year
+HKHK,Hong Kong,2022-04-05,Tuesday,Ching Ming Festival
+HKHK,Hong Kong,2022-04-15,Friday,Good Friday
+HKHK,Hong Kong,2022-04-18,Monday,Easter Monday
+HKHK,Hong Kong,2022-05-02,Monday,The day following Labour Day
+HKHK,Hong Kong,2022-05-09,Monday,The day following the Birthday of the Buddha
+HKHK,Hong Kong,2022-06-03,Friday,Tuen Ng Festival
+HKHK,Hong Kong,2022-07-01,Friday,Hong Kong Special Administrative Region Establishment Day
+HKHK,Hong Kong,2022-09-12,Monday,The second day following the Chinese Mid-Autumn Festival
+HKHK,Hong Kong,2022-10-04,Tuesday,Chung Yeung Festival
+HKHK,Hong Kong,2022-12-26,Monday,The first weekday after Christmas Day
+HKHK,Hong Kong,2022-12-27,Tuesday,The second weekday after Christmas Day
+HKHK,Hong Kong,2023-01-02,Monday,The day following the first day of January
+HKHK,Hong Kong,2023-01-23,Monday,The second day of Lunar New Year
+HKHK,Hong Kong,2023-01-24,Tuesday,The third day of Lunar New Year
+HKHK,Hong Kong,2023-01-25,Wednesday,The fourth day of Lunar New Year
+HKHK,Hong Kong,2023-04-05,Wednesday,Ching Ming Festival
+HKHK,Hong Kong,2023-04-07,Friday,Good Friday
+HKHK,Hong Kong,2023-04-10,Monday,Easter Monday
+HKHK,Hong Kong,2023-05-01,Monday,Labour Day
+HKHK,Hong Kong,2023-05-26,Friday,The Birthday of the Buddha
+HKHK,Hong Kong,2023-06-22,Thursday,Tuen Ng Festival
+HKHK,Hong Kong,2023-10-02,Monday,The day following National Day
+HKHK,Hong Kong,2023-10-23,Monday,Chung Yeung Festival
+HKHK,Hong Kong,2023-12-25,Monday,Christmas Day
+HKHK,Hong Kong,2023-12-26,Tuesday,The first weekday after Christmas Day
+HKHK,Hong Kong,2024-01-01,Monday,The first day of January
+HKHK,Hong Kong,2024-02-12,Monday,The third day of Lunar New Year
+HKHK,Hong Kong,2024-02-13,Tuesday,The fourth day of Lunar New Year
+HKHK,Hong Kong,2024-03-29,Friday,Good Friday
+HKHK,Hong Kong,2024-04-01,Monday,Easter Monday
+HKHK,Hong Kong,2024-04-04,Thursday,Ching Ming Festival
+HKHK,Hong Kong,2024-05-01,Wednesday,Labour Day
+HKHK,Hong Kong,2024-05-15,Wednesday,The Birthday of the Buddha
+HKHK,Hong Kong,2024-06-10,Monday,Tuen Ng Festival
+HKHK,Hong Kong,2024-07-01,Monday,Hong Kong Special Administrative Region Establishment Day
+HKHK,Hong Kong,2024-09-18,Wednesday,The day following the Chinese Mid-Autumn Festival
+HKHK,Hong Kong,2024-10-01,Tuesday,National Day
+HKHK,Hong Kong,2024-10-11,Friday,Chung Yeung Festival
+HKHK,Hong Kong,2024-12-25,Wednesday,Christmas Day
+HKHK,Hong Kong,2024-12-26,Thursday,The first weekday after Christmas Day
+HKHK,Hong Kong,2025-01-01,Wednesday,The first day of January
+HKHK,Hong Kong,2025-01-29,Wednesday,Lunar New Year's Day
+HKHK,Hong Kong,2025-01-30,Thursday,The second day of Lunar New Year
+HKHK,Hong Kong,2025-01-31,Friday,The third day of Lunar New Year
+HKHK,Hong Kong,2025-04-04,Friday,Ching Ming Festival
+HKHK,Hong Kong,2025-04-18,Friday,Good Friday
+HKHK,Hong Kong,2025-04-21,Monday,Easter Monday
+HKHK,Hong Kong,2025-05-01,Thursday,Labour Day
+HKHK,Hong Kong,2025-05-05,Monday,The Birthday of the Buddha
+HKHK,Hong Kong,2025-07-01,Tuesday,Hong Kong Special Administrative Region Establishment Day
+HKHK,Hong Kong,2025-10-01,Wednesday,National Day
+HKHK,Hong Kong,2025-10-07,Tuesday,The day following the Chinese Mid-Autumn Festival
+HKHK,Hong Kong,2025-10-29,Wednesday,Chung Yeung Festival
+HKHK,Hong Kong,2025-12-25,Thursday,Christmas Day
+HKHK,Hong Kong,2025-12-26,Friday,The first weekday after Christmas Day
 HKHK,Hong Kong,2026-01-01,Thursday,The first day of January
 HKHK,Hong Kong,2026-02-17,Tuesday,Lunar New Year's Day
 HKHK,Hong Kong,2026-02-18,Wednesday,The second day of Lunar New Year
@@ -5125,6 +5692,64 @@ HKHK,Hong Kong,2080-10-01,Tuesday,National Day
 HKHK,Hong Kong,2080-10-21,Monday,Chung Yeung Festival
 HKHK,Hong Kong,2080-12-25,Wednesday,Christmas Day
 HKHK,Hong Kong,2080-12-26,Thursday,The first weekday after Christmas Day
+SGSI,Singapore,2020-01-01,Wednesday,New Year's Day
+SGSI,Singapore,2020-01-27,Monday,Chinese New Year (observed)
+SGSI,Singapore,2020-04-10,Friday,Good Friday
+SGSI,Singapore,2020-05-01,Friday,Labour Day
+SGSI,Singapore,2020-05-07,Thursday,Vesak Day
+SGSI,Singapore,2020-05-25,Monday,Hari Raya Puasa (observed)
+SGSI,Singapore,2020-07-10,Friday,Polling Day
+SGSI,Singapore,2020-07-31,Friday,Hari Raya Haji
+SGSI,Singapore,2020-08-10,Monday,National Day (observed)
+SGSI,Singapore,2020-12-25,Friday,Christmas Day
+SGSI,Singapore,2021-01-01,Friday,New Year's Day
+SGSI,Singapore,2021-02-12,Friday,Chinese New Year
+SGSI,Singapore,2021-04-02,Friday,Good Friday
+SGSI,Singapore,2021-05-13,Thursday,Hari Raya Puasa
+SGSI,Singapore,2021-05-26,Wednesday,Vesak Day
+SGSI,Singapore,2021-07-20,Tuesday,Hari Raya Haji
+SGSI,Singapore,2021-08-09,Monday,National Day
+SGSI,Singapore,2021-11-04,Thursday,Deepavali
+SGSI,Singapore,2022-02-01,Tuesday,Chinese New Year
+SGSI,Singapore,2022-02-02,Wednesday,Chinese New Year
+SGSI,Singapore,2022-04-15,Friday,Good Friday
+SGSI,Singapore,2022-05-02,Monday,Labour Day (observed)
+SGSI,Singapore,2022-05-03,Tuesday,Hari Raya Puasa
+SGSI,Singapore,2022-05-16,Monday,Vesak Day (observed)
+SGSI,Singapore,2022-07-11,Monday,Hari Raya Haji (observed)
+SGSI,Singapore,2022-08-09,Tuesday,National Day
+SGSI,Singapore,2022-10-24,Monday,Deepavali
+SGSI,Singapore,2022-12-26,Monday,Christmas Day (observed)
+SGSI,Singapore,2023-01-02,Monday,New Year's Day (observed)
+SGSI,Singapore,2023-01-23,Monday,Chinese New Year
+SGSI,Singapore,2023-01-24,Tuesday,Chinese New Year (observed)
+SGSI,Singapore,2023-04-07,Friday,Good Friday
+SGSI,Singapore,2023-05-01,Monday,Labour Day
+SGSI,Singapore,2023-06-02,Friday,Vesak Day
+SGSI,Singapore,2023-06-29,Thursday,Hari Raya Haji
+SGSI,Singapore,2023-08-09,Wednesday,National Day
+SGSI,Singapore,2023-09-01,Friday,Polling Day
+SGSI,Singapore,2023-11-13,Monday,Deepavali (observed)
+SGSI,Singapore,2023-12-25,Monday,Christmas Day
+SGSI,Singapore,2024-01-01,Monday,New Year's Day
+SGSI,Singapore,2024-02-12,Monday,Chinese New Year (observed)
+SGSI,Singapore,2024-03-29,Friday,Good Friday
+SGSI,Singapore,2024-04-10,Wednesday,Hari Raya Puasa
+SGSI,Singapore,2024-05-01,Wednesday,Labour Day
+SGSI,Singapore,2024-05-22,Wednesday,Vesak Day
+SGSI,Singapore,2024-06-17,Monday,Hari Raya Haji
+SGSI,Singapore,2024-08-09,Friday,National Day
+SGSI,Singapore,2024-10-31,Thursday,Deepavali
+SGSI,Singapore,2024-12-25,Wednesday,Christmas Day
+SGSI,Singapore,2025-01-01,Wednesday,New Year's Day
+SGSI,Singapore,2025-01-29,Wednesday,Chinese New Year
+SGSI,Singapore,2025-01-30,Thursday,Chinese New Year
+SGSI,Singapore,2025-03-31,Monday,Hari Raya Puasa
+SGSI,Singapore,2025-04-18,Friday,Good Friday
+SGSI,Singapore,2025-05-01,Thursday,Labour Day
+SGSI,Singapore,2025-05-12,Monday,Vesak Day
+SGSI,Singapore,2025-10-20,Monday,Deepavali
+SGSI,Singapore,2025-12-25,Thursday,Christmas Day
 SGSI,Singapore,2026-01-01,Thursday,New Year's Day
 SGSI,Singapore,2026-02-17,Tuesday,Chinese New Year
 SGSI,Singapore,2026-02-18,Wednesday,Chinese New Year
@@ -5650,6 +6275,106 @@ SGSI,Singapore,2080-08-09,Friday,National Day
 SGSI,Singapore,2080-09-24,Tuesday,Hari Raya Haji (estimated)
 SGSI,Singapore,2080-11-11,Monday,Deepavali (observed)
 SGSI,Singapore,2080-12-25,Wednesday,Christmas Day
+JPTO,Tokyo,2020-01-01,Wednesday,Bank Holiday; New Year's Day
+JPTO,Tokyo,2020-01-02,Thursday,Bank Holiday
+JPTO,Tokyo,2020-01-03,Friday,Bank Holiday
+JPTO,Tokyo,2020-01-13,Monday,Coming of Age Day
+JPTO,Tokyo,2020-02-11,Tuesday,Foundation Day
+JPTO,Tokyo,2020-02-24,Monday,Substitute Holiday
+JPTO,Tokyo,2020-03-20,Friday,Vernal Equinox Day
+JPTO,Tokyo,2020-04-29,Wednesday,Showa Day
+JPTO,Tokyo,2020-05-04,Monday,Greenery Day
+JPTO,Tokyo,2020-05-05,Tuesday,Children's Day
+JPTO,Tokyo,2020-05-06,Wednesday,Substitute Holiday
+JPTO,Tokyo,2020-07-23,Thursday,Marine Day
+JPTO,Tokyo,2020-07-24,Friday,Sports Day
+JPTO,Tokyo,2020-08-10,Monday,Mountain Day
+JPTO,Tokyo,2020-09-21,Monday,Respect for the Aged Day
+JPTO,Tokyo,2020-09-22,Tuesday,Autumnal Equinox Day
+JPTO,Tokyo,2020-11-03,Tuesday,Culture Day
+JPTO,Tokyo,2020-11-23,Monday,Labor Thanksgiving Day
+JPTO,Tokyo,2020-12-31,Thursday,Bank Holiday
+JPTO,Tokyo,2021-01-01,Friday,Bank Holiday; New Year's Day
+JPTO,Tokyo,2021-01-11,Monday,Coming of Age Day
+JPTO,Tokyo,2021-02-11,Thursday,Foundation Day
+JPTO,Tokyo,2021-02-23,Tuesday,Emperor's Birthday
+JPTO,Tokyo,2021-04-29,Thursday,Showa Day
+JPTO,Tokyo,2021-05-03,Monday,Constitution Day
+JPTO,Tokyo,2021-05-04,Tuesday,Greenery Day
+JPTO,Tokyo,2021-05-05,Wednesday,Children's Day
+JPTO,Tokyo,2021-07-22,Thursday,Marine Day
+JPTO,Tokyo,2021-07-23,Friday,Sports Day
+JPTO,Tokyo,2021-08-09,Monday,Substitute Holiday
+JPTO,Tokyo,2021-09-20,Monday,Respect for the Aged Day
+JPTO,Tokyo,2021-09-23,Thursday,Autumnal Equinox Day
+JPTO,Tokyo,2021-11-03,Wednesday,Culture Day
+JPTO,Tokyo,2021-11-23,Tuesday,Labor Thanksgiving Day
+JPTO,Tokyo,2021-12-31,Friday,Bank Holiday
+JPTO,Tokyo,2022-01-03,Monday,Bank Holiday
+JPTO,Tokyo,2022-01-10,Monday,Coming of Age Day
+JPTO,Tokyo,2022-02-11,Friday,Foundation Day
+JPTO,Tokyo,2022-02-23,Wednesday,Emperor's Birthday
+JPTO,Tokyo,2022-03-21,Monday,Vernal Equinox Day
+JPTO,Tokyo,2022-04-29,Friday,Showa Day
+JPTO,Tokyo,2022-05-03,Tuesday,Constitution Day
+JPTO,Tokyo,2022-05-04,Wednesday,Greenery Day
+JPTO,Tokyo,2022-05-05,Thursday,Children's Day
+JPTO,Tokyo,2022-07-18,Monday,Marine Day
+JPTO,Tokyo,2022-08-11,Thursday,Mountain Day
+JPTO,Tokyo,2022-09-19,Monday,Respect for the Aged Day
+JPTO,Tokyo,2022-09-23,Friday,Autumnal Equinox Day
+JPTO,Tokyo,2022-10-10,Monday,Sports Day
+JPTO,Tokyo,2022-11-03,Thursday,Culture Day
+JPTO,Tokyo,2022-11-23,Wednesday,Labor Thanksgiving Day
+JPTO,Tokyo,2023-01-02,Monday,Bank Holiday; Substitute Holiday
+JPTO,Tokyo,2023-01-03,Tuesday,Bank Holiday
+JPTO,Tokyo,2023-01-09,Monday,Coming of Age Day
+JPTO,Tokyo,2023-02-23,Thursday,Emperor's Birthday
+JPTO,Tokyo,2023-03-21,Tuesday,Vernal Equinox Day
+JPTO,Tokyo,2023-05-03,Wednesday,Constitution Day
+JPTO,Tokyo,2023-05-04,Thursday,Greenery Day
+JPTO,Tokyo,2023-05-05,Friday,Children's Day
+JPTO,Tokyo,2023-07-17,Monday,Marine Day
+JPTO,Tokyo,2023-08-11,Friday,Mountain Day
+JPTO,Tokyo,2023-09-18,Monday,Respect for the Aged Day
+JPTO,Tokyo,2023-10-09,Monday,Sports Day
+JPTO,Tokyo,2023-11-03,Friday,Culture Day
+JPTO,Tokyo,2023-11-23,Thursday,Labor Thanksgiving Day
+JPTO,Tokyo,2024-01-01,Monday,Bank Holiday; New Year's Day
+JPTO,Tokyo,2024-01-02,Tuesday,Bank Holiday
+JPTO,Tokyo,2024-01-03,Wednesday,Bank Holiday
+JPTO,Tokyo,2024-01-08,Monday,Coming of Age Day
+JPTO,Tokyo,2024-02-12,Monday,Substitute Holiday
+JPTO,Tokyo,2024-02-23,Friday,Emperor's Birthday
+JPTO,Tokyo,2024-03-20,Wednesday,Vernal Equinox Day
+JPTO,Tokyo,2024-04-29,Monday,Showa Day
+JPTO,Tokyo,2024-05-03,Friday,Constitution Day
+JPTO,Tokyo,2024-05-06,Monday,Substitute Holiday
+JPTO,Tokyo,2024-07-15,Monday,Marine Day
+JPTO,Tokyo,2024-08-12,Monday,Substitute Holiday
+JPTO,Tokyo,2024-09-16,Monday,Respect for the Aged Day
+JPTO,Tokyo,2024-09-23,Monday,Substitute Holiday
+JPTO,Tokyo,2024-10-14,Monday,Sports Day
+JPTO,Tokyo,2024-11-04,Monday,Substitute Holiday
+JPTO,Tokyo,2024-12-31,Tuesday,Bank Holiday
+JPTO,Tokyo,2025-01-01,Wednesday,Bank Holiday; New Year's Day
+JPTO,Tokyo,2025-01-02,Thursday,Bank Holiday
+JPTO,Tokyo,2025-01-03,Friday,Bank Holiday
+JPTO,Tokyo,2025-01-13,Monday,Coming of Age Day
+JPTO,Tokyo,2025-02-11,Tuesday,Foundation Day
+JPTO,Tokyo,2025-02-24,Monday,Substitute Holiday
+JPTO,Tokyo,2025-03-20,Thursday,Vernal Equinox Day
+JPTO,Tokyo,2025-04-29,Tuesday,Showa Day
+JPTO,Tokyo,2025-05-05,Monday,Children's Day
+JPTO,Tokyo,2025-05-06,Tuesday,Substitute Holiday
+JPTO,Tokyo,2025-07-21,Monday,Marine Day
+JPTO,Tokyo,2025-08-11,Monday,Mountain Day
+JPTO,Tokyo,2025-09-15,Monday,Respect for the Aged Day
+JPTO,Tokyo,2025-09-23,Tuesday,Autumnal Equinox Day
+JPTO,Tokyo,2025-10-13,Monday,Sports Day
+JPTO,Tokyo,2025-11-03,Monday,Culture Day
+JPTO,Tokyo,2025-11-24,Monday,Substitute Holiday
+JPTO,Tokyo,2025-12-31,Wednesday,Bank Holiday
 JPTO,Tokyo,2026-01-01,Thursday,Bank Holiday; New Year's Day
 JPTO,Tokyo,2026-01-02,Friday,Bank Holiday
 JPTO,Tokyo,2026-01-12,Monday,Coming of Age Day
@@ -6555,6 +7280,66 @@ JPTO,Tokyo,2080-09-23,Monday,Substitute Holiday
 JPTO,Tokyo,2080-10-14,Monday,Sports Day
 JPTO,Tokyo,2080-11-04,Monday,Substitute Holiday
 JPTO,Tokyo,2080-12-31,Tuesday,Bank Holiday
+USNY,New York,2020-01-01,Wednesday,New Year's Day
+USNY,New York,2020-01-20,Monday,"Birthday of Martin Luther King, Jr."
+USNY,New York,2020-02-17,Monday,Washington's Birthday
+USNY,New York,2020-05-25,Monday,Memorial Day
+USNY,New York,2020-09-07,Monday,Labor Day
+USNY,New York,2020-10-12,Monday,Columbus Day
+USNY,New York,2020-11-11,Wednesday,Veterans Day
+USNY,New York,2020-11-26,Thursday,Thanksgiving Day
+USNY,New York,2020-12-25,Friday,Christmas Day
+USNY,New York,2021-01-01,Friday,New Year's Day
+USNY,New York,2021-01-18,Monday,"Birthday of Martin Luther King, Jr."
+USNY,New York,2021-02-15,Monday,Washington's Birthday
+USNY,New York,2021-05-31,Monday,Memorial Day
+USNY,New York,2021-07-05,Monday,Independence Day (observed)
+USNY,New York,2021-09-06,Monday,Labor Day
+USNY,New York,2021-10-11,Monday,Columbus Day
+USNY,New York,2021-11-11,Thursday,Veterans Day
+USNY,New York,2021-11-25,Thursday,Thanksgiving Day
+USNY,New York,2022-01-17,Monday,"Birthday of Martin Luther King, Jr."
+USNY,New York,2022-02-21,Monday,Washington's Birthday
+USNY,New York,2022-05-30,Monday,Memorial Day
+USNY,New York,2022-06-20,Monday,Juneteenth National Independence Day (observed)
+USNY,New York,2022-07-04,Monday,Independence Day
+USNY,New York,2022-09-05,Monday,Labor Day
+USNY,New York,2022-10-10,Monday,Columbus Day
+USNY,New York,2022-11-11,Friday,Veterans Day
+USNY,New York,2022-11-24,Thursday,Thanksgiving Day
+USNY,New York,2022-12-26,Monday,Christmas Day (observed)
+USNY,New York,2023-01-02,Monday,New Year's Day (observed)
+USNY,New York,2023-01-16,Monday,"Birthday of Martin Luther King, Jr."
+USNY,New York,2023-02-20,Monday,Washington's Birthday
+USNY,New York,2023-05-29,Monday,Memorial Day
+USNY,New York,2023-06-19,Monday,Juneteenth National Independence Day
+USNY,New York,2023-07-04,Tuesday,Independence Day
+USNY,New York,2023-09-04,Monday,Labor Day
+USNY,New York,2023-10-09,Monday,Columbus Day
+USNY,New York,2023-11-23,Thursday,Thanksgiving Day
+USNY,New York,2023-12-25,Monday,Christmas Day
+USNY,New York,2024-01-01,Monday,New Year's Day
+USNY,New York,2024-01-15,Monday,"Birthday of Martin Luther King, Jr."
+USNY,New York,2024-02-19,Monday,Washington's Birthday
+USNY,New York,2024-05-27,Monday,Memorial Day
+USNY,New York,2024-06-19,Wednesday,Juneteenth National Independence Day
+USNY,New York,2024-07-04,Thursday,Independence Day
+USNY,New York,2024-09-02,Monday,Labor Day
+USNY,New York,2024-10-14,Monday,Columbus Day
+USNY,New York,2024-11-11,Monday,Veterans Day
+USNY,New York,2024-11-28,Thursday,Thanksgiving Day
+USNY,New York,2024-12-25,Wednesday,Christmas Day
+USNY,New York,2025-01-01,Wednesday,New Year's Day
+USNY,New York,2025-01-20,Monday,"Birthday of Martin Luther King, Jr."
+USNY,New York,2025-02-17,Monday,Washington's Birthday
+USNY,New York,2025-05-26,Monday,Memorial Day
+USNY,New York,2025-06-19,Thursday,Juneteenth National Independence Day
+USNY,New York,2025-07-04,Friday,Independence Day
+USNY,New York,2025-09-01,Monday,Labor Day
+USNY,New York,2025-10-13,Monday,Columbus Day
+USNY,New York,2025-11-11,Tuesday,Veterans Day
+USNY,New York,2025-11-27,Thursday,Thanksgiving Day
+USNY,New York,2025-12-25,Thursday,Christmas Day
 USNY,New York,2026-01-01,Thursday,New Year's Day
 USNY,New York,2026-01-19,Monday,"Birthday of Martin Luther King, Jr."
 USNY,New York,2026-02-16,Monday,Washington's Birthday
@@ -7120,6 +7905,77 @@ USNY,New York,2080-10-14,Monday,Columbus Day
 USNY,New York,2080-11-11,Monday,Veterans Day
 USNY,New York,2080-11-28,Thursday,Thanksgiving Day
 USNY,New York,2080-12-25,Wednesday,Christmas Day
+NZAU,Auckland,2020-01-01,Wednesday,New Year's Day
+NZAU,Auckland,2020-01-02,Thursday,Day after New Year's Day
+NZAU,Auckland,2020-01-27,Monday,Auckland Anniversary Day
+NZAU,Auckland,2020-02-06,Thursday,Waitangi Day
+NZAU,Auckland,2020-04-10,Friday,Good Friday
+NZAU,Auckland,2020-04-13,Monday,Easter Monday
+NZAU,Auckland,2020-04-27,Monday,Anzac Day (observed)
+NZAU,Auckland,2020-06-01,Monday,Queen's Birthday
+NZAU,Auckland,2020-10-26,Monday,Labour Day
+NZAU,Auckland,2020-12-25,Friday,Christmas Day
+NZAU,Auckland,2020-12-28,Monday,Boxing Day (observed)
+NZAU,Auckland,2021-01-01,Friday,New Year's Day
+NZAU,Auckland,2021-01-04,Monday,Day after New Year's Day (observed)
+NZAU,Auckland,2021-02-01,Monday,Auckland Anniversary Day
+NZAU,Auckland,2021-02-08,Monday,Waitangi Day (observed)
+NZAU,Auckland,2021-04-02,Friday,Good Friday
+NZAU,Auckland,2021-04-05,Monday,Easter Monday
+NZAU,Auckland,2021-04-26,Monday,Anzac Day (observed)
+NZAU,Auckland,2021-06-07,Monday,Queen's Birthday
+NZAU,Auckland,2021-10-25,Monday,Labour Day
+NZAU,Auckland,2021-12-27,Monday,Christmas Day (observed)
+NZAU,Auckland,2021-12-28,Tuesday,Boxing Day (observed)
+NZAU,Auckland,2022-01-03,Monday,New Year's Day (observed)
+NZAU,Auckland,2022-01-04,Tuesday,Day after New Year's Day (observed)
+NZAU,Auckland,2022-01-31,Monday,Auckland Anniversary Day
+NZAU,Auckland,2022-02-07,Monday,Waitangi Day (observed)
+NZAU,Auckland,2022-04-15,Friday,Good Friday
+NZAU,Auckland,2022-04-18,Monday,Easter Monday
+NZAU,Auckland,2022-04-25,Monday,Anzac Day
+NZAU,Auckland,2022-06-06,Monday,Queen's Birthday
+NZAU,Auckland,2022-06-24,Friday,Matariki
+NZAU,Auckland,2022-09-26,Monday,Queen Elizabeth II Memorial Day
+NZAU,Auckland,2022-10-24,Monday,Labour Day
+NZAU,Auckland,2022-12-26,Monday,Boxing Day
+NZAU,Auckland,2022-12-27,Tuesday,Christmas Day (observed)
+NZAU,Auckland,2023-01-02,Monday,Day after New Year's Day
+NZAU,Auckland,2023-01-03,Tuesday,New Year's Day (observed)
+NZAU,Auckland,2023-01-30,Monday,Auckland Anniversary Day
+NZAU,Auckland,2023-02-06,Monday,Waitangi Day
+NZAU,Auckland,2023-04-07,Friday,Good Friday
+NZAU,Auckland,2023-04-10,Monday,Easter Monday
+NZAU,Auckland,2023-04-25,Tuesday,Anzac Day
+NZAU,Auckland,2023-06-05,Monday,King's Birthday
+NZAU,Auckland,2023-07-14,Friday,Matariki
+NZAU,Auckland,2023-10-23,Monday,Labour Day
+NZAU,Auckland,2023-12-25,Monday,Christmas Day
+NZAU,Auckland,2023-12-26,Tuesday,Boxing Day
+NZAU,Auckland,2024-01-01,Monday,New Year's Day
+NZAU,Auckland,2024-01-02,Tuesday,Day after New Year's Day
+NZAU,Auckland,2024-01-29,Monday,Auckland Anniversary Day
+NZAU,Auckland,2024-02-06,Tuesday,Waitangi Day
+NZAU,Auckland,2024-03-29,Friday,Good Friday
+NZAU,Auckland,2024-04-01,Monday,Easter Monday
+NZAU,Auckland,2024-04-25,Thursday,Anzac Day
+NZAU,Auckland,2024-06-03,Monday,King's Birthday
+NZAU,Auckland,2024-06-28,Friday,Matariki
+NZAU,Auckland,2024-10-28,Monday,Labour Day
+NZAU,Auckland,2024-12-25,Wednesday,Christmas Day
+NZAU,Auckland,2024-12-26,Thursday,Boxing Day
+NZAU,Auckland,2025-01-01,Wednesday,New Year's Day
+NZAU,Auckland,2025-01-02,Thursday,Day after New Year's Day
+NZAU,Auckland,2025-01-27,Monday,Auckland Anniversary Day
+NZAU,Auckland,2025-02-06,Thursday,Waitangi Day
+NZAU,Auckland,2025-04-18,Friday,Good Friday
+NZAU,Auckland,2025-04-21,Monday,Easter Monday
+NZAU,Auckland,2025-04-25,Friday,Anzac Day
+NZAU,Auckland,2025-06-02,Monday,King's Birthday
+NZAU,Auckland,2025-06-20,Friday,Matariki
+NZAU,Auckland,2025-10-27,Monday,Labour Day
+NZAU,Auckland,2025-12-25,Thursday,Christmas Day
+NZAU,Auckland,2025-12-26,Friday,Boxing Day
 NZAU,Auckland,2026-01-01,Thursday,New Year's Day
 NZAU,Auckland,2026-01-02,Friday,Day after New Year's Day
 NZAU,Auckland,2026-01-26,Monday,Auckland Anniversary Day
@@ -7751,6 +8607,77 @@ NZAU,Auckland,2080-06-03,Monday,King's Birthday
 NZAU,Auckland,2080-10-28,Monday,Labour Day
 NZAU,Auckland,2080-12-25,Wednesday,Christmas Day
 NZAU,Auckland,2080-12-26,Thursday,Boxing Day
+NZWE,Wellington,2020-01-01,Wednesday,New Year's Day
+NZWE,Wellington,2020-01-02,Thursday,Day after New Year's Day
+NZWE,Wellington,2020-01-20,Monday,Wellington Anniversary Day
+NZWE,Wellington,2020-02-06,Thursday,Waitangi Day
+NZWE,Wellington,2020-04-10,Friday,Good Friday
+NZWE,Wellington,2020-04-13,Monday,Easter Monday
+NZWE,Wellington,2020-04-27,Monday,Anzac Day (observed)
+NZWE,Wellington,2020-06-01,Monday,Queen's Birthday
+NZWE,Wellington,2020-10-26,Monday,Labour Day
+NZWE,Wellington,2020-12-25,Friday,Christmas Day
+NZWE,Wellington,2020-12-28,Monday,Boxing Day (observed)
+NZWE,Wellington,2021-01-01,Friday,New Year's Day
+NZWE,Wellington,2021-01-04,Monday,Day after New Year's Day (observed)
+NZWE,Wellington,2021-01-25,Monday,Wellington Anniversary Day
+NZWE,Wellington,2021-02-08,Monday,Waitangi Day (observed)
+NZWE,Wellington,2021-04-02,Friday,Good Friday
+NZWE,Wellington,2021-04-05,Monday,Easter Monday
+NZWE,Wellington,2021-04-26,Monday,Anzac Day (observed)
+NZWE,Wellington,2021-06-07,Monday,Queen's Birthday
+NZWE,Wellington,2021-10-25,Monday,Labour Day
+NZWE,Wellington,2021-12-27,Monday,Christmas Day (observed)
+NZWE,Wellington,2021-12-28,Tuesday,Boxing Day (observed)
+NZWE,Wellington,2022-01-03,Monday,New Year's Day (observed)
+NZWE,Wellington,2022-01-04,Tuesday,Day after New Year's Day (observed)
+NZWE,Wellington,2022-01-24,Monday,Wellington Anniversary Day
+NZWE,Wellington,2022-02-07,Monday,Waitangi Day (observed)
+NZWE,Wellington,2022-04-15,Friday,Good Friday
+NZWE,Wellington,2022-04-18,Monday,Easter Monday
+NZWE,Wellington,2022-04-25,Monday,Anzac Day
+NZWE,Wellington,2022-06-06,Monday,Queen's Birthday
+NZWE,Wellington,2022-06-24,Friday,Matariki
+NZWE,Wellington,2022-09-26,Monday,Queen Elizabeth II Memorial Day
+NZWE,Wellington,2022-10-24,Monday,Labour Day
+NZWE,Wellington,2022-12-26,Monday,Boxing Day
+NZWE,Wellington,2022-12-27,Tuesday,Christmas Day (observed)
+NZWE,Wellington,2023-01-02,Monday,Day after New Year's Day
+NZWE,Wellington,2023-01-03,Tuesday,New Year's Day (observed)
+NZWE,Wellington,2023-01-23,Monday,Wellington Anniversary Day
+NZWE,Wellington,2023-02-06,Monday,Waitangi Day
+NZWE,Wellington,2023-04-07,Friday,Good Friday
+NZWE,Wellington,2023-04-10,Monday,Easter Monday
+NZWE,Wellington,2023-04-25,Tuesday,Anzac Day
+NZWE,Wellington,2023-06-05,Monday,King's Birthday
+NZWE,Wellington,2023-07-14,Friday,Matariki
+NZWE,Wellington,2023-10-23,Monday,Labour Day
+NZWE,Wellington,2023-12-25,Monday,Christmas Day
+NZWE,Wellington,2023-12-26,Tuesday,Boxing Day
+NZWE,Wellington,2024-01-01,Monday,New Year's Day
+NZWE,Wellington,2024-01-02,Tuesday,Day after New Year's Day
+NZWE,Wellington,2024-01-22,Monday,Wellington Anniversary Day
+NZWE,Wellington,2024-02-06,Tuesday,Waitangi Day
+NZWE,Wellington,2024-03-29,Friday,Good Friday
+NZWE,Wellington,2024-04-01,Monday,Easter Monday
+NZWE,Wellington,2024-04-25,Thursday,Anzac Day
+NZWE,Wellington,2024-06-03,Monday,King's Birthday
+NZWE,Wellington,2024-06-28,Friday,Matariki
+NZWE,Wellington,2024-10-28,Monday,Labour Day
+NZWE,Wellington,2024-12-25,Wednesday,Christmas Day
+NZWE,Wellington,2024-12-26,Thursday,Boxing Day
+NZWE,Wellington,2025-01-01,Wednesday,New Year's Day
+NZWE,Wellington,2025-01-02,Thursday,Day after New Year's Day
+NZWE,Wellington,2025-01-20,Monday,Wellington Anniversary Day
+NZWE,Wellington,2025-02-06,Thursday,Waitangi Day
+NZWE,Wellington,2025-04-18,Friday,Good Friday
+NZWE,Wellington,2025-04-21,Monday,Easter Monday
+NZWE,Wellington,2025-04-25,Friday,Anzac Day
+NZWE,Wellington,2025-06-02,Monday,King's Birthday
+NZWE,Wellington,2025-06-20,Friday,Matariki
+NZWE,Wellington,2025-10-27,Monday,Labour Day
+NZWE,Wellington,2025-12-25,Thursday,Christmas Day
+NZWE,Wellington,2025-12-26,Friday,Boxing Day
 NZWE,Wellington,2026-01-01,Thursday,New Year's Day
 NZWE,Wellington,2026-01-02,Friday,Day after New Year's Day
 NZWE,Wellington,2026-01-19,Monday,Wellington Anniversary Day
@@ -8382,6 +9309,71 @@ NZWE,Wellington,2080-06-03,Monday,King's Birthday
 NZWE,Wellington,2080-10-28,Monday,Labour Day
 NZWE,Wellington,2080-12-25,Wednesday,Christmas Day
 NZWE,Wellington,2080-12-26,Thursday,Boxing Day
+NZBD,New Zealand (National),2020-01-01,Wednesday,New Year's Day
+NZBD,New Zealand (National),2020-01-02,Thursday,Day after New Year's Day
+NZBD,New Zealand (National),2020-02-06,Thursday,Waitangi Day
+NZBD,New Zealand (National),2020-04-10,Friday,Good Friday
+NZBD,New Zealand (National),2020-04-13,Monday,Easter Monday
+NZBD,New Zealand (National),2020-04-27,Monday,Anzac Day (observed)
+NZBD,New Zealand (National),2020-06-01,Monday,Queen's Birthday
+NZBD,New Zealand (National),2020-10-26,Monday,Labour Day
+NZBD,New Zealand (National),2020-12-25,Friday,Christmas Day
+NZBD,New Zealand (National),2020-12-28,Monday,Boxing Day (observed)
+NZBD,New Zealand (National),2021-01-01,Friday,New Year's Day
+NZBD,New Zealand (National),2021-01-04,Monday,Day after New Year's Day (observed)
+NZBD,New Zealand (National),2021-02-08,Monday,Waitangi Day (observed)
+NZBD,New Zealand (National),2021-04-02,Friday,Good Friday
+NZBD,New Zealand (National),2021-04-05,Monday,Easter Monday
+NZBD,New Zealand (National),2021-04-26,Monday,Anzac Day (observed)
+NZBD,New Zealand (National),2021-06-07,Monday,Queen's Birthday
+NZBD,New Zealand (National),2021-10-25,Monday,Labour Day
+NZBD,New Zealand (National),2021-12-27,Monday,Christmas Day (observed)
+NZBD,New Zealand (National),2021-12-28,Tuesday,Boxing Day (observed)
+NZBD,New Zealand (National),2022-01-03,Monday,New Year's Day (observed)
+NZBD,New Zealand (National),2022-01-04,Tuesday,Day after New Year's Day (observed)
+NZBD,New Zealand (National),2022-02-07,Monday,Waitangi Day (observed)
+NZBD,New Zealand (National),2022-04-15,Friday,Good Friday
+NZBD,New Zealand (National),2022-04-18,Monday,Easter Monday
+NZBD,New Zealand (National),2022-04-25,Monday,Anzac Day
+NZBD,New Zealand (National),2022-06-06,Monday,Queen's Birthday
+NZBD,New Zealand (National),2022-06-24,Friday,Matariki
+NZBD,New Zealand (National),2022-09-26,Monday,Queen Elizabeth II Memorial Day
+NZBD,New Zealand (National),2022-10-24,Monday,Labour Day
+NZBD,New Zealand (National),2022-12-26,Monday,Boxing Day
+NZBD,New Zealand (National),2022-12-27,Tuesday,Christmas Day (observed)
+NZBD,New Zealand (National),2023-01-02,Monday,Day after New Year's Day
+NZBD,New Zealand (National),2023-01-03,Tuesday,New Year's Day (observed)
+NZBD,New Zealand (National),2023-02-06,Monday,Waitangi Day
+NZBD,New Zealand (National),2023-04-07,Friday,Good Friday
+NZBD,New Zealand (National),2023-04-10,Monday,Easter Monday
+NZBD,New Zealand (National),2023-04-25,Tuesday,Anzac Day
+NZBD,New Zealand (National),2023-06-05,Monday,King's Birthday
+NZBD,New Zealand (National),2023-07-14,Friday,Matariki
+NZBD,New Zealand (National),2023-10-23,Monday,Labour Day
+NZBD,New Zealand (National),2023-12-25,Monday,Christmas Day
+NZBD,New Zealand (National),2023-12-26,Tuesday,Boxing Day
+NZBD,New Zealand (National),2024-01-01,Monday,New Year's Day
+NZBD,New Zealand (National),2024-01-02,Tuesday,Day after New Year's Day
+NZBD,New Zealand (National),2024-02-06,Tuesday,Waitangi Day
+NZBD,New Zealand (National),2024-03-29,Friday,Good Friday
+NZBD,New Zealand (National),2024-04-01,Monday,Easter Monday
+NZBD,New Zealand (National),2024-04-25,Thursday,Anzac Day
+NZBD,New Zealand (National),2024-06-03,Monday,King's Birthday
+NZBD,New Zealand (National),2024-06-28,Friday,Matariki
+NZBD,New Zealand (National),2024-10-28,Monday,Labour Day
+NZBD,New Zealand (National),2024-12-25,Wednesday,Christmas Day
+NZBD,New Zealand (National),2024-12-26,Thursday,Boxing Day
+NZBD,New Zealand (National),2025-01-01,Wednesday,New Year's Day
+NZBD,New Zealand (National),2025-01-02,Thursday,Day after New Year's Day
+NZBD,New Zealand (National),2025-02-06,Thursday,Waitangi Day
+NZBD,New Zealand (National),2025-04-18,Friday,Good Friday
+NZBD,New Zealand (National),2025-04-21,Monday,Easter Monday
+NZBD,New Zealand (National),2025-04-25,Friday,Anzac Day
+NZBD,New Zealand (National),2025-06-02,Monday,King's Birthday
+NZBD,New Zealand (National),2025-06-20,Friday,Matariki
+NZBD,New Zealand (National),2025-10-27,Monday,Labour Day
+NZBD,New Zealand (National),2025-12-25,Thursday,Christmas Day
+NZBD,New Zealand (National),2025-12-26,Friday,Boxing Day
 NZBD,New Zealand (National),2026-01-01,Thursday,New Year's Day
 NZBD,New Zealand (National),2026-01-02,Friday,Day after New Year's Day
 NZBD,New Zealand (National),2026-02-06,Friday,Waitangi Day
@@ -8958,6 +9950,34 @@ NZBD,New Zealand (National),2080-06-03,Monday,King's Birthday
 NZBD,New Zealand (National),2080-10-28,Monday,Labour Day
 NZBD,New Zealand (National),2080-12-25,Wednesday,Christmas Day
 NZBD,New Zealand (National),2080-12-26,Thursday,Boxing Day
+EUTA,TARGET2,2020-01-01,Wednesday,New Year's Day
+EUTA,TARGET2,2020-04-10,Friday,Good Friday
+EUTA,TARGET2,2020-04-13,Monday,Easter Monday
+EUTA,TARGET2,2020-05-01,Friday,Labour Day
+EUTA,TARGET2,2020-12-25,Friday,Christmas Day
+EUTA,TARGET2,2021-01-01,Friday,New Year's Day
+EUTA,TARGET2,2021-04-02,Friday,Good Friday
+EUTA,TARGET2,2021-04-05,Monday,Easter Monday
+EUTA,TARGET2,2022-04-15,Friday,Good Friday
+EUTA,TARGET2,2022-04-18,Monday,Easter Monday
+EUTA,TARGET2,2022-12-26,Monday,Christmas Holiday
+EUTA,TARGET2,2023-04-07,Friday,Good Friday
+EUTA,TARGET2,2023-04-10,Monday,Easter Monday
+EUTA,TARGET2,2023-05-01,Monday,Labour Day
+EUTA,TARGET2,2023-12-25,Monday,Christmas Day
+EUTA,TARGET2,2023-12-26,Tuesday,Christmas Holiday
+EUTA,TARGET2,2024-01-01,Monday,New Year's Day
+EUTA,TARGET2,2024-03-29,Friday,Good Friday
+EUTA,TARGET2,2024-04-01,Monday,Easter Monday
+EUTA,TARGET2,2024-05-01,Wednesday,Labour Day
+EUTA,TARGET2,2024-12-25,Wednesday,Christmas Day
+EUTA,TARGET2,2024-12-26,Thursday,Christmas Holiday
+EUTA,TARGET2,2025-01-01,Wednesday,New Year's Day
+EUTA,TARGET2,2025-04-18,Friday,Good Friday
+EUTA,TARGET2,2025-04-21,Monday,Easter Monday
+EUTA,TARGET2,2025-05-01,Thursday,Labour Day
+EUTA,TARGET2,2025-12-25,Thursday,Christmas Day
+EUTA,TARGET2,2025-12-26,Friday,Christmas Holiday
 EUTA,TARGET2,2026-01-01,Thursday,New Year's Day
 EUTA,TARGET2,2026-04-03,Friday,Good Friday
 EUTA,TARGET2,2026-04-06,Monday,Easter Monday
@@ -9224,6 +10244,72 @@ EUTA,TARGET2,2080-04-08,Monday,Easter Monday
 EUTA,TARGET2,2080-05-01,Wednesday,Labour Day
 EUTA,TARGET2,2080-12-25,Wednesday,Christmas Day
 EUTA,TARGET2,2080-12-26,Thursday,Christmas Holiday
+USGS,US Government Securities (SIFMA),2020-01-01,Wednesday,New Year's Day
+USGS,US Government Securities (SIFMA),2020-01-20,Monday,Martin Luther King Jr. Day
+USGS,US Government Securities (SIFMA),2020-02-17,Monday,Washington's Birthday
+USGS,US Government Securities (SIFMA),2020-04-10,Friday,Good Friday
+USGS,US Government Securities (SIFMA),2020-05-25,Monday,Memorial Day
+USGS,US Government Securities (SIFMA),2020-07-03,Friday,Independence Day (observed)
+USGS,US Government Securities (SIFMA),2020-09-07,Monday,Labor Day
+USGS,US Government Securities (SIFMA),2020-10-12,Monday,Columbus Day
+USGS,US Government Securities (SIFMA),2020-11-11,Wednesday,Veterans Day
+USGS,US Government Securities (SIFMA),2020-11-26,Thursday,Thanksgiving Day
+USGS,US Government Securities (SIFMA),2020-12-25,Friday,Christmas Day
+USGS,US Government Securities (SIFMA),2021-01-01,Friday,New Year's Day
+USGS,US Government Securities (SIFMA),2021-01-18,Monday,Martin Luther King Jr. Day
+USGS,US Government Securities (SIFMA),2021-02-15,Monday,Washington's Birthday
+USGS,US Government Securities (SIFMA),2021-05-31,Monday,Memorial Day
+USGS,US Government Securities (SIFMA),2021-07-05,Monday,Independence Day (observed)
+USGS,US Government Securities (SIFMA),2021-09-06,Monday,Labor Day
+USGS,US Government Securities (SIFMA),2021-10-11,Monday,Columbus Day
+USGS,US Government Securities (SIFMA),2021-11-11,Thursday,Veterans Day
+USGS,US Government Securities (SIFMA),2021-11-25,Thursday,Thanksgiving Day
+USGS,US Government Securities (SIFMA),2021-12-24,Friday,Christmas Day (observed)
+USGS,US Government Securities (SIFMA),2022-01-17,Monday,Martin Luther King Jr. Day
+USGS,US Government Securities (SIFMA),2022-02-21,Monday,Washington's Birthday
+USGS,US Government Securities (SIFMA),2022-04-15,Friday,Good Friday
+USGS,US Government Securities (SIFMA),2022-05-30,Monday,Memorial Day
+USGS,US Government Securities (SIFMA),2022-06-20,Monday,Juneteenth National Independence Day (observed)
+USGS,US Government Securities (SIFMA),2022-07-04,Monday,Independence Day
+USGS,US Government Securities (SIFMA),2022-09-05,Monday,Labor Day
+USGS,US Government Securities (SIFMA),2022-10-10,Monday,Columbus Day
+USGS,US Government Securities (SIFMA),2022-11-11,Friday,Veterans Day
+USGS,US Government Securities (SIFMA),2022-11-24,Thursday,Thanksgiving Day
+USGS,US Government Securities (SIFMA),2022-12-26,Monday,Christmas Day (observed)
+USGS,US Government Securities (SIFMA),2023-01-02,Monday,New Year's Day (observed)
+USGS,US Government Securities (SIFMA),2023-01-16,Monday,Martin Luther King Jr. Day
+USGS,US Government Securities (SIFMA),2023-02-20,Monday,Washington's Birthday
+USGS,US Government Securities (SIFMA),2023-05-29,Monday,Memorial Day
+USGS,US Government Securities (SIFMA),2023-06-19,Monday,Juneteenth National Independence Day
+USGS,US Government Securities (SIFMA),2023-07-04,Tuesday,Independence Day
+USGS,US Government Securities (SIFMA),2023-09-04,Monday,Labor Day
+USGS,US Government Securities (SIFMA),2023-10-09,Monday,Columbus Day
+USGS,US Government Securities (SIFMA),2023-11-23,Thursday,Thanksgiving Day
+USGS,US Government Securities (SIFMA),2023-12-25,Monday,Christmas Day
+USGS,US Government Securities (SIFMA),2024-01-01,Monday,New Year's Day
+USGS,US Government Securities (SIFMA),2024-01-15,Monday,Martin Luther King Jr. Day
+USGS,US Government Securities (SIFMA),2024-02-19,Monday,Washington's Birthday
+USGS,US Government Securities (SIFMA),2024-03-29,Friday,Good Friday
+USGS,US Government Securities (SIFMA),2024-05-27,Monday,Memorial Day
+USGS,US Government Securities (SIFMA),2024-06-19,Wednesday,Juneteenth National Independence Day
+USGS,US Government Securities (SIFMA),2024-07-04,Thursday,Independence Day
+USGS,US Government Securities (SIFMA),2024-09-02,Monday,Labor Day
+USGS,US Government Securities (SIFMA),2024-10-14,Monday,Columbus Day
+USGS,US Government Securities (SIFMA),2024-11-11,Monday,Veterans Day
+USGS,US Government Securities (SIFMA),2024-11-28,Thursday,Thanksgiving Day
+USGS,US Government Securities (SIFMA),2024-12-25,Wednesday,Christmas Day
+USGS,US Government Securities (SIFMA),2025-01-01,Wednesday,New Year's Day
+USGS,US Government Securities (SIFMA),2025-01-20,Monday,Martin Luther King Jr. Day
+USGS,US Government Securities (SIFMA),2025-02-17,Monday,Washington's Birthday
+USGS,US Government Securities (SIFMA),2025-04-18,Friday,Good Friday
+USGS,US Government Securities (SIFMA),2025-05-26,Monday,Memorial Day
+USGS,US Government Securities (SIFMA),2025-06-19,Thursday,Juneteenth National Independence Day
+USGS,US Government Securities (SIFMA),2025-07-04,Friday,Independence Day
+USGS,US Government Securities (SIFMA),2025-09-01,Monday,Labor Day
+USGS,US Government Securities (SIFMA),2025-10-13,Monday,Columbus Day
+USGS,US Government Securities (SIFMA),2025-11-11,Tuesday,Veterans Day
+USGS,US Government Securities (SIFMA),2025-11-27,Thursday,Thanksgiving Day
+USGS,US Government Securities (SIFMA),2025-12-25,Thursday,Christmas Day
 USGS,US Government Securities (SIFMA),2026-01-01,Thursday,New Year's Day
 USGS,US Government Securities (SIFMA),2026-01-19,Monday,Martin Luther King Jr. Day
 USGS,US Government Securities (SIFMA),2026-02-16,Monday,Washington's Birthday

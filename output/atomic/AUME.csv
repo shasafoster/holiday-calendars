@@ -1,4 +1,69 @@
 date,weekday,holiday_name
+2020-01-01,Wednesday,New Year's Day
+2020-01-27,Monday,Australia Day
+2020-03-09,Monday,Labour Day
+2020-04-10,Friday,Good Friday
+2020-04-13,Monday,Easter Monday
+2020-06-08,Monday,Queen's Birthday
+2020-10-23,Friday,Friday before the AFL Grand Final
+2020-11-03,Tuesday,Melbourne Cup Day
+2020-12-25,Friday,Christmas Day
+2020-12-28,Monday,Boxing Day (observed)
+2021-01-01,Friday,New Year's Day
+2021-01-26,Tuesday,Australia Day
+2021-03-08,Monday,Labour Day
+2021-04-02,Friday,Good Friday
+2021-04-05,Monday,Easter Monday
+2021-06-14,Monday,Queen's Birthday
+2021-09-24,Friday,Friday before the AFL Grand Final
+2021-11-02,Tuesday,Melbourne Cup Day
+2021-12-27,Monday,Christmas Day (observed)
+2021-12-28,Tuesday,Boxing Day (observed)
+2022-01-03,Monday,New Year's Day (observed)
+2022-01-26,Wednesday,Australia Day
+2022-03-14,Monday,Labour Day
+2022-04-15,Friday,Good Friday
+2022-04-18,Monday,Easter Monday
+2022-04-25,Monday,ANZAC Day
+2022-06-13,Monday,Queen's Birthday
+2022-09-22,Thursday,National Day of Mourning for Queen Elizabeth II
+2022-09-23,Friday,Friday before the AFL Grand Final
+2022-11-01,Tuesday,Melbourne Cup Day
+2022-12-26,Monday,Boxing Day
+2022-12-27,Tuesday,Christmas Day (observed)
+2023-01-02,Monday,New Year's Day (observed)
+2023-01-26,Thursday,Australia Day
+2023-03-13,Monday,Labour Day
+2023-04-07,Friday,Good Friday
+2023-04-10,Monday,Easter Monday
+2023-04-25,Tuesday,ANZAC Day
+2023-06-12,Monday,King's Birthday
+2023-09-29,Friday,Friday before the AFL Grand Final
+2023-11-07,Tuesday,Melbourne Cup Day
+2023-12-25,Monday,Christmas Day
+2023-12-26,Tuesday,Boxing Day
+2024-01-01,Monday,New Year's Day
+2024-01-26,Friday,Australia Day
+2024-03-11,Monday,Labour Day
+2024-03-29,Friday,Good Friday
+2024-04-01,Monday,Easter Monday
+2024-04-25,Thursday,ANZAC Day
+2024-06-10,Monday,King's Birthday
+2024-09-27,Friday,Friday before the AFL Grand Final
+2024-11-05,Tuesday,Melbourne Cup Day
+2024-12-25,Wednesday,Christmas Day
+2024-12-26,Thursday,Boxing Day
+2025-01-01,Wednesday,New Year's Day
+2025-01-27,Monday,Australia Day
+2025-03-10,Monday,Labour Day
+2025-04-18,Friday,Good Friday
+2025-04-21,Monday,Easter Monday
+2025-04-25,Friday,ANZAC Day
+2025-06-09,Monday,King's Birthday
+2025-09-26,Friday,Friday before the AFL Grand Final
+2025-11-04,Tuesday,Melbourne Cup Day
+2025-12-25,Thursday,Christmas Day
+2025-12-26,Friday,Boxing Day
 2026-01-01,Thursday,New Year's Day
 2026-01-26,Monday,Australia Day
 2026-03-09,Monday,Labour Day

@@ -1,4 +1,32 @@
 date,weekday,holiday_name
+2020-01-01,Wednesday,New Year's Day
+2020-04-10,Friday,Good Friday
+2020-04-13,Monday,Easter Monday
+2020-05-01,Friday,Labour Day
+2020-12-25,Friday,Christmas Day
+2021-01-01,Friday,New Year's Day
+2021-04-02,Friday,Good Friday
+2021-04-05,Monday,Easter Monday
+2022-04-15,Friday,Good Friday
+2022-04-18,Monday,Easter Monday
+2022-12-26,Monday,Christmas Holiday
+2023-04-07,Friday,Good Friday
+2023-04-10,Monday,Easter Monday
+2023-05-01,Monday,Labour Day
+2023-12-25,Monday,Christmas Day
+2023-12-26,Tuesday,Christmas Holiday
+2024-01-01,Monday,New Year's Day
+2024-03-29,Friday,Good Friday
+2024-04-01,Monday,Easter Monday
+2024-05-01,Wednesday,Labour Day
+2024-12-25,Wednesday,Christmas Day
+2024-12-26,Thursday,Christmas Holiday
+2025-01-01,Wednesday,New Year's Day
+2025-04-18,Friday,Good Friday
+2025-04-21,Monday,Easter Monday
+2025-05-01,Thursday,Labour Day
+2025-12-25,Thursday,Christmas Day
+2025-12-26,Friday,Christmas Holiday
 2026-01-01,Thursday,New Year's Day
 2026-04-03,Friday,Good Friday
 2026-04-06,Monday,Easter Monday

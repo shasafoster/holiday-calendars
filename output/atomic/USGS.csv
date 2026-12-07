@@ -1,4 +1,70 @@
 date,weekday,holiday_name
+2020-01-01,Wednesday,New Year's Day
+2020-01-20,Monday,Martin Luther King Jr. Day
+2020-02-17,Monday,Washington's Birthday
+2020-04-10,Friday,Good Friday
+2020-05-25,Monday,Memorial Day
+2020-07-03,Friday,Independence Day (observed)
+2020-09-07,Monday,Labor Day
+2020-10-12,Monday,Columbus Day
+2020-11-11,Wednesday,Veterans Day
+2020-11-26,Thursday,Thanksgiving Day
+2020-12-25,Friday,Christmas Day
+2021-01-01,Friday,New Year's Day
+2021-01-18,Monday,Martin Luther King Jr. Day
+2021-02-15,Monday,Washington's Birthday
+2021-05-31,Monday,Memorial Day
+2021-07-05,Monday,Independence Day (observed)
+2021-09-06,Monday,Labor Day
+2021-10-11,Monday,Columbus Day
+2021-11-11,Thursday,Veterans Day
+2021-11-25,Thursday,Thanksgiving Day
+2021-12-24,Friday,Christmas Day (observed)
+2022-01-17,Monday,Martin Luther King Jr. Day
+2022-02-21,Monday,Washington's Birthday
+2022-04-15,Friday,Good Friday
+2022-05-30,Monday,Memorial Day
+2022-06-20,Monday,Juneteenth National Independence Day (observed)
+2022-07-04,Monday,Independence Day
+2022-09-05,Monday,Labor Day
+2022-10-10,Monday,Columbus Day
+2022-11-11,Friday,Veterans Day
+2022-11-24,Thursday,Thanksgiving Day
+2022-12-26,Monday,Christmas Day (observed)
+2023-01-02,Monday,New Year's Day (observed)
+2023-01-16,Monday,Martin Luther King Jr. Day
+2023-02-20,Monday,Washington's Birthday
+2023-05-29,Monday,Memorial Day
+2023-06-19,Monday,Juneteenth National Independence Day
+2023-07-04,Tuesday,Independence Day
+2023-09-04,Monday,Labor Day
+2023-10-09,Monday,Columbus Day
+2023-11-23,Thursday,Thanksgiving Day
+2023-12-25,Monday,Christmas Day
+2024-01-01,Monday,New Year's Day
+2024-01-15,Monday,Martin Luther King Jr. Day
+2024-02-19,Monday,Washington's Birthday
+2024-03-29,Friday,Good Friday
+2024-05-27,Monday,Memorial Day
+2024-06-19,Wednesday,Juneteenth National Independence Day
+2024-07-04,Thursday,Independence Day
+2024-09-02,Monday,Labor Day
+2024-10-14,Monday,Columbus Day
+2024-11-11,Monday,Veterans Day
+2024-11-28,Thursday,Thanksgiving Day
+2024-12-25,Wednesday,Christmas Day
+2025-01-01,Wednesday,New Year's Day
+2025-01-20,Monday,Martin Luther King Jr. Day
+2025-02-17,Monday,Washington's Birthday
+2025-04-18,Friday,Good Friday
+2025-05-26,Monday,Memorial Day
+2025-06-19,Thursday,Juneteenth National Independence Day
+2025-07-04,Friday,Independence Day
+2025-09-01,Monday,Labor Day
+2025-10-13,Monday,Columbus Day
+2025-11-11,Tuesday,Veterans Day
+2025-11-27,Thursday,Thanksgiving Day
+2025-12-25,Thursday,Christmas Day
 2026-01-01,Thursday,New Year's Day
 2026-01-19,Monday,Martin Luther King Jr. Day
 2026-02-16,Monday,Washington's Birthday

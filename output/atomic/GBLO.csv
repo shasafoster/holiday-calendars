@@ -1,4 +1,55 @@
 date,weekday,holiday_name
+2020-01-01,Wednesday,New Year's Day
+2020-04-10,Friday,Good Friday
+2020-04-13,Monday,Easter Monday
+2020-05-08,Friday,May Day
+2020-05-25,Monday,Spring Bank Holiday
+2020-08-31,Monday,Late Summer Bank Holiday
+2020-12-25,Friday,Christmas Day
+2020-12-28,Monday,Boxing Day (observed)
+2021-01-01,Friday,New Year's Day
+2021-04-02,Friday,Good Friday
+2021-04-05,Monday,Easter Monday
+2021-05-03,Monday,May Day
+2021-05-31,Monday,Spring Bank Holiday
+2021-08-30,Monday,Late Summer Bank Holiday
+2021-12-27,Monday,Christmas Day (observed)
+2021-12-28,Tuesday,Boxing Day (observed)
+2022-01-03,Monday,New Year's Day (observed)
+2022-04-15,Friday,Good Friday
+2022-04-18,Monday,Easter Monday
+2022-05-02,Monday,May Day
+2022-06-02,Thursday,Spring Bank Holiday
+2022-06-03,Friday,Platinum Jubilee of Elizabeth II
+2022-08-29,Monday,Late Summer Bank Holiday
+2022-09-19,Monday,State Funeral of Queen Elizabeth II
+2022-12-26,Monday,Boxing Day
+2022-12-27,Tuesday,Christmas Day (observed)
+2023-01-02,Monday,New Year's Day (observed)
+2023-04-07,Friday,Good Friday
+2023-04-10,Monday,Easter Monday
+2023-05-01,Monday,May Day
+2023-05-08,Monday,Coronation of Charles III
+2023-05-29,Monday,Spring Bank Holiday
+2023-08-28,Monday,Late Summer Bank Holiday
+2023-12-25,Monday,Christmas Day
+2023-12-26,Tuesday,Boxing Day
+2024-01-01,Monday,New Year's Day
+2024-03-29,Friday,Good Friday
+2024-04-01,Monday,Easter Monday
+2024-05-06,Monday,May Day
+2024-05-27,Monday,Spring Bank Holiday
+2024-08-26,Monday,Late Summer Bank Holiday
+2024-12-25,Wednesday,Christmas Day
+2024-12-26,Thursday,Boxing Day
+2025-01-01,Wednesday,New Year's Day
+2025-04-18,Friday,Good Friday
+2025-04-21,Monday,Easter Monday
+2025-05-05,Monday,May Day
+2025-05-26,Monday,Spring Bank Holiday
+2025-08-25,Monday,Late Summer Bank Holiday
+2025-12-25,Thursday,Christmas Day
+2025-12-26,Friday,Boxing Day
 2026-01-01,Thursday,New Year's Day
 2026-04-03,Friday,Good Friday
 2026-04-06,Monday,Easter Monday

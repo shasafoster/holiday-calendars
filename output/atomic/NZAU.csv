@@ -1,4 +1,75 @@
 date,weekday,holiday_name
+2020-01-01,Wednesday,New Year's Day
+2020-01-02,Thursday,Day after New Year's Day
+2020-01-27,Monday,Auckland Anniversary Day
+2020-02-06,Thursday,Waitangi Day
+2020-04-10,Friday,Good Friday
+2020-04-13,Monday,Easter Monday
+2020-04-27,Monday,Anzac Day (observed)
+2020-06-01,Monday,Queen's Birthday
+2020-10-26,Monday,Labour Day
+2020-12-25,Friday,Christmas Day
+2020-12-28,Monday,Boxing Day (observed)
+2021-01-01,Friday,New Year's Day
+2021-01-04,Monday,Day after New Year's Day (observed)
+2021-02-01,Monday,Auckland Anniversary Day
+2021-02-08,Monday,Waitangi Day (observed)
+2021-04-02,Friday,Good Friday
+2021-04-05,Monday,Easter Monday
+2021-04-26,Monday,Anzac Day (observed)
+2021-06-07,Monday,Queen's Birthday
+2021-10-25,Monday,Labour Day
+2021-12-27,Monday,Christmas Day (observed)
+2021-12-28,Tuesday,Boxing Day (observed)
+2022-01-03,Monday,New Year's Day (observed)
+2022-01-04,Tuesday,Day after New Year's Day (observed)
+2022-01-31,Monday,Auckland Anniversary Day
+2022-02-07,Monday,Waitangi Day (observed)
+2022-04-15,Friday,Good Friday
+2022-04-18,Monday,Easter Monday
+2022-04-25,Monday,Anzac Day
+2022-06-06,Monday,Queen's Birthday
+2022-06-24,Friday,Matariki
+2022-09-26,Monday,Queen Elizabeth II Memorial Day
+2022-10-24,Monday,Labour Day
+2022-12-26,Monday,Boxing Day
+2022-12-27,Tuesday,Christmas Day (observed)
+2023-01-02,Monday,Day after New Year's Day
+2023-01-03,Tuesday,New Year's Day (observed)
+2023-01-30,Monday,Auckland Anniversary Day
+2023-02-06,Monday,Waitangi Day
+2023-04-07,Friday,Good Friday
+2023-04-10,Monday,Easter Monday
+2023-04-25,Tuesday,Anzac Day
+2023-06-05,Monday,King's Birthday
+2023-07-14,Friday,Matariki
+2023-10-23,Monday,Labour Day
+2023-12-25,Monday,Christmas Day
+2023-12-26,Tuesday,Boxing Day
+2024-01-01,Monday,New Year's Day
+2024-01-02,Tuesday,Day after New Year's Day
+2024-01-29,Monday,Auckland Anniversary Day
+2024-02-06,Tuesday,Waitangi Day
+2024-03-29,Friday,Good Friday
+2024-04-01,Monday,Easter Monday
+2024-04-25,Thursday,Anzac Day
+2024-06-03,Monday,King's Birthday
+2024-06-28,Friday,Matariki
+2024-10-28,Monday,Labour Day
+2024-12-25,Wednesday,Christmas Day
+2024-12-26,Thursday,Boxing Day
+2025-01-01,Wednesday,New Year's Day
+2025-01-02,Thursday,Day after New Year's Day
+2025-01-27,Monday,Auckland Anniversary Day
+2025-02-06,Thursday,Waitangi Day
+2025-04-18,Friday,Good Friday
+2025-04-21,Monday,Easter Monday
+2025-04-25,Friday,Anzac Day
+2025-06-02,Monday,King's Birthday
+2025-06-20,Friday,Matariki
+2025-10-27,Monday,Labour Day
+2025-12-25,Thursday,Christmas Day
+2025-12-26,Friday,Boxing Day
 2026-01-01,Thursday,New Year's Day
 2026-01-02,Friday,Day after New Year's Day
 2026-01-26,Monday,Auckland Anniversary Day

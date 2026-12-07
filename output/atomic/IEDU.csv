@@ -1,4 +1,74 @@
 date,weekday,holiday_name
+2020-01-01,Wednesday,New Year's Day
+2020-03-17,Tuesday,Saint Patrick's Day
+2020-04-10,Friday,Good Friday
+2020-04-13,Monday,Easter Monday
+2020-05-04,Monday,May Bank Holiday
+2020-06-01,Monday,June Bank Holiday
+2020-08-03,Monday,August Bank Holiday
+2020-10-26,Monday,October Bank Holiday
+2020-12-25,Friday,Christmas Day
+2020-12-28,Monday,Christmas bank holiday
+2020-12-29,Tuesday,Christmas bank holiday
+2021-01-01,Friday,New Year's Day
+2021-03-17,Wednesday,Saint Patrick's Day
+2021-04-02,Friday,Good Friday
+2021-04-05,Monday,Easter Monday
+2021-05-03,Monday,May Bank Holiday
+2021-06-07,Monday,June Bank Holiday
+2021-08-02,Monday,August Bank Holiday
+2021-10-25,Monday,October Bank Holiday
+2021-12-27,Monday,Christmas bank holiday
+2021-12-28,Tuesday,Christmas bank holiday
+2021-12-29,Wednesday,Christmas bank holiday
+2022-01-03,Monday,New Year's Day (bank holiday)
+2022-03-17,Thursday,Saint Patrick's Day
+2022-03-18,Friday,Day of Remembrance and Recognition
+2022-04-15,Friday,Good Friday
+2022-04-18,Monday,Easter Monday
+2022-05-02,Monday,May Bank Holiday
+2022-06-06,Monday,June Bank Holiday
+2022-08-01,Monday,August Bank Holiday
+2022-10-31,Monday,October Bank Holiday
+2022-12-26,Monday,St Stephen's Day
+2022-12-27,Tuesday,Christmas bank holiday
+2022-12-28,Wednesday,Christmas bank holiday
+2023-01-02,Monday,New Year's Day (bank holiday)
+2023-02-06,Monday,Saint Brigid's Day
+2023-03-17,Friday,Saint Patrick's Day
+2023-04-07,Friday,Good Friday
+2023-04-10,Monday,Easter Monday
+2023-05-01,Monday,May Bank Holiday
+2023-06-05,Monday,June Bank Holiday
+2023-08-07,Monday,August Bank Holiday
+2023-10-30,Monday,October Bank Holiday
+2023-12-25,Monday,Christmas Day
+2023-12-26,Tuesday,St Stephen's Day
+2023-12-27,Wednesday,Christmas bank holiday
+2024-01-01,Monday,New Year's Day
+2024-02-05,Monday,Saint Brigid's Day
+2024-03-18,Monday,Saint Patrick's Day (bank holiday)
+2024-03-29,Friday,Good Friday
+2024-04-01,Monday,Easter Monday
+2024-05-06,Monday,May Bank Holiday
+2024-06-03,Monday,June Bank Holiday
+2024-08-05,Monday,August Bank Holiday
+2024-10-28,Monday,October Bank Holiday
+2024-12-25,Wednesday,Christmas Day
+2024-12-26,Thursday,St Stephen's Day
+2024-12-27,Friday,Christmas bank holiday
+2025-01-01,Wednesday,New Year's Day
+2025-02-03,Monday,Saint Brigid's Day
+2025-03-17,Monday,Saint Patrick's Day
+2025-04-18,Friday,Good Friday
+2025-04-21,Monday,Easter Monday
+2025-05-05,Monday,May Bank Holiday
+2025-06-02,Monday,June Bank Holiday
+2025-08-04,Monday,August Bank Holiday
+2025-10-27,Monday,October Bank Holiday
+2025-12-25,Thursday,Christmas Day
+2025-12-26,Friday,St Stephen's Day
+2025-12-29,Monday,Christmas bank holiday
 2026-01-01,Thursday,New Year's Day
 2026-02-02,Monday,Saint Brigid's Day
 2026-03-17,Tuesday,Saint Patrick's Day

@@ -11,6 +11,8 @@ import pytest
 
 from calendars import (
     CALENDAR_SPECS,
+    DEFAULT_FIRST_YEAR,
+    DEFAULT_LAST_YEAR,
     build_combined_holidays,
     build_holidays,
     is_business_day,
@@ -83,19 +85,20 @@ def test_combined_union_and_business_day() -> None:
 
 def test_export_all_writes_valid_csvs_and_metadata(tmp_path: Path) -> None:
     """Exporter produces valid atomic CSVs, combined CSV, long-format CSV, and metadata.json."""
-    counts = export_all(tmp_path, first_year=2026, last_year=2027, combinations=["AUSY,AUME"])
+    assert (DEFAULT_FIRST_YEAR, DEFAULT_LAST_YEAR) == (2020, 2080)
+    counts = export_all(tmp_path, first_year=2020, last_year=2027, combinations=["AUSY,AUME"])
     assert len(counts) == len(CALENDAR_SPECS) + 1
 
     ausy_csv = tmp_path / "atomic" / "AUSY.csv"
     with ausy_csv.open(encoding="utf-8") as handle:
         rows = list(csv.DictReader(handle))
     assert len(rows) == counts["AUSY"]
-    assert rows[0]["date"].startswith("2026-")
+    assert rows[0]["date"].startswith("2020-")
 
     combo_csv = tmp_path / "combined" / "AUME_AUSY.csv"
     assert combo_csv.exists()
 
     meta = json.loads((tmp_path / "metadata.json").read_text(encoding="utf-8"))
     assert meta["calendar_count"] == len(CALENDAR_SPECS)
-    assert meta["first_year"] == 2026
+    assert meta["first_year"] == 2020
     assert meta["last_year"] == 2027
